@@ -1,0 +1,5262 @@
+[
+  {
+    "id": 1687,
+    "date": "2026-09-19T18:34:37",
+    "date_gmt": "2026-09-19T18:34:37",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2.png"
+    },
+    "modified": "2026-09-19T18:34:37",
+    "modified_gmt": "2026-09-19T18:34:37",
+    "slug": "kirunda-web-pics-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/kirunda-web-pics-2/",
+    "title": {
+      "rendered": "kirunda web pics (2)"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1687",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2.png'><img fetchpriority=\"high\" decoding=\"async\" width=\"300\" height=\"169\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-300x169.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-300x169.png 300w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-1024x576.png 1024w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-768x432.png 768w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-1536x864.png 1536w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2.png 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1920,
+      "height": 1080,
+      "file": "2026/09/kirunda-web-pics-2.png",
+      "filesize": 914110,
+      "sizes": {
+        "medium": {
+          "file": "kirunda-web-pics-2-300x169.png",
+          "width": 300,
+          "height": 169,
+          "filesize": 24709,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-300x169.png"
+        },
+        "large": {
+          "file": "kirunda-web-pics-2-1024x576.png",
+          "width": 1024,
+          "height": 576,
+          "filesize": 223971,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-1024x576.png"
+        },
+        "thumbnail": {
+          "file": "kirunda-web-pics-2-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 8029,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-150x150.png"
+        },
+        "medium_large": {
+          "file": "kirunda-web-pics-2-768x432.png",
+          "width": 768,
+          "height": 432,
+          "filesize": 133919,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-768x432.png"
+        },
+        "1536x1536": {
+          "file": "kirunda-web-pics-2-1536x864.png",
+          "width": 1536,
+          "height": 864,
+          "filesize": 466397,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2-1536x864.png"
+        },
+        "full": {
+          "file": "kirunda-web-pics-2.png",
+          "width": 1920,
+          "height": 1080,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-2.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1687",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1687"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1686,
+    "date": "2026-09-19T18:32:19",
+    "date_gmt": "2026-09-19T18:32:19",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1.png"
+    },
+    "modified": "2026-09-19T18:32:19",
+    "modified_gmt": "2026-09-19T18:32:19",
+    "slug": "kirunda-web-pics-1-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/kirunda-web-pics-1-2/",
+    "title": {
+      "rendered": "kirunda web pics (1)"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1686",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1.png'><img decoding=\"async\" width=\"300\" height=\"169\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-300x169.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-300x169.png 300w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-1024x576.png 1024w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-768x432.png 768w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-1536x864.png 1536w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1.png 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1920,
+      "height": 1080,
+      "file": "2026/09/kirunda-web-pics-1-1.png",
+      "filesize": 1113138,
+      "sizes": {
+        "medium": {
+          "file": "kirunda-web-pics-1-1-300x169.png",
+          "width": 300,
+          "height": 169,
+          "filesize": 30109,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-300x169.png"
+        },
+        "large": {
+          "file": "kirunda-web-pics-1-1-1024x576.png",
+          "width": 1024,
+          "height": 576,
+          "filesize": 272298,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-1024x576.png"
+        },
+        "thumbnail": {
+          "file": "kirunda-web-pics-1-1-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 10412,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-150x150.png"
+        },
+        "medium_large": {
+          "file": "kirunda-web-pics-1-1-768x432.png",
+          "width": 768,
+          "height": 432,
+          "filesize": 162879,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-768x432.png"
+        },
+        "1536x1536": {
+          "file": "kirunda-web-pics-1-1-1536x864.png",
+          "width": 1536,
+          "height": 864,
+          "filesize": 565624,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1-1536x864.png"
+        },
+        "full": {
+          "file": "kirunda-web-pics-1-1.png",
+          "width": 1920,
+          "height": 1080,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1686",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1686"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1685,
+    "date": "2026-09-19T18:30:28",
+    "date_gmt": "2026-09-19T18:30:28",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1.png"
+    },
+    "modified": "2026-09-19T18:30:28",
+    "modified_gmt": "2026-09-19T18:30:28",
+    "slug": "kirunda-web-pics-1",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/kirunda-web-pics-1/",
+    "title": {
+      "rendered": "kirunda web pics (1)"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1685",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1.png'><img decoding=\"async\" width=\"300\" height=\"169\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-300x169.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-300x169.png 300w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1024x576.png 1024w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-768x432.png 768w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1536x864.png 1536w, http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1.png 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1920,
+      "height": 1080,
+      "file": "2026/09/kirunda-web-pics-1.png",
+      "filesize": 1113138,
+      "sizes": {
+        "medium": {
+          "file": "kirunda-web-pics-1-300x169.png",
+          "width": 300,
+          "height": 169,
+          "filesize": 30109,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-300x169.png"
+        },
+        "large": {
+          "file": "kirunda-web-pics-1-1024x576.png",
+          "width": 1024,
+          "height": 576,
+          "filesize": 272298,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1024x576.png"
+        },
+        "thumbnail": {
+          "file": "kirunda-web-pics-1-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 10412,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-150x150.png"
+        },
+        "medium_large": {
+          "file": "kirunda-web-pics-1-768x432.png",
+          "width": 768,
+          "height": 432,
+          "filesize": 162879,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-768x432.png"
+        },
+        "1536x1536": {
+          "file": "kirunda-web-pics-1-1536x864.png",
+          "width": 1536,
+          "height": 864,
+          "filesize": 565624,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1-1536x864.png"
+        },
+        "full": {
+          "file": "kirunda-web-pics-1.png",
+          "width": 1920,
+          "height": 1080,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/kirunda-web-pics-1.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1685",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1685"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1656,
+    "date": "2026-09-19T17:45:21",
+    "date_gmt": "2026-09-19T17:45:21",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/4.png"
+    },
+    "modified": "2026-09-19T17:45:21",
+    "modified_gmt": "2026-09-19T17:45:21",
+    "slug": "4",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/our-team/attachment/4/",
+    "title": {
+      "rendered": "4"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1656",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/4.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/4-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/4-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/4.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/4.png",
+      "filesize": 163398,
+      "sizes": {
+        "medium": {
+          "file": "4-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 70271,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/4-193x300.png"
+        },
+        "thumbnail": {
+          "file": "4-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 31336,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/4-150x150.png"
+        },
+        "full": {
+          "file": "4.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/4.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 747,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/4.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1656",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1656"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 747,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/747"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1649,
+    "date": "2026-09-19T17:37:14",
+    "date_gmt": "2026-09-19T17:37:14",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/11.png"
+    },
+    "modified": "2026-09-19T17:37:14",
+    "modified_gmt": "2026-09-19T17:37:14",
+    "slug": "11",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/our-team/attachment/11/",
+    "title": {
+      "rendered": "11"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1649",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/11.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/11-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/11-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/11.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/11.png",
+      "filesize": 143363,
+      "sizes": {
+        "medium": {
+          "file": "11-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 64561,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/11-193x300.png"
+        },
+        "thumbnail": {
+          "file": "11-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 28606,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/11-150x150.png"
+        },
+        "full": {
+          "file": "11.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/11.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 747,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/11.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1649",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1649"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 747,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/747"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1648,
+    "date": "2026-09-19T17:37:05",
+    "date_gmt": "2026-09-19T17:37:05",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/10.png"
+    },
+    "modified": "2026-09-19T17:37:05",
+    "modified_gmt": "2026-09-19T17:37:05",
+    "slug": "10",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/our-team/attachment/10/",
+    "title": {
+      "rendered": "10"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1648",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/10.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/10-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/10-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/10.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/10.png",
+      "filesize": 150105,
+      "sizes": {
+        "medium": {
+          "file": "10-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 68047,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/10-193x300.png"
+        },
+        "thumbnail": {
+          "file": "10-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 30266,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/10-150x150.png"
+        },
+        "full": {
+          "file": "10.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/10.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 747,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/10.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1648",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1648"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 747,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/747"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1644,
+    "date": "2026-09-19T17:27:44",
+    "date_gmt": "2026-09-19T17:27:44",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/9.png"
+    },
+    "modified": "2026-09-19T17:27:44",
+    "modified_gmt": "2026-09-19T17:27:44",
+    "slug": "9",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/9/",
+    "title": {
+      "rendered": "9"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1644",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/9.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/9-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/9-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/9.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/9.png",
+      "filesize": 158835,
+      "sizes": {
+        "medium": {
+          "file": "9-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 70057,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/9-193x300.png"
+        },
+        "thumbnail": {
+          "file": "9-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 33100,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/9-150x150.png"
+        },
+        "full": {
+          "file": "9.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/9.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/9.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1644",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1644"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1643,
+    "date": "2026-09-19T17:27:32",
+    "date_gmt": "2026-09-19T17:27:32",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/8.png"
+    },
+    "modified": "2026-09-19T17:27:32",
+    "modified_gmt": "2026-09-19T17:27:32",
+    "slug": "8",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/8/",
+    "title": {
+      "rendered": "8"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1643",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/8.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/8-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/8-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/8.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/8.png",
+      "filesize": 150463,
+      "sizes": {
+        "medium": {
+          "file": "8-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 67952,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/8-193x300.png"
+        },
+        "thumbnail": {
+          "file": "8-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 31048,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/8-150x150.png"
+        },
+        "full": {
+          "file": "8.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/8.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/8.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1643",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1643"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1642,
+    "date": "2026-09-19T17:27:29",
+    "date_gmt": "2026-09-19T17:27:29",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/7.png"
+    },
+    "modified": "2026-09-19T17:27:29",
+    "modified_gmt": "2026-09-19T17:27:29",
+    "slug": "7",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/7/",
+    "title": {
+      "rendered": "7"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1642",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/7.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/7-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/7-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/7.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/7.png",
+      "filesize": 166382,
+      "sizes": {
+        "medium": {
+          "file": "7-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 78343,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/7-193x300.png"
+        },
+        "thumbnail": {
+          "file": "7-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 34827,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/7-150x150.png"
+        },
+        "full": {
+          "file": "7.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/7.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/7.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1642",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1642"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1641,
+    "date": "2026-09-19T17:26:43",
+    "date_gmt": "2026-09-19T17:26:43",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/6.png"
+    },
+    "modified": "2026-09-19T17:26:43",
+    "modified_gmt": "2026-09-19T17:26:43",
+    "slug": "6",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/6/",
+    "title": {
+      "rendered": "6"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1641",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/6.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/6-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/6-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/6.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/6.png",
+      "filesize": 205024,
+      "sizes": {
+        "medium": {
+          "file": "6-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 93454,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/6-193x300.png"
+        },
+        "thumbnail": {
+          "file": "6-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 40985,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/6-150x150.png"
+        },
+        "full": {
+          "file": "6.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/6.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/6.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1641",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1641"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1640,
+    "date": "2026-09-19T17:26:32",
+    "date_gmt": "2026-09-19T17:26:32",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/5.png"
+    },
+    "modified": "2026-09-19T17:26:32",
+    "modified_gmt": "2026-09-19T17:26:32",
+    "slug": "5",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/5/",
+    "title": {
+      "rendered": "5"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1640",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/5.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/5-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/5-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/5.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/5.png",
+      "filesize": 192681,
+      "sizes": {
+        "medium": {
+          "file": "5-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 80806,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/5-193x300.png"
+        },
+        "thumbnail": {
+          "file": "5-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 35665,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/5-150x150.png"
+        },
+        "full": {
+          "file": "5.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/5.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/5.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1640",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1640"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1638,
+    "date": "2026-09-19T17:26:22",
+    "date_gmt": "2026-09-19T17:26:22",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/3.png"
+    },
+    "modified": "2026-09-19T17:26:22",
+    "modified_gmt": "2026-09-19T17:26:22",
+    "slug": "3",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/3/",
+    "title": {
+      "rendered": "3"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1638",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/3.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/3-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/3-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/3.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/3.png",
+      "filesize": 189004,
+      "sizes": {
+        "medium": {
+          "file": "3-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 86705,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/3-193x300.png"
+        },
+        "thumbnail": {
+          "file": "3-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 36860,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/3-150x150.png"
+        },
+        "full": {
+          "file": "3.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/3.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/3.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1638",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1638"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1637,
+    "date": "2026-09-19T17:26:19",
+    "date_gmt": "2026-09-19T17:26:19",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/2.png"
+    },
+    "modified": "2026-09-19T17:26:19",
+    "modified_gmt": "2026-09-19T17:26:19",
+    "slug": "2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/2/",
+    "title": {
+      "rendered": "2"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1637",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/2.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/2-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/2-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/09/2.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/09/2.png",
+      "filesize": 151927,
+      "sizes": {
+        "medium": {
+          "file": "2-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 67463,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/2-193x300.png"
+        },
+        "thumbnail": {
+          "file": "2-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 30139,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/2-150x150.png"
+        },
+        "full": {
+          "file": "2.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/2.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/2.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1637",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1637"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1629,
+    "date": "2026-09-19T04:28:05",
+    "date_gmt": "2026-09-19T04:28:05",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf.png"
+    },
+    "modified": "2026-09-19T04:28:05",
+    "modified_gmt": "2026-09-19T04:28:05",
+    "slug": "cropped-kirunda-co-logo-black-and-white-pdf-png",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/?attachment_id=1629",
+    "title": {
+      "rendered": "cropped-Kirunda-Co.-logo-black-and-white.pdf.png"
+    },
+    "author": 2,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1629",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-300x300.png 300w, http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-150x150.png 150w, http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-270x270.png 270w, http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-192x192.png 192w, http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-180x180.png 180w, http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-32x32.png 32w, http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf.png 512w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n<p>http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf.png</p>\n"
+    },
+    "caption": {
+      "rendered": "<p>http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf.png</p>\n"
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 512,
+      "height": 512,
+      "file": "2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf.png",
+      "filesize": 8534,
+      "sizes": {
+        "medium": {
+          "file": "cropped-Kirunda-Co.-logo-black-and-white.pdf-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 4857,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-300x300.png"
+        },
+        "thumbnail": {
+          "file": "cropped-Kirunda-Co.-logo-black-and-white.pdf-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 2119,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-150x150.png"
+        },
+        "site_icon-270": {
+          "file": "cropped-Kirunda-Co.-logo-black-and-white.pdf-270x270.png",
+          "width": 270,
+          "height": 270,
+          "filesize": 4334,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-270x270.png"
+        },
+        "site_icon-192": {
+          "file": "cropped-Kirunda-Co.-logo-black-and-white.pdf-192x192.png",
+          "width": 192,
+          "height": 192,
+          "filesize": 2796,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-192x192.png"
+        },
+        "site_icon-180": {
+          "file": "cropped-Kirunda-Co.-logo-black-and-white.pdf-180x180.png",
+          "width": 180,
+          "height": 180,
+          "filesize": 2547,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-180x180.png"
+        },
+        "site_icon-32": {
+          "file": "cropped-Kirunda-Co.-logo-black-and-white.pdf-32x32.png",
+          "width": 32,
+          "height": 32,
+          "filesize": 530,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf-32x32.png"
+        },
+        "full": {
+          "file": "cropped-Kirunda-Co.-logo-black-and-white.pdf.png",
+          "width": 512,
+          "height": 512,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 1628,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/09/cropped-Kirunda-Co.-logo-black-and-white.pdf.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1629",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/2"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1629"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1598,
+    "date": "2026-01-23T09:43:59",
+    "date_gmt": "2026-01-23T09:43:59",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5.png"
+    },
+    "modified": "2026-01-23T09:43:59",
+    "modified_gmt": "2026-01-23T09:43:59",
+    "slug": "copy-of-untitled-design-5",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/copy-of-untitled-design-5/",
+    "title": {
+      "rendered": "Copy of Untitled Design (5)"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1598",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"169\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-300x169.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-300x169.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-1024x576.png 1024w, http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-768x432.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-1536x864.png 1536w, http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5.png 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1920,
+      "height": 1080,
+      "file": "2026/01/Copy-of-Untitled-Design-5.png",
+      "filesize": 354876,
+      "sizes": {
+        "medium": {
+          "file": "Copy-of-Untitled-Design-5-300x169.png",
+          "width": 300,
+          "height": 169,
+          "filesize": 29629,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-300x169.png"
+        },
+        "large": {
+          "file": "Copy-of-Untitled-Design-5-1024x576.png",
+          "width": 1024,
+          "height": 576,
+          "filesize": 263440,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-1024x576.png"
+        },
+        "thumbnail": {
+          "file": "Copy-of-Untitled-Design-5-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 9843,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-150x150.png"
+        },
+        "medium_large": {
+          "file": "Copy-of-Untitled-Design-5-768x432.png",
+          "width": 768,
+          "height": 432,
+          "filesize": 157951,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-768x432.png"
+        },
+        "1536x1536": {
+          "file": "Copy-of-Untitled-Design-5-1536x864.png",
+          "width": 1536,
+          "height": 864,
+          "filesize": 546655,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5-1536x864.png"
+        },
+        "full": {
+          "file": "Copy-of-Untitled-Design-5.png",
+          "width": 1920,
+          "height": 1080,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Copy-of-Untitled-Design-5.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1598",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1598"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1469,
+    "date": "2026-01-13T11:21:56",
+    "date_gmt": "2026-01-13T11:21:56",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/profiles-page-kirunda-web-.png"
+    },
+    "modified": "2026-01-13T11:21:56",
+    "modified_gmt": "2026-01-13T11:21:56",
+    "slug": "profiles-page-kirunda-web",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/our-team/profiles-page-kirunda-web/",
+    "title": {
+      "rendered": "profiles page kirunda web"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1469",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/profiles-page-kirunda-web-.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/profiles-page-kirunda-web--193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/profiles-page-kirunda-web--193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/01/profiles-page-kirunda-web-.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/01/profiles-page-kirunda-web-.png",
+      "filesize": 58017,
+      "sizes": {
+        "medium": {
+          "file": "profiles-page-kirunda-web--193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 69238,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/profiles-page-kirunda-web--193x300.png"
+        },
+        "thumbnail": {
+          "file": "profiles-page-kirunda-web--150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 31265,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/profiles-page-kirunda-web--150x150.png"
+        },
+        "full": {
+          "file": "profiles-page-kirunda-web-.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/profiles-page-kirunda-web-.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 747,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/profiles-page-kirunda-web-.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1469",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1469"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 747,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/747"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1451,
+    "date": "2026-01-13T10:59:04",
+    "date_gmt": "2026-01-13T10:59:04",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/1-2.png"
+    },
+    "modified": "2026-01-13T10:59:04",
+    "modified_gmt": "2026-01-13T10:59:04",
+    "slug": "1-5",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/our-team/1-5/",
+    "title": {
+      "rendered": "1"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1451",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/1-2.png'><img loading=\"lazy\" decoding=\"async\" width=\"193\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/1-2-193x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/1-2-193x300.png 193w, http://kirundaco.com/wp-content/uploads/2026/01/1-2.png 270w\" sizes=\"(max-width: 193px) 100vw, 193px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 270,
+      "height": 420,
+      "file": "2026/01/1-2.png",
+      "filesize": 63562,
+      "sizes": {
+        "medium": {
+          "file": "1-2-193x300.png",
+          "width": 193,
+          "height": 300,
+          "filesize": 79912,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/1-2-193x300.png"
+        },
+        "thumbnail": {
+          "file": "1-2-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 35778,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/1-2-150x150.png"
+        },
+        "full": {
+          "file": "1-2.png",
+          "width": 270,
+          "height": 420,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/1-2.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 747,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/1-2.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1451",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1451"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 747,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/747"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1443,
+    "date": "2026-01-13T10:50:17",
+    "date_gmt": "2026-01-13T10:50:17",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39.png"
+    },
+    "modified": "2026-01-13T10:50:17",
+    "modified_gmt": "2026-01-13T10:50:17",
+    "slug": "placeholder-png-40",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/placeholder-png-40/",
+    "title": {
+      "rendered": "placeholder.png"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1443",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"169\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-300x169.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-300x169.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-1024x576.png 1024w, http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-768x432.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-1536x864.png 1536w, http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39.png 1600w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1600,
+      "height": 900,
+      "file": "2026/01/placeholder-39.png",
+      "filesize": 10086,
+      "sizes": {
+        "medium": {
+          "file": "placeholder-39-300x169.png",
+          "width": 300,
+          "height": 169,
+          "filesize": 4737,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-300x169.png"
+        },
+        "large": {
+          "file": "placeholder-39-1024x576.png",
+          "width": 1024,
+          "height": 576,
+          "filesize": 25670,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-1024x576.png"
+        },
+        "thumbnail": {
+          "file": "placeholder-39-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 2779,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-150x150.png"
+        },
+        "medium_large": {
+          "file": "placeholder-39-768x432.png",
+          "width": 768,
+          "height": 432,
+          "filesize": 16337,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-768x432.png"
+        },
+        "1536x1536": {
+          "file": "placeholder-39-1536x864.png",
+          "width": 1536,
+          "height": 864,
+          "filesize": 42686,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39-1536x864.png"
+        },
+        "full": {
+          "file": "placeholder-39.png",
+          "width": 1600,
+          "height": 900,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/placeholder-39.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1443",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1443"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1303,
+    "date": "2026-01-13T08:41:22",
+    "date_gmt": "2026-01-13T08:41:22",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/2-1.png"
+    },
+    "modified": "2026-01-13T08:41:22",
+    "modified_gmt": "2026-01-13T08:41:22",
+    "slug": "2-3",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/2-3/",
+    "title": {
+      "rendered": "2"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1303",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/2-1.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/2-1-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/2-1-300x300.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/2-1-150x150.png 150w, http://kirundaco.com/wp-content/uploads/2026/01/2-1-768x768.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/2-1.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1000,
+      "height": 1000,
+      "file": "2026/01/2-1.png",
+      "filesize": 303768,
+      "sizes": {
+        "medium": {
+          "file": "2-1-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 85374,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2-1-300x300.png"
+        },
+        "thumbnail": {
+          "file": "2-1-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 24281,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2-1-150x150.png"
+        },
+        "medium_large": {
+          "file": "2-1-768x768.png",
+          "width": 768,
+          "height": 768,
+          "filesize": 442332,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2-1-768x768.png"
+        },
+        "full": {
+          "file": "2-1.png",
+          "width": 1000,
+          "height": 1000,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2-1.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2-1.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1303",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1303"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1270,
+    "date": "2026-01-13T07:37:15",
+    "date_gmt": "2026-01-13T07:37:15",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9.png"
+    },
+    "modified": "2026-01-13T07:37:15",
+    "modified_gmt": "2026-01-13T07:37:15",
+    "slug": "untitled-design-9",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/practice-areas/untitled-design-9/",
+    "title": {
+      "rendered": "Untitled design (9)"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1270",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9-300x300.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9-150x150.png 150w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9-768x768.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1000,
+      "height": 1000,
+      "file": "2026/01/Untitled-design-9.png",
+      "filesize": 253440,
+      "sizes": {
+        "medium": {
+          "file": "Untitled-design-9-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 45688,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9-300x300.png"
+        },
+        "thumbnail": {
+          "file": "Untitled-design-9-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 12141,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9-150x150.png"
+        },
+        "medium_large": {
+          "file": "Untitled-design-9-768x768.png",
+          "width": 768,
+          "height": 768,
+          "filesize": 296502,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9-768x768.png"
+        },
+        "full": {
+          "file": "Untitled-design-9.png",
+          "width": 1000,
+          "height": 1000,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 763,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-9.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1270",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1270"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 763,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/763"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1250,
+    "date": "2026-01-13T07:21:29",
+    "date_gmt": "2026-01-13T07:21:29",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/2.png"
+    },
+    "modified": "2026-01-13T07:21:29",
+    "modified_gmt": "2026-01-13T07:21:29",
+    "slug": "2-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/practice-areas/2-2/",
+    "title": {
+      "rendered": "2"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1250",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/2.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/2-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/2-300x300.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/2-150x150.png 150w, http://kirundaco.com/wp-content/uploads/2026/01/2-768x768.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/2.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1000,
+      "height": 1000,
+      "file": "2026/01/2.png",
+      "filesize": 303768,
+      "sizes": {
+        "medium": {
+          "file": "2-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 85374,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2-300x300.png"
+        },
+        "thumbnail": {
+          "file": "2-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 24281,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2-150x150.png"
+        },
+        "medium_large": {
+          "file": "2-768x768.png",
+          "width": 768,
+          "height": 768,
+          "filesize": 442332,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2-768x768.png"
+        },
+        "full": {
+          "file": "2.png",
+          "width": 1000,
+          "height": 1000,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 763,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/2.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1250",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1250"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 763,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/763"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1243,
+    "date": "2026-01-13T07:15:43",
+    "date_gmt": "2026-01-13T07:15:43",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/6.png"
+    },
+    "modified": "2026-01-13T07:15:43",
+    "modified_gmt": "2026-01-13T07:15:43",
+    "slug": "6-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/practice-areas/6-2/",
+    "title": {
+      "rendered": "6"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1243",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/6.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/6-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/6-300x300.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/6-150x150.png 150w, http://kirundaco.com/wp-content/uploads/2026/01/6-768x768.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/6.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1000,
+      "height": 1000,
+      "file": "2026/01/6.png",
+      "filesize": 351102,
+      "sizes": {
+        "medium": {
+          "file": "6-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 113272,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/6-300x300.png"
+        },
+        "thumbnail": {
+          "file": "6-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 32774,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/6-150x150.png"
+        },
+        "medium_large": {
+          "file": "6-768x768.png",
+          "width": 768,
+          "height": 768,
+          "filesize": 674912,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/6-768x768.png"
+        },
+        "full": {
+          "file": "6.png",
+          "width": 1000,
+          "height": 1000,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/6.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 763,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/6.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1243",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1243"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 763,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/763"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1242,
+    "date": "2026-01-13T07:15:37",
+    "date_gmt": "2026-01-13T07:15:37",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/5.png"
+    },
+    "modified": "2026-01-13T07:15:37",
+    "modified_gmt": "2026-01-13T07:15:37",
+    "slug": "5-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/practice-areas/5-2/",
+    "title": {
+      "rendered": "5"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1242",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"152\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298-300x152.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298-300x152.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298-768x389.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1000,
+      "height": 507,
+      "file": "2026/01/5-e1768298523298.png",
+      "filesize": 536887,
+      "sizes": {
+        "medium": {
+          "file": "5-e1768298523298-300x152.png",
+          "width": 300,
+          "height": 152,
+          "filesize": 67182,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298-300x152.png"
+        },
+        "thumbnail": {
+          "file": "5-e1768298523298-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 29843,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298-150x150.png"
+        },
+        "medium_large": {
+          "file": "5-e1768298523298-768x389.png",
+          "width": 768,
+          "height": 389,
+          "filesize": 408675,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298-768x389.png"
+        },
+        "full": {
+          "file": "5-e1768298523298.png",
+          "width": 1000,
+          "height": 507,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 763,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/5-e1768298523298.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1242",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1242"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 763,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/763"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1241,
+    "date": "2026-01-13T07:15:28",
+    "date_gmt": "2026-01-13T07:15:28",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/4.png"
+    },
+    "modified": "2026-01-13T07:15:28",
+    "modified_gmt": "2026-01-13T07:15:28",
+    "slug": "4-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/practice-areas/4-2/",
+    "title": {
+      "rendered": "4"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1241",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/4.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/4-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/4-300x300.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/4-150x150.png 150w, http://kirundaco.com/wp-content/uploads/2026/01/4-768x768.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/4.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1000,
+      "height": 1000,
+      "file": "2026/01/4.png",
+      "filesize": 293530,
+      "sizes": {
+        "medium": {
+          "file": "4-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 119367,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/4-300x300.png"
+        },
+        "thumbnail": {
+          "file": "4-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 36643,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/4-150x150.png"
+        },
+        "medium_large": {
+          "file": "4-768x768.png",
+          "width": 768,
+          "height": 768,
+          "filesize": 699695,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/4-768x768.png"
+        },
+        "full": {
+          "file": "4.png",
+          "width": 1000,
+          "height": 1000,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/4.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 763,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/4.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1241",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1241"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 763,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/763"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1239,
+    "date": "2026-01-13T07:15:14",
+    "date_gmt": "2026-01-13T07:15:14",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/1.png"
+    },
+    "modified": "2026-01-13T07:15:14",
+    "modified_gmt": "2026-01-13T07:15:14",
+    "slug": "1-3",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/practice-areas/1-3/",
+    "title": {
+      "rendered": "1"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1239",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/1.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/1-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/1-300x300.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/1-150x150.png 150w, http://kirundaco.com/wp-content/uploads/2026/01/1-768x768.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/1.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1000,
+      "height": 1000,
+      "file": "2026/01/1.png",
+      "filesize": 333955,
+      "sizes": {
+        "medium": {
+          "file": "1-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 121217,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/1-300x300.png"
+        },
+        "thumbnail": {
+          "file": "1-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 37454,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/1-150x150.png"
+        },
+        "medium_large": {
+          "file": "1-768x768.png",
+          "width": 768,
+          "height": 768,
+          "filesize": 630154,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/1-768x768.png"
+        },
+        "full": {
+          "file": "1.png",
+          "width": 1000,
+          "height": 1000,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/1.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 763,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/1.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1239",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1239"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 763,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/763"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1238,
+    "date": "2026-01-13T07:15:04",
+    "date_gmt": "2026-01-13T07:15:04",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/3.png"
+    },
+    "modified": "2026-01-13T07:15:04",
+    "modified_gmt": "2026-01-13T07:15:04",
+    "slug": "3-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/practice-areas/3-2/",
+    "title": {
+      "rendered": "3"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1238",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/3.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/3-300x300.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/3-300x300.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/3-150x150.png 150w, http://kirundaco.com/wp-content/uploads/2026/01/3-768x768.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/3.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1000,
+      "height": 1000,
+      "file": "2026/01/3.png",
+      "filesize": 393755,
+      "sizes": {
+        "medium": {
+          "file": "3-300x300.png",
+          "width": 300,
+          "height": 300,
+          "filesize": 134451,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/3-300x300.png"
+        },
+        "thumbnail": {
+          "file": "3-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 39895,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/3-150x150.png"
+        },
+        "medium_large": {
+          "file": "3-768x768.png",
+          "width": 768,
+          "height": 768,
+          "filesize": 843022,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/3-768x768.png"
+        },
+        "full": {
+          "file": "3.png",
+          "width": 1000,
+          "height": 1000,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/3.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 763,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/3.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1238",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1238"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "page",
+          "id": 763,
+          "href": "http://kirundaco.com/wp-json/wp/v2/pages/763"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1111,
+    "date": "2026-01-12T19:57:14",
+    "date_gmt": "2026-01-12T19:57:14",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_36_2026-01-12-19-57-14_5d881d5c.png"
+    },
+    "modified": "2026-01-12T19:57:14",
+    "modified_gmt": "2026-01-12T19:57:14",
+    "slug": "elementor-post-screenshot_36_2026-01-12-19-57-14_5d881d5c-png",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/elementor-post-screenshot_36_2026-01-12-19-57-14_5d881d5c-png/",
+    "title": {
+      "rendered": "Elementor-post-screenshot_36_2026-01-12-19-57-14_5d881d5c.png"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1111",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_36_2026-01-12-19-57-14_5d881d5c.png'><img loading=\"lazy\" decoding=\"async\" width=\"1\" height=\"1\" src=\"http://kirundaco.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_36_2026-01-12-19-57-14_5d881d5c.png\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {},
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_36_2026-01-12-19-57-14_5d881d5c.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1111",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1111"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1037,
+    "date": "2026-01-12T18:08:16",
+    "date_gmt": "2026-01-12T18:08:16",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/revslider/Renewable-Energy-Hero/hero-thumb.jpg"
+    },
+    "modified": "2026-01-12T18:08:16",
+    "modified_gmt": "2026-01-12T18:08:16",
+    "slug": "hero-thumb-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/hero-thumb-jpg/",
+    "title": {
+      "rendered": "hero-thumb.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1037",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/revslider/Renewable-Energy-Hero/hero-thumb.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"267\" height=\"150\" src=\"http://kirundaco.com/wp-content/uploads/revslider/Renewable-Energy-Hero/hero-thumb.jpg\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 267,
+      "height": 150,
+      "file": "revslider/Renewable-Energy-Hero/hero-thumb.jpg",
+      "filesize": 17707,
+      "sizes": {
+        "thumbnail": {
+          "file": "hero-thumb-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 3940,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/Renewable-Energy-Hero/hero-thumb-150x150.jpg"
+        },
+        "full": {
+          "file": "hero-thumb.jpg",
+          "width": 267,
+          "height": 150,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/Renewable-Energy-Hero/hero-thumb.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/revslider/Renewable-Energy-Hero/hero-thumb.jpg",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1037",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1037"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1006,
+    "date": "2026-01-12T08:58:59",
+    "date_gmt": "2026-01-12T08:58:59",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover.jpg"
+    },
+    "modified": "2026-01-12T08:58:59",
+    "modified_gmt": "2026-01-12T08:58:59",
+    "slug": "beachcover-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/beachcover-jpg/",
+    "title": {
+      "rendered": "beachcover.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1006",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"169\" src=\"http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-300x169.jpg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-300x169.jpg 300w, http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-1024x576.jpg 1024w, http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-768x432.jpg 768w, http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-1536x864.jpg 1536w, http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover.jpg 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 1920,
+      "height": 1080,
+      "file": "revslider/story-block-4/beachcover.jpg",
+      "filesize": 89920,
+      "sizes": {
+        "medium": {
+          "file": "beachcover-300x169.jpg",
+          "width": 300,
+          "height": 169,
+          "filesize": 10986,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-300x169.jpg"
+        },
+        "large": {
+          "file": "beachcover-1024x576.jpg",
+          "width": 1024,
+          "height": 576,
+          "filesize": 89687,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-1024x576.jpg"
+        },
+        "thumbnail": {
+          "file": "beachcover-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 5379,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-150x150.jpg"
+        },
+        "medium_large": {
+          "file": "beachcover-768x432.jpg",
+          "width": 768,
+          "height": 432,
+          "filesize": 55126,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-768x432.jpg"
+        },
+        "1536x1536": {
+          "file": "beachcover-1536x864.jpg",
+          "width": 1536,
+          "height": 864,
+          "filesize": 166401,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover-1536x864.jpg"
+        },
+        "full": {
+          "file": "beachcover.jpg",
+          "width": 1920,
+          "height": 1080,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/beachcover.jpg",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1006",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1006"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1004,
+    "date": "2026-01-12T08:58:58",
+    "date_gmt": "2026-01-12T08:58:58",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/storyblocks_4.jpg"
+    },
+    "modified": "2026-01-12T08:58:58",
+    "modified_gmt": "2026-01-12T08:58:58",
+    "slug": "storyblocks-4-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/storyblocks-4-jpg/",
+    "title": {
+      "rendered": "storyblocks_4.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-1004",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/revslider/story-block-4/storyblocks_4.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"267\" height=\"150\" src=\"http://kirundaco.com/wp-content/uploads/revslider/story-block-4/storyblocks_4.jpg\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 267,
+      "height": 150,
+      "file": "revslider/story-block-4/storyblocks_4.jpg",
+      "filesize": 12553,
+      "sizes": {
+        "thumbnail": {
+          "file": "storyblocks_4-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 7804,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/storyblocks_4-150x150.jpg"
+        },
+        "full": {
+          "file": "storyblocks_4.jpg",
+          "width": 267,
+          "height": 150,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/storyblocks_4.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/revslider/story-block-4/storyblocks_4.jpg",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/1004",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=1004"
+        }
+      ]
+    }
+  },
+  {
+    "id": 958,
+    "date": "2026-01-10T23:51:36",
+    "date_gmt": "2026-01-10T23:51:36",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2025/10/Digests-2.png"
+    },
+    "modified": "2026-01-10T23:51:36",
+    "modified_gmt": "2026-01-10T23:51:36",
+    "slug": "digests-2",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/?attachment_id=958",
+    "title": {
+      "rendered": "Digests (2)"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-958",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2025/10/Digests-2.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"113\" src=\"http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-300x113.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-300x113.png 300w, http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-1024x386.png 1024w, http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-768x290.png 768w, http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-1536x580.png 1536w, http://kirundaco.com/wp-content/uploads/2025/10/Digests-2.png 1900w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1900,
+      "height": 717,
+      "file": "2025/10/Digests-2.png",
+      "filesize": 40200,
+      "sizes": {
+        "medium": {
+          "file": "Digests-2-300x113.png",
+          "width": 300,
+          "height": 113,
+          "filesize": 8220,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-300x113.png"
+        },
+        "large": {
+          "file": "Digests-2-1024x386.png",
+          "width": 1024,
+          "height": 386,
+          "filesize": 37729,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-1024x386.png"
+        },
+        "thumbnail": {
+          "file": "Digests-2-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 5922,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-150x150.png"
+        },
+        "medium_large": {
+          "file": "Digests-2-768x290.png",
+          "width": 768,
+          "height": 290,
+          "filesize": 26004,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-768x290.png"
+        },
+        "1536x1536": {
+          "file": "Digests-2-1536x580.png",
+          "width": 1536,
+          "height": 580,
+          "filesize": 62874,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2025/10/Digests-2-1536x580.png"
+        },
+        "full": {
+          "file": "Digests-2.png",
+          "width": 1900,
+          "height": 717,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2025/10/Digests-2.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": 13,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2025/10/Digests-2.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/958",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=958"
+        }
+      ],
+      "wp:attached-to": [
+        {
+          "embeddable": true,
+          "post_type": "elementor_library",
+          "id": 13,
+          "href": "http://kirundaco.com/wp-json/wp/v2/elementor_library/13"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 950,
+    "date": "2026-01-10T21:48:43",
+    "date_gmt": "2026-01-10T21:48:43",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb3.jpg"
+    },
+    "modified": "2026-01-10T21:48:43",
+    "modified_gmt": "2026-01-10T21:48:43",
+    "slug": "ai-thumb3-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/ai-thumb3-jpg/",
+    "title": {
+      "rendered": "ai-thumb3.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-950",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb3.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"267\" height=\"150\" src=\"http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb3.jpg\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 267,
+      "height": 150,
+      "file": "revslider/ai-particle-cluster/ai-thumb3.jpg",
+      "filesize": 18280,
+      "sizes": {
+        "thumbnail": {
+          "file": "ai-thumb3-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 6209,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb3-150x150.jpg"
+        },
+        "full": {
+          "file": "ai-thumb3.jpg",
+          "width": 267,
+          "height": 150,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb3.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb3.jpg",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/950",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=950"
+        }
+      ]
+    }
+  },
+  {
+    "id": 949,
+    "date": "2026-01-10T21:48:43",
+    "date_gmt": "2026-01-10T21:48:43",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb2.jpg"
+    },
+    "modified": "2026-01-10T21:48:43",
+    "modified_gmt": "2026-01-10T21:48:43",
+    "slug": "ai-thumb2-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/ai-thumb2-jpg/",
+    "title": {
+      "rendered": "ai-thumb2.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-949",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb2.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"267\" height=\"150\" src=\"http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb2.jpg\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 267,
+      "height": 150,
+      "file": "revslider/ai-particle-cluster/ai-thumb2.jpg",
+      "filesize": 15661,
+      "sizes": {
+        "thumbnail": {
+          "file": "ai-thumb2-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 6622,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb2-150x150.jpg"
+        },
+        "full": {
+          "file": "ai-thumb2.jpg",
+          "width": 267,
+          "height": 150,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb2.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb2.jpg",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/949",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=949"
+        }
+      ]
+    }
+  },
+  {
+    "id": 948,
+    "date": "2026-01-10T21:48:42",
+    "date_gmt": "2026-01-10T21:48:42",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb1.jpg"
+    },
+    "modified": "2026-01-10T21:48:42",
+    "modified_gmt": "2026-01-10T21:48:42",
+    "slug": "ai-thumb1-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/ai-thumb1-jpg/",
+    "title": {
+      "rendered": "ai-thumb1.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-948",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb1.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"267\" height=\"150\" src=\"http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb1.jpg\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 267,
+      "height": 150,
+      "file": "revslider/ai-particle-cluster/ai-thumb1.jpg",
+      "filesize": 21686,
+      "sizes": {
+        "thumbnail": {
+          "file": "ai-thumb1-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 6627,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb1-150x150.jpg"
+        },
+        "full": {
+          "file": "ai-thumb1.jpg",
+          "width": 267,
+          "height": 150,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb1.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/revslider/ai-particle-cluster/ai-thumb1.jpg",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/948",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=948"
+        }
+      ]
+    }
+  },
+  {
+    "id": 947,
+    "date": "2026-01-10T21:08:10",
+    "date_gmt": "2026-01-10T21:08:10",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/Digests-1.png"
+    },
+    "modified": "2026-01-10T21:08:10",
+    "modified_gmt": "2026-01-10T21:08:10",
+    "slug": "digests-1",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/digests-1/",
+    "title": {
+      "rendered": "Digests (1)"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-947",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/Digests-1.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"113\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-300x113.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-300x113.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-1024x386.png 1024w, http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-768x290.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-1536x580.png 1536w, http://kirundaco.com/wp-content/uploads/2026/01/Digests-1.png 1900w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1900,
+      "height": 717,
+      "file": "2026/01/Digests-1.png",
+      "filesize": 49198,
+      "sizes": {
+        "medium": {
+          "file": "Digests-1-300x113.png",
+          "width": 300,
+          "height": 113,
+          "filesize": 6261,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-300x113.png"
+        },
+        "large": {
+          "file": "Digests-1-1024x386.png",
+          "width": 1024,
+          "height": 386,
+          "filesize": 28510,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-1024x386.png"
+        },
+        "thumbnail": {
+          "file": "Digests-1-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 4439,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-150x150.png"
+        },
+        "medium_large": {
+          "file": "Digests-1-768x290.png",
+          "width": 768,
+          "height": 290,
+          "filesize": 19977,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-768x290.png"
+        },
+        "1536x1536": {
+          "file": "Digests-1-1536x580.png",
+          "width": 1536,
+          "height": 580,
+          "filesize": 48892,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Digests-1-1536x580.png"
+        },
+        "full": {
+          "file": "Digests-1.png",
+          "width": 1900,
+          "height": 717,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Digests-1.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Digests-1.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/947",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=947"
+        }
+      ]
+    }
+  },
+  {
+    "id": 943,
+    "date": "2026-01-10T20:30:42",
+    "date_gmt": "2026-01-10T20:30:42",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8.png"
+    },
+    "modified": "2026-01-10T20:30:42",
+    "modified_gmt": "2026-01-10T20:30:42",
+    "slug": "untitled-design-8",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/untitled-design-8/",
+    "title": {
+      "rendered": "Untitled design (8)"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-943",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"168\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-300x168.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-300x168.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-1024x574.png 1024w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-768x430.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-1536x861.png 1536w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8.png 1927w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1927,
+      "height": 1080,
+      "file": "2026/01/Untitled-design-8.png",
+      "filesize": 1009642,
+      "sizes": {
+        "medium": {
+          "file": "Untitled-design-8-300x168.png",
+          "width": 300,
+          "height": 168,
+          "filesize": 74200,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-300x168.png"
+        },
+        "large": {
+          "file": "Untitled-design-8-1024x574.png",
+          "width": 1024,
+          "height": 574,
+          "filesize": 761990,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-1024x574.png"
+        },
+        "thumbnail": {
+          "file": "Untitled-design-8-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 30485,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-150x150.png"
+        },
+        "medium_large": {
+          "file": "Untitled-design-8-768x430.png",
+          "width": 768,
+          "height": 430,
+          "filesize": 441114,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-768x430.png"
+        },
+        "1536x1536": {
+          "file": "Untitled-design-8-1536x861.png",
+          "width": 1536,
+          "height": 861,
+          "filesize": 1604612,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8-1536x861.png"
+        },
+        "full": {
+          "file": "Untitled-design-8.png",
+          "width": 1927,
+          "height": 1080,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-8.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/943",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=943"
+        }
+      ]
+    }
+  },
+  {
+    "id": 942,
+    "date": "2026-01-10T20:20:36",
+    "date_gmt": "2026-01-10T20:20:36",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7.png"
+    },
+    "modified": "2026-01-10T20:20:36",
+    "modified_gmt": "2026-01-10T20:20:36",
+    "slug": "untitled-design-7",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/untitled-design-7/",
+    "title": {
+      "rendered": "Untitled design (7)"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-942",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"168\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-300x168.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-300x168.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-1024x574.png 1024w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-768x430.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-1536x861.png 1536w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7.png 1927w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1927,
+      "height": 1080,
+      "file": "2026/01/Untitled-design-7.png",
+      "filesize": 625340,
+      "sizes": {
+        "medium": {
+          "file": "Untitled-design-7-300x168.png",
+          "width": 300,
+          "height": 168,
+          "filesize": 80936,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-300x168.png"
+        },
+        "large": {
+          "file": "Untitled-design-7-1024x574.png",
+          "width": 1024,
+          "height": 574,
+          "filesize": 835580,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-1024x574.png"
+        },
+        "thumbnail": {
+          "file": "Untitled-design-7-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 36803,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-150x150.png"
+        },
+        "medium_large": {
+          "file": "Untitled-design-7-768x430.png",
+          "width": 768,
+          "height": 430,
+          "filesize": 469839,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-768x430.png"
+        },
+        "1536x1536": {
+          "file": "Untitled-design-7-1536x861.png",
+          "width": 1536,
+          "height": 861,
+          "filesize": 2023887,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7-1536x861.png"
+        },
+        "full": {
+          "file": "Untitled-design-7.png",
+          "width": 1927,
+          "height": 1080,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-7.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/942",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=942"
+        }
+      ]
+    }
+  },
+  {
+    "id": 941,
+    "date": "2026-01-10T20:19:37",
+    "date_gmt": "2026-01-10T20:19:37",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6.png"
+    },
+    "modified": "2026-01-10T20:19:37",
+    "modified_gmt": "2026-01-10T20:19:37",
+    "slug": "untitled-design-6",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/untitled-design-6/",
+    "title": {
+      "rendered": "Untitled design (6)"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-941",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"168\" src=\"http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-300x168.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-300x168.png 300w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-1024x574.png 1024w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-768x430.png 768w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-1536x861.png 1536w, http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6.png 1927w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 1927,
+      "height": 1080,
+      "file": "2026/01/Untitled-design-6.png",
+      "filesize": 1139384,
+      "sizes": {
+        "medium": {
+          "file": "Untitled-design-6-300x168.png",
+          "width": 300,
+          "height": 168,
+          "filesize": 92661,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-300x168.png"
+        },
+        "large": {
+          "file": "Untitled-design-6-1024x574.png",
+          "width": 1024,
+          "height": 574,
+          "filesize": 980993,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-1024x574.png"
+        },
+        "thumbnail": {
+          "file": "Untitled-design-6-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 38017,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-150x150.png"
+        },
+        "medium_large": {
+          "file": "Untitled-design-6-768x430.png",
+          "width": 768,
+          "height": 430,
+          "filesize": 560622,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-768x430.png"
+        },
+        "1536x1536": {
+          "file": "Untitled-design-6-1536x861.png",
+          "width": 1536,
+          "height": 861,
+          "filesize": 2161310,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6-1536x861.png"
+        },
+        "full": {
+          "file": "Untitled-design-6.png",
+          "width": 1927,
+          "height": 1080,
+          "mime_type": "image/png",
+          "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/2026/01/Untitled-design-6.png",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/941",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=941"
+        }
+      ]
+    }
+  },
+  {
+    "id": 920,
+    "date": "2026-01-10T19:36:06",
+    "date_gmt": "2026-01-10T19:36:06",
+    "guid": {
+      "rendered": "http://kirundaco.com/wp-content/uploads/revslider/Elegant-Perfume-Shop-Slider-Template/intro-thumb.jpg"
+    },
+    "modified": "2026-01-10T19:36:06",
+    "modified_gmt": "2026-01-10T19:36:06",
+    "slug": "intro-thumb-jpg",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "http://kirundaco.com/intro-thumb-jpg/",
+    "title": {
+      "rendered": "intro-thumb.jpg"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": ""
+    },
+    "class_list": [
+      "post-920",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='http://kirundaco.com/wp-content/uploads/revslider/Elegant-Perfume-Shop-Slider-Template/intro-thumb.jpg'><img loading=\"lazy\" decoding=\"async\" width=\"267\" height=\"150\" src=\"http://kirundaco.com/wp-content/uploads/revslider/Elegant-Perfume-Shop-Slider-Template/intro-thumb.jpg\" class=\"attachment-medium size-medium\" alt=\"\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 267,
+      "height": 150,
+      "file": "revslider/Elegant-Perfume-Shop-Slider-Template/intro-thumb.jpg",
+      "filesize": 8738,
+      "sizes": {
+        "thumbnail": {
+          "file": "intro-thumb-150x150.jpg",
+          "width": 150,
+          "height": 150,
+          "filesize": 7301,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/Elegant-Perfume-Shop-Slider-Template/intro-thumb-150x150.jpg"
+        },
+        "full": {
+          "file": "intro-thumb.jpg",
+          "width": 267,
+          "height": 150,
+          "mime_type": "image/jpeg",
+          "source_url": "http://kirundaco.com/wp-content/uploads/revslider/Elegant-Perfume-Shop-Slider-Template/intro-thumb.jpg"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": []
+      }
+    },
+    "post": null,
+    "source_url": "http://kirundaco.com/wp-content/uploads/revslider/Elegant-Perfume-Shop-Slider-Template/intro-thumb.jpg",
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media/920",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=920"
+        }
+      ]
+    }
+  }
+]

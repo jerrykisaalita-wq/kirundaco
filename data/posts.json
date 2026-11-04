@@ -1,0 +1,602 @@
+[
+  {
+    "id": 292,
+    "date": "2025-10-12T19:17:18",
+    "date_gmt": "2025-10-12T19:17:18",
+    "guid": {
+      "rendered": "http://kirundaco.com/?p=292"
+    },
+    "modified": "2025-10-12T19:17:29",
+    "modified_gmt": "2025-10-12T19:17:29",
+    "slug": "appraising-the-new-english-arbitration-act-2025-and-some-lessons-for-nigeria",
+    "status": "publish",
+    "type": "post",
+    "link": "http://kirundaco.com/2025/10/12/appraising-the-new-english-arbitration-act-2025-and-some-lessons-for-nigeria/",
+    "title": {
+      "rendered": "Appraising the New English Arbitration Act 2025 and Some Lessons for Nigeria"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>The English Arbitration Act 2025, which came into force on 1 August 2025, introduces reforms that Nigeria can draw from as it strengthens its own Arbitration and Mediation Act 2023 (AMA). </p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "open",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": "",
+      "footnotes": ""
+    },
+    "categories": [
+      8
+    ],
+    "tags": [],
+    "class_list": [
+      "post-292",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "hentry",
+      "category-knowledge-center"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/292",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=292"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/292/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 298,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/292/revisions/298"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media?parent=292"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/categories?post=292"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/tags?post=292"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 291,
+    "date": "2025-10-12T19:15:55",
+    "date_gmt": "2025-10-12T19:15:55",
+    "guid": {
+      "rendered": "http://kirundaco.com/?p=291"
+    },
+    "modified": "2025-10-12T19:17:44",
+    "modified_gmt": "2025-10-12T19:17:44",
+    "slug": "the-flight-disruptions-puzzle-a-guide-to-passenger-rights-and-airline-obligations",
+    "status": "publish",
+    "type": "post",
+    "link": "http://kirundaco.com/2025/10/12/the-flight-disruptions-puzzle-a-guide-to-passenger-rights-and-airline-obligations/",
+    "title": {
+      "rendered": "The Flight Disruptions Puzzle: A Guide to Passenger Rights and Airline Obligations"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>Flight disruptions are a common occurrence in Nigeria, often resulting in considerable inconvenience for passengers and posing complex legal, financial, and reputational challenges for airlines.</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "open",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": "",
+      "footnotes": ""
+    },
+    "categories": [
+      8
+    ],
+    "tags": [],
+    "class_list": [
+      "post-291",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "hentry",
+      "category-knowledge-center"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/291",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=291"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/291/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 297,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/291/revisions/297"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media?parent=291"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/categories?post=291"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/tags?post=291"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 290,
+    "date": "2025-10-12T19:15:16",
+    "date_gmt": "2025-10-12T19:15:16",
+    "guid": {
+      "rendered": "http://kirundaco.com/?p=290"
+    },
+    "modified": "2025-10-12T19:17:09",
+    "modified_gmt": "2025-10-12T19:17:09",
+    "slug": "templars-transcripts-tax-digest-october-2025",
+    "status": "publish",
+    "type": "post",
+    "link": "http://kirundaco.com/2025/10/12/templars-transcripts-tax-digest-october-2025/",
+    "title": {
+      "rendered": "TEMPLARS Transcripts: Tax Digest | October 2025"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>In the October 2025 issue of TEMPLARS Tax Transcripts, our Tax Practice highlights notable developments in tax policy, administration, and case law.</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "open",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": "",
+      "footnotes": ""
+    },
+    "categories": [
+      8
+    ],
+    "tags": [],
+    "class_list": [
+      "post-290",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "hentry",
+      "category-knowledge-center"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/290",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=290"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/290/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 296,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/290/revisions/296"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media?parent=290"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/categories?post=290"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/tags?post=290"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 139,
+    "date": "2025-10-12T13:54:31",
+    "date_gmt": "2025-10-12T13:54:31",
+    "guid": {
+      "rendered": "http://kirundaco.com/?p=139"
+    },
+    "modified": "2025-10-12T13:54:31",
+    "modified_gmt": "2025-10-12T13:54:31",
+    "slug": "templars-ghana-advises-evercorp-industries-on-landmark-acquisition-of-metropolitan-ghana-entities-from-momentum-group",
+    "status": "publish",
+    "type": "post",
+    "link": "http://kirundaco.com/2025/10/12/templars-ghana-advises-evercorp-industries-on-landmark-acquisition-of-metropolitan-ghana-entities-from-momentum-group/",
+    "title": {
+      "rendered": "TEMPLARS (Ghana) Advises EverCorp Industries on Landmark Acquisition of Metropolitan Ghana Entities from Momentum Group"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "open",
+    "sticky": false,
+    "template": "elementor_canvas",
+    "format": "standard",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": "",
+      "footnotes": ""
+    },
+    "categories": [
+      1
+    ],
+    "tags": [],
+    "class_list": [
+      "post-139",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "hentry",
+      "category-uncategorized"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/139",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=139"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/139/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 140,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/139/revisions/140"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media?parent=139"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/categories?post=139"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/tags?post=139"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "date": "2025-10-12T11:46:14",
+    "date_gmt": "2025-10-12T11:46:14",
+    "guid": {
+      "rendered": "http://kirundaco.com/?p=83"
+    },
+    "modified": "2025-10-12T11:47:46",
+    "modified_gmt": "2025-10-12T11:47:46",
+    "slug": "templars-partner-olufemi-oyewole-sworn-in-as-senior-advocate-of-nigeria",
+    "status": "publish",
+    "type": "post",
+    "link": "http://kirundaco.com/2025/10/12/templars-partner-olufemi-oyewole-sworn-in-as-senior-advocate-of-nigeria/",
+    "title": {
+      "rendered": "TEMPLARS Partner, Olufemi Oyewole, Sworn in as Senior Advocate of Nigeria"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "open",
+    "sticky": false,
+    "template": "elementor_canvas",
+    "format": "standard",
+    "meta": {
+      "pagelayer_contact_templates": [],
+      "_pagelayer_content": "",
+      "footnotes": ""
+    },
+    "categories": [
+      1
+    ],
+    "tags": [],
+    "class_list": [
+      "post-83",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "hentry",
+      "category-uncategorized"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/83",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/comments?post=83"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/83/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 84,
+          "href": "http://kirundaco.com/wp-json/wp/v2/posts/83/revisions/84"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "http://kirundaco.com/wp-json/wp/v2/media?parent=83"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/categories?post=83"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "http://kirundaco.com/wp-json/wp/v2/tags?post=83"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

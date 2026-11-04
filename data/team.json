@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Robert Kirunda",
+    "role": "Managing Partner",
+    "image_file": "1-2.png",
+    "image_path": "g:\\law website\\images\\1-2.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/01/1-2.png",
+    "is_leadership": true,
+    "bio": "Founding Partner and Managing Partner leading practice strategies across tax law, dispute resolution, advisory, and corporate structuring."
+  },
+  {
+    "name": "Muziki Moses",
+    "role": "Senior Associate",
+    "image_file": "3.png",
+    "image_path": "g:\\law website\\images\\3.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/09/3.png",
+    "is_leadership": false,
+    "bio": "Senior Associate specializing in litigation, commercial disputes, and client advocacy."
+  },
+  {
+    "name": "Olga Karungi",
+    "role": "Associate",
+    "image_file": "2.png",
+    "image_path": "g:\\law website\\images\\2.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/09/2.png",
+    "is_leadership": false,
+    "bio": "Associate specializing in advisory, science & technology, tax law, and intellectual property."
+  },
+  {
+    "name": "Lillian Drabo",
+    "role": "Special Counsel",
+    "image_file": "4.png",
+    "image_path": "g:\\law website\\images\\4.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/09/4.png",
+    "is_leadership": true,
+    "bio": "Special Counsel offering high-level strategic guidance on regulatory compliance, governance, and institutional matters."
+  },
+  {
+    "name": "Ntende J Daniel",
+    "role": "Associate",
+    "image_file": "8.png",
+    "image_path": "g:\\law website\\images\\8.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/09/8.png",
+    "is_leadership": false,
+    "bio": "Associate handling research, commercial drafting, and regulatory affairs."
+  },
+  {
+    "name": "Mawanda Michelle",
+    "role": "Associate",
+    "image_file": "9.png",
+    "image_path": "g:\\law website\\images\\9.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/09/9.png",
+    "is_leadership": false,
+    "bio": "Associate focused on corporate commercial legal services and dispute management."
+  },
+  {
+    "name": "Mwondha Dean Micheal",
+    "role": "Associate",
+    "image_file": "11.png",
+    "image_path": "g:\\law website\\images\\11.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/09/11.png",
+    "is_leadership": false,
+    "bio": "Associate supporting commercial litigation, intellectual property, and client advisory."
+  },
+  {
+    "name": "David Okello Owiny",
+    "role": "Associate",
+    "image_file": "10.png",
+    "image_path": "g:\\law website\\images\\10.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/09/10.png",
+    "is_leadership": false,
+    "bio": "Associate engaged in dispute resolution, legal drafting, and client representation."
+  },
+  {
+    "name": "Kamanyire Muhamad",
+    "role": "Administrator",
+    "image_file": "5.png",
+    "image_path": "g:\\law website\\images\\5.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/09/5.png",
+    "is_leadership": false,
+    "bio": "Practice administration, operations, and client service management."
+  },
+  {
+    "name": "Bridget Paaya",
+    "role": "Administrator",
+    "image_file": "7.png",
+    "image_path": "g:\\law website\\images\\7.png",
+    "original_url": "http://kirundaco.com/wp-content/uploads/2026/09/7.png",
+    "is_leadership": false,
+    "bio": "Practice administration, firm communications, and operational logistics."
+  }
+]

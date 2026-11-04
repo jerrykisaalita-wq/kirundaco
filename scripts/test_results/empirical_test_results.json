@@ -1,0 +1,890 @@
+{
+  "timestamp": "2026-11-03T01:24:02.279Z",
+  "routesTested": [
+    {
+      "route": "/about-us",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "About",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 550.5,
+        "headerRect": {
+          "top": 16,
+          "left": 184.265625,
+          "right": 1255.75,
+          "width": 1071.484375,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "About",
+        "activeLinkColor": "rgb(17, 17, 17)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 184.265625,
+          "right": 1255.75,
+          "width": 1071.484375,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 18.883060964594996,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/barristers",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Advocates",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 386,
+        "headerRect": {
+          "top": 16,
+          "left": 183.828125,
+          "right": 1256.1875,
+          "width": 1072.359375,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "Advocates",
+        "activeLinkColor": "rgb(17, 17, 17)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 183.828125,
+          "right": 1256.1875,
+          "width": 1072.359375,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 18.883060964594996,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/specialties",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Practice Areas",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 414,
+        "headerRect": {
+          "top": 16,
+          "left": 183.296875,
+          "right": 1256.71875,
+          "width": 1073.421875,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "Practice Areas",
+        "activeLinkColor": "rgb(17, 17, 17)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 183.296875,
+          "right": 1256.71875,
+          "width": 1073.421875,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 18.883060964594996,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/contact",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Home",
+        "activeLinkColor": "rgba(255, 255, 255, 0.9)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 402,
+        "headerRect": {
+          "top": 16,
+          "left": 184.78125,
+          "right": 1255.21875,
+          "width": 1070.4375,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "Home",
+        "activeLinkColor": "rgb(39, 39, 39)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 184.78125,
+          "right": 1255.21875,
+          "width": 1070.4375,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 14.938418916797357,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/insights",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Insights",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 386,
+        "headerRect": {
+          "top": 16,
+          "left": 183.75,
+          "right": 1256.25,
+          "width": 1072.5,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "Insights",
+        "activeLinkColor": "rgb(17, 17, 17)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 183.75,
+          "right": 1256.25,
+          "width": 1072.5,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 18.883060964594996,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/privacy-statement",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Home",
+        "activeLinkColor": "rgba(255, 255, 255, 0.9)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(31, 31, 31)",
+        "firstSectionBottom": 316,
+        "headerRect": {
+          "top": 16,
+          "left": 184.78125,
+          "right": 1255.21875,
+          "width": 1070.4375,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.058057063419707,
+        "activeLinkContrast": 18.058057063419707,
+        "inactiveLinkContrast": 14.73799311392161,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "Home",
+        "activeLinkColor": "rgb(39, 39, 39)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 184.78125,
+          "right": 1255.21875,
+          "width": 1070.4375,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 14.938418916797357,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Home",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "About",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(12, 13, 15)",
+        "firstSectionBottom": 3600,
+        "headerRect": {
+          "top": 16,
+          "left": 184.453125,
+          "right": 1255.546875,
+          "width": 1071.09375,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.86724759448951,
+        "activeLinkContrast": 18.86724759448951,
+        "inactiveLinkContrast": 15.267546977964221,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 4200,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Home",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "About",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 184.453125,
+          "right": 1255.546875,
+          "width": 1071.09375,
+          "height": 48.6875
+        },
+        "brandContrast": 7.453999455472923,
+        "activeLinkContrast": 7.453999455472923,
+        "inactiveLinkContrast": 7.453999455472923,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/international",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "International",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 402,
+        "headerRect": {
+          "top": 16,
+          "left": 183.234375,
+          "right": 1256.765625,
+          "width": 1073.53125,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "International",
+        "activeLinkColor": "rgb(17, 17, 17)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 183.234375,
+          "right": 1256.765625,
+          "width": 1073.53125,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 18.883060964594996,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/clerk",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Administration",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 554.328125,
+        "headerRect": {
+          "top": 16,
+          "left": 183.046875,
+          "right": 1256.96875,
+          "width": 1073.921875,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "Administration",
+        "activeLinkColor": "rgb(17, 17, 17)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 183.046875,
+          "right": 1256.96875,
+          "width": 1073.921875,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 18.883060964594996,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/readership",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Careers",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 464,
+        "headerRect": {
+          "top": 16,
+          "left": 184.046875,
+          "right": 1255.953125,
+          "width": 1071.90625,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Careers",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 184.046875,
+          "right": 1255.953125,
+          "width": 1071.90625,
+          "height": 48.6875
+        },
+        "brandContrast": 7.453999455472923,
+        "activeLinkContrast": 7.453999455472923,
+        "inactiveLinkContrast": 7.453999455472923,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/barristers/sarah-namubiru",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Advocates",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 386,
+        "headerRect": {
+          "top": 16,
+          "left": 183.828125,
+          "right": 1256.1875,
+          "width": 1072.359375,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "Advocates",
+        "activeLinkColor": "rgb(17, 17, 17)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 183.828125,
+          "right": 1256.1875,
+          "width": 1072.359375,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 18.883060964594996,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    },
+    {
+      "route": "/insights/cross-border-insolvency-ea-framework",
+      "top": {
+        "scrollY": 0,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(18, 19, 23, 0.72)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(255, 255, 255)",
+        "activeLinkText": "Insights",
+        "activeLinkColor": "rgb(255, 255, 255)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgba(255, 255, 255, 0.9)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "firstSectionBg": "rgb(23, 23, 23)",
+        "firstSectionBottom": 386,
+        "headerRect": {
+          "top": 16,
+          "left": 183.75,
+          "right": 1256.25,
+          "width": 1072.5,
+          "height": 48.6875
+        },
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "brandContrast": 18.419047043569318,
+        "activeLinkContrast": 18.419047043569318,
+        "inactiveLinkContrast": 15.00333914026658,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "scrolled": {
+        "scrollY": 600,
+        "headerClasses": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+        "headerBg": "rgba(255, 255, 255, 0.88)",
+        "brandText": "Kirunda & Co.",
+        "brandColor": "rgb(23, 23, 23)",
+        "activeLinkText": "Insights",
+        "activeLinkColor": "rgb(17, 17, 17)",
+        "inactiveLinkText": "Home",
+        "inactiveLinkColor": "rgb(39, 39, 39)",
+        "ctaBg": "rgb(206, 172, 138)",
+        "ctaColor": "rgb(23, 23, 23)",
+        "headerRect": {
+          "top": 16,
+          "left": 183.75,
+          "right": 1256.25,
+          "width": 1072.5,
+          "height": 48.6875
+        },
+        "brandContrast": 17.9278402530276,
+        "activeLinkContrast": 18.883060964594996,
+        "inactiveLinkContrast": 14.938418916797357,
+        "ctaContrast": 8.445180178212718,
+        "passAA": true,
+        "passAAA": true
+      },
+      "clipped": false
+    }
+  ],
+  "reversalTest": {
+    "pass": true,
+    "midScrollClass": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-light py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl",
+    "returnedClass": "pointer-events-auto w-fit max-w-[96vw] lg:max-w-6xl mx-auto rounded-full transition-all duration-300 overflow-hidden apple-liquid-glass apple-liquid-glass-dark py-1.5 sm:py-2 px-4 sm:px-6 flex items-center justify-between gap-4 sm:gap-7 lg:gap-9 shadow-xl"
+  },
+  "mobileTests": [
+    {
+      "viewport": "iPhone 14/15",
+      "metrics": {
+        "overlayVisible": true,
+        "bodyOverflow": "hidden",
+        "hasPillClass": false,
+        "borderRadius": "24px 24px 0px 0px",
+        "backgroundColor": "rgba(23, 23, 23, 0.95)",
+        "titleText": "Kirunda & Co. Advocates",
+        "titleColor": "rgb(255, 255, 255)",
+        "closeBtnVisible": true,
+        "closeBtnRect": {
+          "top": 276,
+          "left": 332,
+          "width": 34,
+          "height": 34
+        },
+        "linkCount": 8,
+        "links": [
+          {
+            "text": "Home",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(255, 255, 255, 0.2)"
+          },
+          {
+            "text": "About",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Advocates",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Practice Areas",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "International",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Administration",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Careers",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Insights",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "briefBtnVisible": true,
+        "briefBtnText": "Submit Electronic Brief",
+        "briefBtnBg": "rgb(206, 172, 138)",
+        "briefBtnColor": "rgb(39, 39, 39)",
+        "drawerRect": {
+          "top": 251,
+          "bottom": 844,
+          "width": 390,
+          "height": 593
+        },
+        "windowHeight": 844,
+        "windowWidth": 390
+      },
+      "titleContrast": 18.096211979655724,
+      "briefContrast": 7.036968064721003,
+      "closeRestoredScroll": true,
+      "pass": true
+    },
+    {
+      "viewport": "iPhone SE (compact)",
+      "metrics": {
+        "overlayVisible": true,
+        "bodyOverflow": "hidden",
+        "hasPillClass": false,
+        "borderRadius": "24px 24px 0px 0px",
+        "backgroundColor": "rgba(23, 23, 23, 0.95)",
+        "titleText": "Kirunda & Co. Advocates",
+        "titleColor": "rgb(255, 255, 255)",
+        "closeBtnVisible": true,
+        "closeBtnRect": {
+          "top": 125.0625,
+          "left": 317,
+          "width": 34,
+          "height": 34
+        },
+        "linkCount": 8,
+        "links": [
+          {
+            "text": "Home",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(255, 255, 255, 0.2)"
+          },
+          {
+            "text": "About",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Advocates",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Practice Areas",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "International",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Administration",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Careers",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "Insights",
+            "color": "rgba(255, 255, 255, 0.8)",
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "briefBtnVisible": true,
+        "briefBtnText": "Submit Electronic Brief",
+        "briefBtnBg": "rgb(206, 172, 138)",
+        "briefBtnColor": "rgb(39, 39, 39)",
+        "drawerRect": {
+          "top": 100.0625,
+          "bottom": 667,
+          "width": 375,
+          "height": 566.9375
+        },
+        "windowHeight": 667,
+        "windowWidth": 375
+      },
+      "titleContrast": 18.096211979655724,
+      "briefContrast": 7.036968064721003,
+      "closeRestoredScroll": true,
+      "pass": true
+    }
+  ],
+  "clippingTests": [],
+  "consoleErrors": []
+}

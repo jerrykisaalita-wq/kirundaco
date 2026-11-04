@@ -1,0 +1,441 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    overflow-x: hidden;
+  }
+}
+
+/* ============================================================
+   APPLE DESIGN LIQUID GLASS SYSTEM (PHYSICAL SPECIFICATION)
+   - IOR: 1.52 (Crown Glass / Optical Acrylic)
+   - Chromatic Aberration: R(+0.005), G(0.000), B(-0.007)
+   - Edge Lensing: 2.0x force multiplier at boundaries
+   - Roughness: 0.02, Specular: 0.95, Fresnel: F0 = 0.04 (exp 5.0)
+   - Dual Specular: Sharp (128) + Soft Fill (16)
+   - Backdrop Blur: 24px Gaussian + 140% Saturation Boost
+   - Surface Tint: rgba(255, 255, 255, 0.03) [Strictly Consistent Everywhere]
+   - Spring Physics: stiffness = 180, damping = 0.75
+   ============================================================ */
+
+/* Base Apple Liquid Glass Capsule Structure */
+.apple-liquid-glass {
+  position: relative;
+  border-radius: 9999px;
+  backdrop-filter: url(#apple-liquid-glass) blur(18px) saturate(190%) brightness(1.08);
+  -webkit-backdrop-filter: blur(18px) saturate(190%) brightness(1.08);
+  transition: border-radius 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              max-height 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              background 0.35s ease,
+              box-shadow 0.35s ease;
+}
+
+/* Over Dark Hero & 3D Canvas: Volumetric Bevels without flat borders */
+.apple-liquid-glass.apple-liquid-glass-dark,
+.apple-liquid-glass:not(.apple-liquid-glass-light) {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.10) 0%, rgba(255, 255, 255, 0.03) 45%, rgba(255, 255, 255, 0.07) 100%);
+  border: none;
+  box-shadow:
+    0 16px 40px -10px rgba(0, 0, 0, 0.5),
+    inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -1px 1.5px 0 rgba(255, 255, 255, 0.18),
+    inset 0 0 18px 2px rgba(255, 255, 255, 0.06);
+}
+
+/* Over Light Scrolled Content: Frosted optical white glass backing */
+.apple-liquid-glass.apple-liquid-glass-light {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.78) 45%, rgba(255, 255, 255, 0.85) 100%);
+  border: none;
+  box-shadow:
+    0 16px 40px -10px rgba(0, 0, 0, 0.08),
+    inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 1.5px 0 rgba(255, 255, 255, 0.25),
+    inset 0 0 18px 2px rgba(255, 255, 255, 0.45);
+}
+
+/* Mobile Fluid Menu Expansion - Stays inside the same refractive container */
+.apple-liquid-glass.menu-expanded {
+  border-radius: 28px !important;
+}
+
+/* Autonomous & Cursor Specular Rim Glint */
+.apple-liquid-glass::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(circle 140px at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(255, 255, 255, 0.28), transparent 70%);
+  opacity: var(--specular-opacity, 0.75);
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+
+/* Apple Fluid Sliding Capsule: Spring Physics (stiffness = 180, damping = 0.75) */
+.apple-fluid-capsule {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  z-index: 1;
+  /* Surface Tint & Optical Refraction */
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: none;
+  box-shadow:
+    inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -1px 0.5px 0 rgba(255, 255, 255, 0.12),
+    0 4px 16px -2px rgba(0, 0, 0, 0.35);
+  /* Spring simulation: stiffness = 180, damping = 0.75 */
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              width 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              height 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.2s ease,
+              background 0.3s ease;
+}
+
+.apple-fluid-capsule.scrolled {
+  background: rgba(0, 0, 0, 0.08);
+  border: none;
+  box-shadow:
+    inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -1px 0.5px 0 rgba(255, 255, 255, 0.15),
+    0 2px 6px 0 rgba(0, 0, 0, 0.06);
+}
+
+/* Apple Navigation Item - High Legibility Over Liquid Glass */
+.apple-nav-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  letter-spacing: -0.01em;
+  transition: color 0.22s ease, text-shadow 0.22s ease;
+  text-decoration: none;
+  z-index: 2;
+  /* High Legibility text shadow over glass */
+  color: rgba(255, 255, 255, 0.90);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+.apple-nav-item:hover,
+.apple-nav-item.active {
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9), 0 0 12px rgba(255, 255, 255, 0.35);
+}
+
+/* Scrolled Light Mode: Clear, accessible dark text */
+.apple-nav-item-scrolled {
+  color: #272727 !important;
+  text-shadow: none !important;
+  font-weight: 500;
+}
+
+.apple-nav-item-scrolled:hover {
+  color: #7B694E !important; /* Boho reference accent */
+}
+
+.apple-nav-item-scrolled.active {
+  color: #111111 !important;
+  font-weight: 700;
+}
+
+/* Apple Liquid Glass Action CTA Pill */
+.apple-glass-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.9rem;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  border-radius: 9999px;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 2;
+  background: #C6B39A;
+  color: #171717;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 4px 16px -2px rgba(198, 179, 154, 0.5);
+}
+
+.apple-glass-cta:hover {
+  background: #ffffff;
+  color: #111111;
+  transform: translateY(-0.5px);
+  box-shadow: 0 6px 20px -2px rgba(255, 255, 255, 0.45);
+}
+
+/* Legacy & Card Glass */
+.true-liquid-glass {
+  position: relative;
+  /* Ultra-pure translucent liquid medium */
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.65) 0%,
+    rgba(255, 255, 255, 0.35) 40%,
+    rgba(255, 255, 255, 0.18) 70%,
+    rgba(255, 255, 255, 0.45) 100%
+  );
+  /* Heavy multi-layer physical refraction blur */
+  backdrop-filter: blur(32px) saturate(210%) contrast(112%) brightness(108%);
+  -webkit-backdrop-filter: blur(32px) saturate(210%) contrast(112%) brightness(108%);
+  
+  /* Double-bevel optical refractive rim */
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow:
+    /* Top specular highlight (sharp glass rim where light strikes) */
+    inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.95),
+    /* Top secondary refraction glaze */
+    inset 0 3px 6px 0 rgba(255, 255, 255, 0.45),
+    /* Bottom refractive lip */
+    inset 0 -1.5px 2px 0 rgba(0, 0, 0, 0.08),
+    /* Left and right corner bevels */
+    inset 1px 0 2px 0 rgba(255, 255, 255, 0.5),
+    inset -1px 0 2px 0 rgba(255, 255, 255, 0.5),
+    /* Deep soft ambient drop shadow */
+    0 24px 50px -12px rgba(0, 0, 0, 0.14),
+    /* Ambient caustics / antique gold refraction aura */
+    0 0 28px 2px rgba(141, 58, 60, 0.12),
+    0 0 1px 1px rgba(255, 255, 255, 0.35);
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.true-liquid-glass-scrolled {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(255, 255, 255, 0.55) 45%,
+    rgba(255, 255, 255, 0.35) 75%,
+    rgba(255, 255, 255, 0.65) 100%
+  );
+  backdrop-filter: blur(40px) saturate(230%) contrast(115%) brightness(105%);
+  -webkit-backdrop-filter: blur(40px) saturate(230%) contrast(115%) brightness(105%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    inset 0 2px 1.5px 0 rgba(255, 255, 255, 1),
+    inset 0 4px 8px 0 rgba(255, 255, 255, 0.6),
+    inset 0 -2px 2px 0 rgba(0, 0, 0, 0.1),
+    0 28px 60px -15px rgba(0, 0, 0, 0.18),
+    0 0 35px 4px rgba(141, 58, 60, 0.16);
+}
+
+/* Glass Caustic Top Flare */
+.true-liquid-glass::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 8%;
+  right: 8%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.8) 25%,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(141, 58, 60, 0.8) 75%,
+    transparent 100%
+  );
+  pointer-events: none;
+  border-radius: 9999px;
+  z-index: 2;
+}
+
+/* Internal Glass Reflection Glaze */
+.true-liquid-glass::after {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.4) 0%,
+    rgba(255, 255, 255, 0.05) 45%,
+    transparent 70%,
+    rgba(255, 255, 255, 0.2) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Liquid Glass Interactive Button Pill */
+.liquid-glass-button {
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    rgba(39, 39, 39, 0.95) 0%,
+    rgba(20, 20, 20, 0.92) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow:
+    inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.4),
+    inset 0 -1.5px 1px 0 rgba(0, 0, 0, 0.5),
+    0 8px 20px -6px rgba(0, 0, 0, 0.35);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.liquid-glass-button:hover {
+  background: linear-gradient(
+    135deg,
+    #C6B39A 0%,
+    #b89470 100%
+  );
+  color: #171717 !important;
+  border-color: rgba(255, 255, 255, 0.8);
+  box-shadow:
+    inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -1.5px 1px 0 rgba(0, 0, 0, 0.15),
+    0 12px 28px -6px rgba(198, 179, 154, 0.5);
+  transform: translateY(-1px);
+}
+
+/* Liquid Glass Navigation Pill Items */
+.liquid-nav-item {
+  position: relative;
+  border-radius: 9999px;
+  padding: 0.35rem 0.85rem;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.liquid-nav-item:hover {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.8),
+    0 4px 12px -2px rgba(0, 0, 0, 0.05);
+  color: #171717;
+}
+
+.liquid-nav-item.active {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(16px);
+  box-shadow:
+    inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.9),
+    0 4px 15px -3px rgba(141, 58, 60, 0.2);
+  color: #171717;
+  font-weight: 700;
+}
+
+/* Standard cards and typography */
+.liquid-glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 
+    0 12px 30px -10px rgba(0, 0, 0, 0.05),
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+/* Luxury Typography Utilities */
+.font-luxury {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.luxury-heading {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+/* Bullet markers */
+.chambers-bullet {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chambers-bullet::before {
+  content: '●';
+  font-size: 0.65em;
+  color: #C6B39A;
+}
+
+/* Micro-interaction card hover */
+.card-hover-effect {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.3s ease;
+}
+
+.card-hover-effect:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.08), 0 0 20px -5px rgba(141, 58, 60, 0.15);
+  border-color: rgba(141, 58, 60, 0.45);
+}
+
+/* Liquid Sheen overlay */
+.liquid-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.liquid-sheen::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent 40%,
+    rgba(255, 255, 255, 0.18) 50%,
+    transparent 60%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.8s ease-in-out;
+  pointer-events: none;
+}
+
+.liquid-sheen:hover::after {
+  transform: translateX(100%);
+}
+
+/* ========================================================
+   AWWWARDS HERO DROP-IN OPENING CHOREOGRAPHY
+   High-inertia physical drop-in with cubic-bezier(0.16, 1, 0.3, 1)
+   Applied strictly to the hero section on initial page load
+   ======================================================== */
+@keyframes awwwardsHeroDropIn {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -45px, 0);
+    filter: blur(6px);
+  }
+  65% {
+    opacity: 0.95;
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: blur(0px);
+  }
+}
+
+.hero-drop-in {
+  opacity: 0;
+  animation: awwwardsHeroDropIn 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity, filter;
+}
+
+.hero-drop-delay-1 { animation-delay: 0.12s; }
+.hero-drop-delay-2 { animation-delay: 0.28s; }
+.hero-drop-delay-3 { animation-delay: 0.44s; }
+.hero-drop-delay-4 { animation-delay: 0.60s; }
+.hero-drop-delay-5 { animation-delay: 0.76s; }

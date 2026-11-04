@@ -1,0 +1,167 @@
+[
+  {
+    "title": "Tax Law Practice",
+    "slug": "tax-law-practice-kirunda",
+    "tagline": "We are not just advisors, we are tax legal strategists.",
+    "description": "Our Tax Practice delivers a comprehensive range of services to corporations, financial institutions, regulators, and individuals, supporting compliance, planning, and dispute resolution across diverse sectors.",
+    "focus_areas": [
+      "Tax planning and structuring",
+      "National and international tax compliance",
+      "Transfer pricing and cross-border taxation",
+      "Tax audits and investigations",
+      "Tax dispute resolution (appeals, tribunal, courtroom litigation)",
+      "Indirect taxes (VAT, customs, excise)",
+      "Sector-specific tax advisory (energy, telecom, banking, real estate)"
+    ],
+    "lead_contacts": [
+      "Robert Kirunda",
+      "Olga Karungi"
+    ]
+  },
+  {
+    "title": "Science & Tech",
+    "slug": "science-tech-kirunda",
+    "tagline": "We are not just counsel, we are innovation partners.",
+    "description": "Our Science & Technology Practice advises innovators, startups, corporates, and institutions on data, digital transformation, emerging technologies, and regulatory compliance.",
+    "focus_areas": [
+      "Data protection and privacy compliance",
+      "Emerging technology (Artificial Intelligence, blockchain, IoT)",
+      "Fintech and digital financial services regulation",
+      "Cybersecurity compliance and risk management",
+      "E-commerce, digital platforms, and software licensing",
+      "Telecommunications regulation and spectrum management"
+    ],
+    "lead_contacts": [
+      "Robert Kirunda",
+      "Olga Karungi"
+    ]
+  },
+  {
+    "title": "Dispute Resolution",
+    "slug": "disputes-kirunda",
+    "tagline": "We are not just litigators, we are dispute strategists.",
+    "description": "Our Disputes Practice provides strategic representation to corporations, institutions, and individuals in courtroom litigation, international arbitration, negotiation, and alternative dispute resolution across multiple industries.",
+    "focus_areas": [
+      "Courtroom litigation across appellate and supreme courts",
+      "International commercial and investment arbitration",
+      "Strategic commercial dispute negotiation",
+      "Mediation & Alternative Dispute Resolution (ADR)",
+      "Dispute Adjudication Boards (DABs)",
+      "Ombudsman and administrative reviews"
+    ],
+    "lead_contacts": [
+      "Robert Kirunda",
+      "Olga Karungi"
+    ]
+  },
+  {
+    "title": "Intellectual Property Agents",
+    "slug": "ip-agents-kirunda",
+    "tagline": "We are not just agents, we are brand guardians.",
+    "description": "Our Intellectual Property Practice supports creators, brands, and businesses in protecting, managing, enforcing, and commercialising their intellectual property rights.",
+    "focus_areas": [
+      "Trademark registration, portfolio management, and defense",
+      "Patent filings, industrial designs, and utility models",
+      "Copyright advisory, licensing, and enforcement",
+      "IP portfolio audits, valuation, and commercialization",
+      "Anti-counterfeiting operations and brand enforcement",
+      "Technology transfer agreements and trade secrets"
+    ],
+    "lead_contacts": [
+      "Robert Kirunda",
+      "Olga Karungi"
+    ]
+  },
+  {
+    "title": "Corporate Advisory & Commercial Law",
+    "slug": "advisory-kirunda",
+    "tagline": "We are not just advisors, we are growth partners.",
+    "description": "Our Advisory Practice offers practical and strategic legal guidance to businesses, investors, and individuals navigating risk, growth, governance, and regulatory complexity.",
+    "focus_areas": [
+      "Corporate and commercial legal advisory",
+      "Regulatory compliance and statutory filings",
+      "Risk management and corporate governance",
+      "Business structuring, reorganizations, and joint ventures",
+      "Transactional support, mergers and acquisitions",
+      "Commercial contracts, vendor agreements, and governance audits"
+    ],
+    "lead_contacts": [
+      "Robert Kirunda",
+      "Olga Karungi"
+    ]
+  },
+  {
+    "title": "Construction & Infrastructure Law",
+    "slug": "construction-kirunda",
+    "tagline": "We are not just advisors, we are project partners.",
+    "description": "Our Construction Practice provides end-to-end legal support to developers, contractors, financiers, and consultants, from project structuring to completion and dispute resolution.",
+    "focus_areas": [
+      "Project structuring, procurement, and tendering",
+      "FIDIC contracts drafting, vetting, and administration",
+      "Regulatory approvals, environmental licensing, and compliance",
+      "Construction disputes, claims management, and arbitration",
+      "Project finance and contractor security documentation",
+      "Public procurement advisory"
+    ],
+    "lead_contacts": [
+      "Robert Kirunda",
+      "Olga Karungi"
+    ]
+  },
+  {
+    "title": "Projects & Infrastructure (PPPs)",
+    "slug": "projects-infrastructure",
+    "tagline": "Advancing vital regional infrastructure through robust legal frameworks.",
+    "description": "We advise clients across the entire project lifecycle from structuring and financing to implementation and operation. Our team has extensive experience in public-private partnerships (PPPs), energy, transport, construction, and social infrastructure projects.",
+    "focus_areas": [
+      "Public-Private Partnerships (PPPs)",
+      "Project Structuring and Development",
+      "Cross-border Infrastructure corridors",
+      "Energy, power purchase agreements (PPAs), and renewables",
+      "Transport infrastructure (roads, rail, ports, airports)",
+      "Social infrastructure development"
+    ],
+    "lead_contacts": [
+      "Francis Gimara, S.C., MCIArb",
+      "Judith Maryanne Aboto",
+      "Dr. Henry M. Onoria",
+      "Eliezer Edwin Ayebare"
+    ]
+  },
+  {
+    "title": "EAC Regional Integration Law",
+    "slug": "regional-integration",
+    "tagline": "Navigating cross-border trade, investment, and treaties across East Africa.",
+    "description": "Our East Africa Regional Integration Law Practice provides specialized legal advisory services focused on cross-border trade, investment, and regulatory matters within the East African Community (EAC). We assist governments, corporations, financial institutions, and investors in navigating the legal and regulatory frameworks that underpin regional integration.",
+    "focus_areas": [
+      "Cross-border trade and intra-regional investment",
+      "Regional taxation harmonisation",
+      "Regional competition law enforcement",
+      "Customs, non-tariff barriers, and trade facilitation",
+      "EAC Treaty interpretation and dispute mechanisms",
+      "Movement of services, capital, and labor"
+    ],
+    "lead_contacts": [
+      "Dr. Henry Onoria",
+      "Francis Gimara, SC",
+      "Lastone Gulume",
+      "Judith Maryanne Aboto"
+    ]
+  },
+  {
+    "title": "Mediation & Alternative Dispute Resolution",
+    "slug": "mediation",
+    "tagline": "Rooted in Our Culture of Dialogue and Respect.",
+    "description": "We combine deep understanding of local and international dispute resolution practices with a practical, solutions-oriented methodology. We also provide certified mediation training.",
+    "focus_areas": [
+      "Commercial mediation and conflict resolution",
+      "Multi-party institutional disputes",
+      "Court-annexed and private mediation sessions",
+      "Mediation training and institutional capacity building",
+      "Peaceful settlements and non-adversarial resolution"
+    ],
+    "lead_contacts": [
+      "Robert Kirunda"
+    ]
+  }
+]

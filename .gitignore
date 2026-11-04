@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Production build outputs (Vercel builds fresh from source)
+dist/
+build/
+
+# Executables & Local Binaries
+cloudflared.exe
+*.exe
+
+# Large Raw / Backup 3D Assets (keep only optimized 11.2MB lady_justice.glb)
+public/models/lady_justice_orig.glb
+public/models/lady_justice_optimized.glb
+public/source/
+
+# Test artifacts & temporary screenshots
+/*.png
+test_artifacts_m1_2/
+
+# Agent config (local only)
+.agents/
+
+# Reference / reverse-engineering artifacts (not part of production site)
+reference_7thfloor/
+
+# Environment & local config
+.env
+.env.local
+.env.*.local
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Python cache
+__pycache__/
+*.pyc

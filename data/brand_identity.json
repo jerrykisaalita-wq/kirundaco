@@ -1,0 +1,32 @@
+{
+  "firm_name": "Kirunda & Co. Advocates",
+  "short_name": "Kirunda & Co.",
+  "slogan": "What we do best / We move with you!",
+  "established": "Kampala, Uganda",
+  "description": "Kirunda & Co. Advocates is a premier Ugandan commercial law firm providing strategic legal counsel, tax law expertise, dispute resolution, science & tech advisory, construction law, and East African regional integration services.",
+  "core_values": [
+    "Relationship-Based Service",
+    "Adaptability",
+    "Commercial Awareness & Technical Precision",
+    "Practical Judgment"
+  ],
+  "contact": {
+    "phone": "+256 41 4255656",
+    "phone_local": "041 4255656",
+    "email": "info@kirundaco.com",
+    "physical_address": "Suite 5, Plots 5, 7 Coral Cres, Kampala, Uganda",
+    "postal_address": "P. O. Box 27108 Kampala, Uganda",
+    "website": "http://kirundaco.com",
+    "social": {
+      "x_twitter": "https://x.com/kirundaco",
+      "linkedin": "https://linkedin.com/company/kirunda-co-advocates"
+    }
+  },
+  "logos": [
+    {
+      "name": "Black & White Primary Logo",
+      "file": "cropped-Kirunda-Co.-logo-black-and-white.pdf.png",
+      "path": "g:\\law website\\images\\cropped-Kirunda-Co.-logo-black-and-white.pdf.png"
+    }
+  ]
+}
