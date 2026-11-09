@@ -34,10 +34,10 @@ export const LadyJustice3DHero: React.FC<LadyJustice3DHeroProps> = ({ className 
     const camera = new THREE.PerspectiveCamera(fov, aspect, 0.1, 50);
 
     // Initial camera placement framing waist-up
-    const camZ = isMobile ? 5.4 : isTablet ? 4.2 : 3.8;
-    const camY = isMobile ? 0.12 : 0.05;
+    const camZ = isMobile ? 4.5 : isTablet ? 4.4 : 4.3;
+    const camY = 0.08;
     camera.position.set(0, camY, camZ);
-    const lookAtTarget = new THREE.Vector3(isMobile ? -0.12 : 0, isMobile ? 0.08 : 0.05, 0);
+    const lookAtTarget = new THREE.Vector3(isMobile ? -0.05 : 0, 0.08, 0);
     camera.lookAt(lookAtTarget);
 
     // 3. High-Performance WebGL Renderer
@@ -169,22 +169,24 @@ export const LadyJustice3DHero: React.FC<LadyJustice3DHeroProps> = ({ className 
       const newAspect = width / height;
 
       camera.aspect = newAspect;
-      camera.fov = isMobileNow ? 52 : newAspect < 1.0 ? 44 : 38;
-      camera.position.z = isMobileNow ? 5.8 : isTabletNow ? 4.2 : 3.8;
-      camera.position.y = isMobileNow ? 0.14 : 0.05;
-      lookAtTarget.set(isMobileNow ? -0.16 : 0, isMobileNow ? 0.08 : 0.05, 0);
+      camera.fov = isMobileNow ? 46 : newAspect < 1.0 ? 42 : 38;
+      camera.position.z = isMobileNow ? 4.5 : isTabletNow ? 4.4 : 4.3;
+      camera.position.y = isMobileNow ? 0.10 : 0.08;
+      lookAtTarget.set(isMobileNow ? -0.06 : 0, 0.08, 0);
       camera.lookAt(lookAtTarget);
 
-      const targetScale = isMobileNow ? 2.6 : isTabletNow ? 3.6 : 4.4;
+      // Scaled out to only appear from the waist up:
+      // Her waist sits at the lower frame edge, while her torso, blindfolded head, and balance scales are fully in view
+      const targetScale = isMobileNow ? 2.95 : isTabletNow ? 3.4 : 3.65;
       if (modelGroup.children.length > 0) {
         const root = modelGroup.children[0];
         root.scale.setScalar(targetScale);
-        const targetY = (-0.275 - 0.05) * targetScale;
+        const targetY = (-0.22 - 0.05) * targetScale;
         root.position.x = 0.204 * targetScale;
         root.position.y = targetY;
         root.position.z = -0.156 * targetScale;
       }
-      modelGroup.position.x = isMobileNow ? 0.48 : 0;
+      modelGroup.position.x = isMobileNow ? 0.22 : 0.04;
 
       camera.updateProjectionMatrix();
       renderer.setSize(width, height);
