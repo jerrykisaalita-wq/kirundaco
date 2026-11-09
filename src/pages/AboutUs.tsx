@@ -2,26 +2,28 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Shield, Users, Award, Scale } from '../components/ProIcons';
 import { FIRM_INFO, ADVOCATES } from '../data/firmData';
+import { FancyHeadline, ExpandingHeroVisual, StaggerCard } from '../components/KineticTypography';
 
 export const AboutUs: React.FC = () => {
   return (
     <div className="flex flex-col min-h-screen bg-white">
-      {/* 7th Floor Signature Hero 2 with Luxury Typography */}
-      <section className="relative bg-[#171717] text-white pt-36 pb-24 px-6 overflow-hidden border-b border-[#383838]">
-        <div 
-          className="absolute inset-0 opacity-30 bg-cover bg-center"
-          style={{ backgroundImage: `url('/images/chambers/chambers-meeting-room.jpg')` }}
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/65 to-black/30" />
-
-        <div className="relative z-10 max-w-7xl mx-auto" data-anime="fade-up">
+      {/* 7th Floor Signature Hero 2 with Luxury Kinetic Typography & Expanding Visual */}
+      <ExpandingHeroVisual
+        imageSrc="/images/chambers/chambers-meeting-room.jpg"
+        className="bg-[#171717] text-white pt-36 pb-24 px-6 border-b border-[#383838]"
+        overlayClassName="bg-gradient-to-r from-black/92 via-black/70 to-black/35"
+      >
+        <div className="max-w-7xl mx-auto" data-sc-in>
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-4">
               ● About Chambers
             </div>
-            <h1 className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-4 leading-tight">
-              10 Specialized Advocates & Counsel
-            </h1>
+            <FancyHeadline
+              text="10 Specialized Advocates & Counsel"
+              className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-4 leading-tight"
+              accentWords={['Advocates', 'Counsel']}
+              delay={0.08}
+            />
             <p className="text-lg text-white/80 font-light leading-relaxed mb-8">
               The Advocates of Kirunda & Co. provide exceptional advocacy and advice across a diverse range of commercial matters, tax law, and dispute resolution.
             </p>
@@ -29,12 +31,14 @@ export const AboutUs: React.FC = () => {
             <div className="flex flex-wrap items-center gap-4">
               <Link
                 to="/barristers"
+                data-sc-magnet="0.22"
                 className="px-7 py-3.5 bg-[#C6B39A] text-[#272727] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-white transition-all duration-300 shadow"
               >
                 View Current Members
               </Link>
               <Link
                 to="/clerk"
+                data-sc-magnet="0.18"
                 className="px-7 py-3.5 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold uppercase tracking-wider rounded-full border border-white/20 backdrop-blur-xl transition-all duration-300 flex items-center gap-2"
               >
                 <span className="text-[#C6B39A]">●</span>
@@ -43,21 +47,28 @@ export const AboutUs: React.FC = () => {
             </div>
           </div>
         </div>
-      </section>
+      </ExpandingHeroVisual>
 
       {/* Main Narrative Section */}
       <section className="py-24 border-b border-[#e2e2e2]">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             {/* Left sticky column */}
-            <div className="lg:col-span-4 lg:sticky lg:top-32" data-anime="fade-up">
+            <div className="lg:col-span-4 lg:sticky lg:top-32" data-sc-in>
               <div className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-2">
                 ● Firm Heritage
               </div>
-              <h2 className="font-luxury text-3xl sm:text-4xl font-bold text-[#272727] tracking-tight leading-snug mb-6">
+              <h2
+                className="font-luxury text-3xl sm:text-4xl font-bold text-[#272727] tracking-tight leading-snug mb-6"
+                data-sc-kinetic="lines"
+              >
                 Independent advocacy rooted in technical excellence.
               </h2>
-              <div className="p-7 bg-[#fafafa] border border-[#e2e2e2] rounded-2xl shadow-sm">
+              <div
+                className="p-7 bg-[#fafafa] border border-[#e2e2e2] rounded-2xl shadow-sm card-hover-effect"
+                data-sc-spotlight
+                data-sc-spine
+              >
                 <div className="text-xs font-bold uppercase tracking-wider text-[#272727] mb-2">
                   Instruction & Briefing
                 </div>
@@ -75,12 +86,12 @@ export const AboutUs: React.FC = () => {
             </div>
 
             {/* Right detailed story */}
-            <div className="lg:col-span-8 space-y-10 text-[#444] text-base leading-relaxed font-light" data-anime="fade-up" data-delay="150">
-              <div>
-                <h3 className="font-luxury text-2xl font-bold text-[#272727] mb-3">
+            <div className="lg:col-span-8 space-y-10 text-[#444] text-base leading-relaxed font-light">
+              <div data-sc-in>
+                <h3 className="font-luxury text-2xl font-bold text-[#272727] mb-3 pb-2 border-b border-[#ececec]" data-sc-rule>
                   Our Identity
                 </h3>
-                <p className="mb-4">
+                <p className="mb-4 text-lg text-[#272727] font-normal leading-relaxed" data-sc-scrub-text>
                   Kirunda & Co. Advocates was established with an uncompromising mission: to combine high-caliber intellectual rigor with practical commercial acumen. Based in Kampala, Uganda, our chambers represents multinational corporations, financial institutions, private enterprises, and statutory regulators across the East African Community.
                 </p>
                 <p>
@@ -88,20 +99,23 @@ export const AboutUs: React.FC = () => {
                 </p>
               </div>
 
-              {/* Architectural Graphic Accent */}
-              <div className="rounded-2xl overflow-hidden border border-[#e2e2e2] shadow-sm">
+              {/* Architectural Graphic Accent with Frame Wipe & Lens Settle */}
+              <div
+                className="rounded-2xl overflow-hidden border border-[#e2e2e2] shadow-sm"
+                data-sc-reveal="frame"
+              >
                 <img
                   src="/images/chambers/chambers-boardroom.jpg"
                   alt="Chambers Boardroom"
-                  className="w-full h-80 object-cover object-center"
+                  className="w-full h-80 object-cover object-center sc-reveal-media"
                 />
                 <div className="p-3 bg-[#fafafa] text-[11px] text-[#758696] text-right font-medium">
                   Kirunda & Co. Chambers • Meeting Suite & Registry
                 </div>
               </div>
 
-              <div>
-                <h3 className="font-luxury text-2xl font-bold text-[#272727] mb-3">
+              <div data-sc-in>
+                <h3 className="font-luxury text-2xl font-bold text-[#272727] mb-3 pb-2 border-b border-[#ececec]" data-sc-rule>
                   A Culture of Dialogue and Respect
                 </h3>
                 <p className="mb-4">
@@ -112,22 +126,22 @@ export const AboutUs: React.FC = () => {
                 </p>
               </div>
 
-              <div>
-                <h3 className="font-luxury text-2xl font-bold text-[#272727] mb-3">
+              <div data-sc-in>
+                <h3 className="font-luxury text-2xl font-bold text-[#272727] mb-3 pb-2 border-b border-[#ececec]" data-sc-rule>
                   Commitment to Professional Standards
                 </h3>
                 <p className="mb-4">
                   Kirunda & Co. is firmly committed to equal opportunity, ethical transparency, and the continuous professional development of all members. We strictly adhere to the guidelines of the Uganda Law Society, the East Africa Law Society, and the Chartered Institute of Arbitrators.
                 </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
-                  <div className="flex items-start gap-3 p-5 bg-[#fafafa] border border-[#e2e2e2] rounded-xl">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6" data-sc-stagger="80">
+                  <div className="flex items-start gap-3 p-5 bg-[#fafafa] border border-[#e2e2e2] rounded-xl card-hover-effect" data-sc-spotlight>
                     <CheckCircle2 size={18} className="text-[#C6B39A] shrink-0 mt-0.5" />
                     <div className="text-xs text-[#555]">
                       <strong className="text-[#272727] block mb-1 text-sm font-semibold">Ethical Fee Transparency</strong>
                       Clear, upfront fee arrangements and task-based budgets.
                     </div>
                   </div>
-                  <div className="flex items-start gap-3 p-5 bg-[#fafafa] border border-[#e2e2e2] rounded-xl">
+                  <div className="flex items-start gap-3 p-5 bg-[#fafafa] border border-[#e2e2e2] rounded-xl card-hover-effect" data-sc-spotlight>
                     <CheckCircle2 size={18} className="text-[#C6B39A] shrink-0 mt-0.5" />
                     <div className="text-xs text-[#555]">
                       <strong className="text-[#272727] block mb-1 text-sm font-semibold">Equitable Briefing Policy</strong>
@@ -143,12 +157,15 @@ export const AboutUs: React.FC = () => {
 
       {/* Leadership & Practice Team Callout */}
       <section className="py-24 bg-[#fafafa]">
-        <div className="max-w-7xl mx-auto px-6" data-anime="fade-up">
+        <div className="max-w-7xl mx-auto px-6" data-sc-in>
           <div className="text-center max-w-2xl mx-auto mb-14">
             <div className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-2">
               ● The Practice Team
             </div>
-            <h2 className="font-luxury text-4xl font-bold text-[#272727] tracking-tight">
+            <h2
+              className="font-luxury text-4xl font-bold text-[#272727] tracking-tight"
+              data-sc-kinetic="lines"
+            >
               The Wind Beneath Our Wings
             </h2>
             <p className="text-sm text-[#555] mt-3 font-light">
@@ -159,6 +176,7 @@ export const AboutUs: React.FC = () => {
           <div className="flex justify-center">
             <Link
               to="/barristers"
+              data-sc-magnet="0.24"
               className="px-8 py-4 bg-[#272727] text-white text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#C6B39A] hover:text-[#272727] transition-all duration-300 flex items-center gap-2 shadow"
             >
               <span>Explore All Advocate Profiles</span>

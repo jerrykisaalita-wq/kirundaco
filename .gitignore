@@ -18,6 +18,7 @@ public/source/
 # Test artifacts & temporary screenshots
 /*.png
 test_artifacts_m1_2/
+scratch/
 
 # Agent config (local only)
 .agents/

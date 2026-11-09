@@ -24,7 +24,7 @@ export const BarristerDetail: React.FC = () => {
   };
 
   return (
-    <div className="flex flex-col min-h-screen bg-white">
+    <div key={advocate.slug} className="flex flex-col min-h-screen bg-white">
       {/* 7th Floor Signature Hero 3 Profile Layout with Luxury Typography */}
       <section className="bg-[#171717] text-white pt-36 pb-20 px-6 border-b border-[#383838]">
         <div className="max-w-7xl mx-auto" data-anime="fade-up">
@@ -38,27 +38,35 @@ export const BarristerDetail: React.FC = () => {
           </Link>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            {/* Portrait Image (Full color on dedicated profile) */}
+            {/* Portrait Image (Full color on dedicated profile with Curtain Reveal) */}
             <div className="lg:col-span-4">
-              <div className="aspect-[3/4] bg-[#272727] rounded-2xl overflow-hidden border border-white/15 shadow-2xl relative liquid-sheen group">
+              <div
+                data-sc-reveal="curtain"
+                data-sc-tilt="4"
+                className="aspect-[3/4] advocate-portrait-frame rounded-2xl overflow-hidden border border-white/15 shadow-2xl relative liquid-sheen group"
+              >
                 <img
                   src={advocate.image}
                   alt={advocate.name}
-                  className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  loading="eager"
+                  className="w-full h-full object-cover object-top contrast-[1.04] saturate-[0.96] transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute top-3 right-3 px-3 py-1 bg-black/80 backdrop-blur-md text-white text-[10.5px] uppercase tracking-wider font-semibold rounded-full border border-white/20">
+                <div className="absolute top-3 right-3 z-10 px-3 py-1 bg-black/80 backdrop-blur-md text-white text-[10.5px] uppercase tracking-wider font-semibold rounded-full border border-white/20">
                   {advocate.categoryLabel}
                 </div>
               </div>
             </div>
 
             {/* Profile Header Details */}
-            <div className="lg:col-span-8 space-y-6">
+            <div className="lg:col-span-8 space-y-6" data-sc-in>
               <div>
                 <div className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-2">
                   ● Chambers Member
                 </div>
-                <h1 className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-2 leading-none">
+                <h1
+                  className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-2 leading-none"
+                  data-sc-kinetic="lines"
+                >
                   {advocate.name}
                 </h1>
                 <div className="text-lg text-[#aaadb0] font-light">
@@ -124,11 +132,18 @@ export const BarristerDetail: React.FC = () => {
             {/* Left Main Content */}
             <div className="lg:col-span-8 space-y-12">
               {/* Practice Overview & Biography */}
-              <div>
-                <h2 className="font-luxury text-3xl font-bold text-[#272727] mb-4 pb-2 border-b border-[#e2e2e2]">
+              <div data-sc-in>
+                <h2
+                  className="font-luxury text-3xl font-bold text-[#272727] mb-4 pb-2 border-b border-[#e2e2e2]"
+                  data-sc-rule
+                  data-sc-kinetic="lines"
+                >
                   Practice Overview
                 </h2>
-                <p className="text-base text-[#444] leading-relaxed mb-4 font-light">
+                <p
+                  className="text-lg text-[#272727] leading-relaxed mb-4 font-normal"
+                  data-sc-scrub-text
+                >
                   {advocate.bio}
                 </p>
                 <p className="text-base text-[#444] leading-relaxed font-light">
@@ -138,11 +153,15 @@ export const BarristerDetail: React.FC = () => {
 
               {/* Notable Matters */}
               {advocate.keyMatters && advocate.keyMatters.length > 0 && (
-                <div>
-                  <h2 className="font-luxury text-3xl font-bold text-[#272727] mb-4 pb-2 border-b border-[#e2e2e2]">
+                <div data-sc-in>
+                  <h2
+                    className="font-luxury text-3xl font-bold text-[#272727] mb-4 pb-2 border-b border-[#e2e2e2]"
+                    data-sc-rule
+                    data-sc-kinetic="lines"
+                  >
                     Notable Matters & Engagements
                   </h2>
-                  <ul className="space-y-3">
+                  <ul className="space-y-3" data-sc-stagger="70">
                     {advocate.keyMatters.map((matter, idx) => (
                       <li key={idx} className="flex items-start gap-3 text-sm text-[#555] leading-relaxed font-light">
                         <CheckCircle2 size={16} className="text-[#C6B39A] shrink-0 mt-0.5" />
@@ -154,13 +173,17 @@ export const BarristerDetail: React.FC = () => {
               )}
 
               {/* Focus Practice Areas */}
-              <div>
-                <h2 className="font-luxury text-3xl font-bold text-[#272727] mb-4 pb-2 border-b border-[#e2e2e2]">
+              <div data-sc-in>
+                <h2
+                  className="font-luxury text-3xl font-bold text-[#272727] mb-4 pb-2 border-b border-[#e2e2e2]"
+                  data-sc-rule
+                  data-sc-kinetic="lines"
+                >
                   Areas of Specialisation
                 </h2>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4" data-sc-stagger="65">
                   {advocate.practiceAreas.map((pa, idx) => (
-                    <div key={idx} className="p-5 bg-[#fafafa] border border-[#e2e2e2] rounded-xl">
+                    <div key={idx} className="p-5 bg-[#fafafa] border border-[#e2e2e2] rounded-xl card-hover-effect" data-sc-spotlight>
                       <div className="text-sm font-bold text-[#272727] mb-1">{pa}</div>
                       <div className="text-xs text-[#758696]">Advocate counsel & courtroom representation</div>
                     </div>

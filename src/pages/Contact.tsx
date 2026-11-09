@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, Shield, ArrowRight } from '../components/ProIcons';
 import { FIRM_INFO, PRACTICE_AREAS } from '../data/firmData';
+import { FancyHeadline, ExpandingHeroVisual } from '../components/KineticTypography';
 
 export const Contact: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -23,48 +24,55 @@ export const Contact: React.FC = () => {
 
   return (
     <div className="flex flex-col min-h-screen bg-white">
-      {/* 7th Floor Signature Hero 2 */}
-      <section className="relative bg-[#171717] text-white pt-36 pb-24 px-6 overflow-hidden border-b border-[#383838]">
-        <div 
-          className="absolute inset-0 opacity-25 bg-cover bg-center"
-          style={{ backgroundImage: `url('/images/chambers/chambers-boardroom.jpg')` }}
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/65 to-black/30" />
-
-        <div className="relative z-10 max-w-7xl mx-auto" data-anime="fade-up">
+      {/* 7th Floor Signature Hero 2 with Expanding Visual & Fancy Headline */}
+      <ExpandingHeroVisual
+        imageSrc="/images/chambers/chambers-boardroom.jpg"
+        className="bg-[#171717] text-white pt-36 pb-24 px-6 border-b border-[#383838]"
+        overlayClassName="bg-gradient-to-r from-black/92 via-black/70 to-black/35"
+      >
+        <div className="max-w-7xl mx-auto" data-sc-in>
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-3">
               ● Chambers Registry & Enquiries
             </div>
-            <h1 className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-3">
-              Contact Kirunda & Co.
-            </h1>
+            <FancyHeadline
+              text="Contact Kirunda & Co."
+              className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-3"
+              accentWords={['Kirunda', 'Co.']}
+              delay={0.08}
+            />
             <p className="text-base sm:text-lg text-white/80 font-light leading-relaxed max-w-2xl">
               Suite 5, Plots 5, 7 Coral Cres, Kampala, Uganda. Briefs and enquiries are handled promptly with strict confidentiality.
             </p>
           </div>
         </div>
-      </section>
+      </ExpandingHeroVisual>
 
       {/* Contact Content & Form */}
-      <section className="py-24 bg-white" data-anime="fade-up">
+      <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             {/* Left Column: Chambers Registry Information */}
-            <div className="lg:col-span-5 space-y-8">
+            <div className="lg:col-span-5 space-y-8" data-sc-in>
               <div>
                 <div className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-1">
                   ● Registry Details
                 </div>
-                <h2 className="font-luxury text-3xl sm:text-4xl font-bold text-[#272727] tracking-tight mb-4">
+                <h2
+                  className="font-luxury text-3xl sm:text-4xl font-bold text-[#272727] tracking-tight mb-4"
+                  data-sc-kinetic="lines"
+                >
                   Kampala Chambers
                 </h2>
-                <p className="text-sm text-[#555] leading-relaxed font-light">
+                <p
+                  className="text-base text-[#272727] leading-relaxed font-normal"
+                  data-sc-scrub-text
+                >
                   Our chambers are centrally situated in Kampala, providing immediate access to the High Court of Uganda, the Court of Appeal, and key regulatory agencies.
                 </p>
               </div>
 
-              <div className="space-y-6 pt-4 border-t border-[#f0f0f0]">
+              <div className="space-y-6 pt-4 border-t border-[#f0f0f0]" data-sc-rule data-sc-stagger="65">
                 {/* Physical Location */}
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-xl bg-[#fafafa] border border-[#e2e2e2] flex items-center justify-center text-[#C6B39A] shrink-0 mt-1 shadow-sm">
@@ -131,7 +139,7 @@ export const Contact: React.FC = () => {
               </div>
 
               {/* Map View Box */}
-              <div className="p-7 bg-[#fafafa] border border-[#e2e2e2] rounded-2xl">
+              <div data-sc-in data-sc-spotlight className="p-7 bg-[#fafafa] border border-[#e2e2e2] rounded-2xl">
                 <div className="text-xs font-bold uppercase tracking-wider text-[#272727] mb-2 flex items-center gap-2">
                   <Shield size={16} className="text-[#C6B39A]" />
                   <span>Conflict Checks & Brief Delivery</span>
@@ -143,15 +151,15 @@ export const Contact: React.FC = () => {
             </div>
 
             {/* Right Column: Interactive Electronic Brief Form */}
-            <div className="lg:col-span-7 bg-[#fafafa] border border-[#e2e2e2] rounded-3xl p-8 sm:p-12 shadow-md">
+            <div data-sc-in data-sc-spotlight className="lg:col-span-7 bg-[#fafafa] border border-[#e2e2e2] rounded-3xl p-8 sm:p-12 shadow-md">
               <div className="mb-8">
-                <div className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-1">
+                <div data-sc-in className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-1">
                   ● Direct Brief Submission
                 </div>
-                <h3 className="font-luxury text-3xl font-bold text-[#272727] tracking-tight">
+                <h3 data-sc-kinetic="lines" className="font-luxury text-3xl font-bold text-[#272727] tracking-tight">
                   Chambers Enquiry & Brief Request
                 </h3>
-                <p className="text-xs text-[#758696] mt-1 font-light">
+                <p data-sc-in className="text-xs text-[#758696] mt-1 font-light">
                   All communications are subject to professional legal confidentiality.
                 </p>
               </div>
@@ -254,6 +262,7 @@ export const Contact: React.FC = () => {
 
                   <button
                     type="submit"
+                    data-sc-magnet="0.14"
                     className="w-full py-4 bg-[#272727] text-white text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#C6B39A] hover:text-[#272727] transition-all duration-300 flex items-center justify-center gap-2 shadow-md"
                   >
                     <span>Transmit Brief to Administration</span>

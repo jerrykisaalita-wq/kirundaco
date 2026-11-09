@@ -34,7 +34,13 @@ export interface Article {
   excerpt: string;
   readTime: string;
   content: string[];
-  image?: string;
+  image: string;
+  author: string;
+  authorRole: string;
+  authorSlug: string;
+  authorImage: string;
+  docketRef: string;
+  keyTakeaways: string[];
 }
 
 export const FIRM_INFO = {
@@ -484,12 +490,25 @@ export const ARTICLES: Article[] = [
     date: "October 12, 2025",
     category: "Aviation & Commercial Law",
     readTime: "6 min read",
+    image: "/images/chambers/chambers-exterior-court.jpg",
+    author: "Robert Kirunda",
+    authorRole: "Founding & Managing Partner",
+    authorSlug: "robert-kirunda",
+    authorImage: "/images/2.png",
+    docketRef: "KCA-DIGEST-2025-01",
     excerpt: "An exhaustive appraisal of airline liability regimes, international conventions (Montreal and Warsaw), and regional aviation authorities when passenger delays, cancellations, and lost baggage occur.",
+    keyTakeaways: [
+      "Under Article 19 of the Montreal Convention 1999, air carriers bear strict prima facie liability for damage occasioned by delay in the carriage by air of passengers, baggage, or cargo.",
+      "To invoke the 'extraordinary circumstances' defense, an airline must prove that all reasonable operational, technical, and scheduling measures were exhausted to avoid the disruption.",
+      "Domestic Civil Aviation (Consumer Protection) Regulations across East and West Africa impose immediate statutory duties of care—meals, hotel accommodation, and re-routing—independent of fault."
+    ],
     content: [
-      "Flight disruptions—whether in the form of prolonged delays, abrupt cancellations, or mishandled baggage—remain one of the most contentious friction points in commercial aviation.",
-      "Under international conventions such as the Montreal Convention of 1999, air carriers operate under strict liability regimes subject to limited defenses such as extraordinary circumstances.",
-      "In East Africa, domestic civil aviation authorities are increasingly enacting robust consumer protection frameworks requiring immediate compensation, care, and alternative routing.",
-      "This advisory unpacks the reciprocal obligations between travelers and carriers, detailing practical litigation strategies for corporate clients managing heavy travel operations."
+      "Flight disruptions—whether in the form of prolonged tarmac delays, abrupt schedule cancellations, denied boarding due to overbooking, or mishandled baggage—remain one of the most contentious friction points in commercial aviation across Africa.",
+      "Under international treaties led by the Convention for the Unification of Certain Rules for International Carriage by Air (the Montreal Convention of 1999), air carriers operate under a structured two-tier liability regime. Specifically, Articles 17, 18, and 19 establish carrier liability for passenger injury, baggage destruction or loss, and actionable delay, subject to Special Drawing Rights (SDR) monetary caps unless wilful misconduct is demonstrated.",
+      "Crucially, airlines frequently seek refuge behind the 'all reasonable measures' defense under Article 19, characterizing routine technical malfunctions or crew scheduling bottlenecks as force majeure events. However, emerging comparative jurisprudence from appellate commercial courts confirms that mechanical wear-and-tear encountered during ordinary aircraft operation does not automatically absolve a carrier of statutory liability.",
+      "In East Africa and Nigeria alike, domestic civil aviation authorities have enacted robust consumer protection directives requiring immediate care, refreshment, hotel accommodation, and alternative routing or ticket reimbursement within prescribed statutory windows.",
+      "For corporate travelers, logistics operators, and aviation insurers, preserving contemporaneous evidentiary records—including boarding passes, Property Irregularity Reports (PIRs), and written carrier delay notices—is essential before initiating pre-action protocols, given the strict two-year limitation period under Article 35 of the Montreal Convention.",
+      "This advisory unpacks the reciprocal obligations between travelers, corporate travel managers, and commercial carriers, detailing practical litigation and settlement strategies for enterprises managing cross-border executive mobility and air cargo operations."
     ]
   },
   {
@@ -499,27 +518,53 @@ export const ARTICLES: Article[] = [
     date: "October 12, 2025",
     category: "Arbitration & Dispute Resolution",
     readTime: "8 min read",
-    excerpt: "Examining statutory reforms in international arbitration, governing law presumptions, arbitrator immunity, and summary disposal procedures with direct lessons for East African jurisdictions.",
+    image: "/images/chambers/chambers-library.jpg",
+    author: "Muziki Moses",
+    authorRole: "Partner — Dispute Resolution",
+    authorSlug: "muziki-moses",
+    authorImage: "/images/4.png",
+    docketRef: "KCA-DIGEST-2025-02",
+    excerpt: "Examining statutory reforms in international arbitration, governing law presumptions, arbitrator immunity, and summary disposal procedures with direct lessons for African arbitral seats.",
+    keyTakeaways: [
+      "Section 6A of the English Arbitration Act 2025 introduces a clear statutory default rule: unless parties expressly agree otherwise, the law governing the arbitration agreement is the law of the seat.",
+      "Tribunals are now expressly empowered to issue awards on a summary basis where a claim or defense has no real prospect of success, curbing dilatory guerrilla tactics.",
+      "Emergency arbitrator orders and peremptory orders receive reinforced statutory backing, offering a legislative blueprint for modernizing East African and regional arbitration statutes."
+    ],
     content: [
-      "The modernization of the English Arbitration Act marks a pivotal milestone for global commercial arbitration, with far-reaching ripple effects across common law jurisdictions.",
-      "Key updates include a default statutory rule governing the law applicable to the arbitration agreement in the absence of express choice, resolving longstanding divergence between English and foreign jurisprudence.",
-      "Furthermore, the codification of summary dismissal powers provides tribunal arbitral efficiency against frivolous defenses.",
-      "For regional hubs like Kampala, Nairobi, and Kigali seeking to establish premier international arbitration centers, these statutory enhancements offer a blueprint for legislative reform."
+      "The entry into force of the English Arbitration Act 2025 on 1 August 2025 marks a pivotal milestone for international commercial arbitration, with immediate doctrinal and drafting implications for cross-border contracts involving African sovereigns, lenders, and infrastructure sponsors.",
+      "Foremost among the statutory reforms is the new default rule governing the law applicable to the arbitration agreement. Reversing the complex common-law position established in Enka v Chubb, the 2025 Act provides that, absent an express party choice specific to the arbitration clause, the arbitration agreement is governed by the law of the arbitral seat rather than the governing law of the matrix contract.",
+      "Equally consequential for commercial parties is the codification of summary disposal powers. Arbitral tribunals seated in London now enjoy explicit statutory authority—subject to party autonomy—to dismiss claims or defenses that have 'no real prospect of success,' directly addressing concerns over due-process paranoia and procedural delay.",
+      "The Act further clarifies the scope of jurisdictional challenges under Section 67, preventing losing parties from staging a full evidentiary rehearing before the supervisory court when the tribunal has already ruled on its own jurisdiction with the party's participation.",
+      "Additionally, the legislation codifies an arbitrator's continuing statutory duty of disclosure regarding circumstances that might reasonably give rise to justifiable doubts as to impartiality, while strengthening arbitrator immunity against resignation liabilities and costs applications.",
+      "For regional hubs such as Kampala (ICAMEK), Nairobi (NCIA), Kigali (KIAC), and Lagos seeking to solidify their standing as premier international arbitral seats, these targeted statutory refinements offer a timely legislative roadmap."
     ]
   },
   {
     id: 3,
     slug: "templars-transcripts-tax-digest-october-2025",
-    title: "Kirunda Legal Digest: Regional Tax Policy & Transfer Pricing Scrutiny",
+    title: "Kirunda Legal Digest: Regional Tax Policy, Digital Economy & Transfer Pricing Scrutiny",
     date: "October 12, 2025",
     category: "Tax Law Practice",
     readTime: "5 min read",
-    excerpt: "Strategic analysis of revenue authority enforcement priorities, cross-border withholding tax assessments, and digital economy taxation benchmarks.",
+    image: "/images/chambers/chambers-boardroom.jpg",
+    author: "Olga Karungi",
+    authorRole: "Partner — Tax & Technology Law",
+    authorSlug: "olga-karungi",
+    authorImage: "/images/3.png",
+    docketRef: "KCA-DIGEST-2025-03",
+    excerpt: "Strategic analysis of revenue authority enforcement priorities, cross-border withholding tax assessments, EFRIS compliance, and digital economy taxation benchmarks.",
+    keyTakeaways: [
+      "Revenue authorities are deploying real-time electronic invoicing data and cross-border exchange-of-information treaties to audit intra-group management and royalty payments.",
+      "To deduct related-party technical and management service fees, taxpayers must prove both actual rendition of services and quantifiable commercial benefit to the local entity.",
+      "Early engagement during statutory objection windows before the Tax Appeals Tribunal preserves working capital and prevents compounding agency notices."
+    ],
     content: [
-      "Revenue authorities across the continent are ramping up data-driven audit initiatives targeting intra-group management fees, cross-border technical services, and intangible asset royalties.",
-      "The emergence of automated tax reporting integrations has drastically reduced the timeline between statutory filing and revenue authority inquiry.",
-      "Corporations operating across regional boundaries must maintain contemporaneous transfer pricing documentation that demonstrates genuine economic substance and arm's-length benchmarking.",
-      "Our Tax Practice highlights key preventative protocols to mitigate retrospective penalty assessments during statutory audits."
+      "Revenue authorities across East and West Africa are intensifying data-driven audit initiatives targeting intra-group management fees, cross-border technical services, beneficial ownership structures, and intangible asset royalties.",
+      "The widespread deployment of real-time electronic fiscal receipting and invoicing systems (such as Uganda's EFRIS framework) alongside automatic exchange-of-information protocols has drastically compressed the timeline between statutory filing and audit inquiry.",
+      "In recent Tax Appeals Tribunal and High Court Commercial Division rulings, judicial scrutiny has centered on the twin tests of 'economic substance' and 'demonstrable commercial benefit' in related-party transactions. Mere production of a group cost-sharing agreement or invoice is no longer sufficient to sustain corporate income tax deductibility or defeat withholding tax re-characterization.",
+      "Multinational enterprises operating across regional borders must maintain contemporaneous local and master transfer pricing files that benchmark margins against reliable regional comparables and document the specific deliverables rendered by offshore affiliates.",
+      "Furthermore, the expansion of Digital Services Tax (DST) and Value Added Tax on cross-border electronic services requires non-resident cloud, fintech, and SaaS providers to review their permanent establishment and tax registration footprints.",
+      "Our Tax Law Practice outlines proactive audit-readiness protocols, voluntary disclosure strategies, and tribunal litigation safeguards to protect corporate balance sheets against retrospective penalty assessments."
     ]
   },
   {
@@ -529,26 +574,80 @@ export const ARTICLES: Article[] = [
     date: "October 12, 2025",
     category: "Corporate & M&A",
     readTime: "4 min read",
-    excerpt: "Insights into regulatory approvals, antitrust clearances, and multi-jurisdictional asset transfers in regional financial acquisitions.",
+    image: "/images/chambers/chambers-meeting-room.jpg",
+    author: "Lillian Drabo",
+    authorRole: "Partner — Corporate, Projects & ADR",
+    authorSlug: "lillian-drabo",
+    authorImage: "/images/5.png",
+    docketRef: "KCA-DIGEST-2025-04",
+    excerpt: "Insights into regulatory approvals, COMESA/EAC antitrust clearances, and multi-jurisdictional share and asset transfers in regulated financial services acquisitions.",
+    keyTakeaways: [
+      "Multi-jurisdictional financial acquisitions require synchronized conditions precedent across Central Banks, Insurance Regulatory Authorities, and Capital Markets regulators.",
+      "Regional competition regimes—including the COMESA Competition Commission and the EAC Competition Authority—now enforce mandatory suspensory merger notification thresholds.",
+      "Bespoke completion accounts, ring-fenced tax indemnities, and transitional services agreements (TSAs) are vital to bridging valuation and operational gaps between signing and closing."
+    ],
     content: [
-      "Cross-border mergers and acquisitions within heavily regulated sectors such as insurance and banking present intricate regulatory conditions precedent.",
-      "From COMESA and EAC competition filings to sector-specific central bank approvals, dealmakers must orchestrate synchronised compliance schedules to avoid closing bottlenecks.",
-      "Key considerations in structuring share purchase agreements include precise material adverse change (MAC) clauses and escrow retention frameworks.",
-      "Kirunda & Co.'s advisory group highlights critical risk-mitigation strategies for private equity and strategic buyers expanding across Africa."
+      "Cross-border mergers, acquisitions, and strategic divestitures within heavily regulated financial services sectors—including life and general insurance, pension administration, and commercial banking—present intricate regulatory conditions precedent across African markets.",
+      "When an institutional acquirer purchases regulated operating subsidiaries from a pan-African financial group, deal counsel must orchestrate parallel regulatory filings before sector-specific prudential regulators, national revenue authorities, and supranational competition commissions.",
+      "In particular, the interaction between domestic competition statutes and regional frameworks—such as the East African Community Competition Act and the COMESA Competition Regulations—demands meticulous turnover and asset-threshold mapping at the term-sheet stage to avoid gun-jumping penalties.",
+      "Structuring the Share Purchase Agreement (SPA) requires tailored mechanisms to manage regulatory delay between signing and completion, including locked-box versus completion-accounts pricing adjustments, ring-fenced historical tax and litigation indemnities, and tightly drafted Material Adverse Change (MAC) provisions.",
+      "Post-closing continuity hinges on robust Transitional Services Agreements (TSAs) governing core IT infrastructure migration, actuarial data transfer, and brand re-badging under strict data protection supervision.",
+      "Kirunda & Co. Advocates' Corporate & Advisory Practice highlights key execution lessons for private equity sponsors, institutional investors, and strategic buyers scaling across East Africa."
     ]
   },
   {
     id: 5,
     slug: "templars-partner-olufemi-oyewole-sworn-in-as-senior-advocate-of-nigeria",
-    title: "Advancing Legal Excellence: Senior Advocacy & Judicial Precedent in Africa",
+    title: "Advancing Legal Excellence: Senior Advocacy & Judicial Precedent in Commercial Courts",
     date: "October 12, 2025",
     category: "Firm News & Practice",
     readTime: "3 min read",
-    excerpt: "Celebrating top honors at the Bar and reflecting on the evolving standards of senior advocacy, ethics, and jurisprudence in commercial courts.",
+    image: "/images/chambers/chambers-streetscape.jpg",
+    author: "David Okello Owiny",
+    authorRole: "Senior Associate — Commercial Litigation",
+    authorSlug: "david-okello-owiny",
+    authorImage: "/images/8.png",
+    docketRef: "KCA-DIGEST-2025-05",
+    excerpt: "Celebrating top honors at the Bar and reflecting on the evolving standards of appellate advocacy, courtroom ethics, and constitutional jurisprudence in Africa.",
+    keyTakeaways: [
+      "The Inner Bar and senior appellate counsel play an indispensable constitutional role in shaping commercial certainty and rule-of-law jurisprudence.",
+      "Modern complex litigation demands a synthesis of rigorous statutory interpretation, forensic mastery of digital evidence, and ethical candor before the Bench.",
+      "Structured mentorship through Chambers readership and pupillage programs remains the bedrock of enduring courtroom excellence."
+    ],
     content: [
-      "The elevation of top litigators to the rank of Senior Advocate exemplifies the highest standards of integrity, courtroom excellence, and intellectual leadership.",
-      "Senior Counsel play a pivotal role not only in client representation but in developing regional jurisprudence and mentoring the next generation of legal minds.",
-      "Kirunda & Co. Advocates remains dedicated to fostering this tradition of unwavering rigor, collegiality, and scholarly advocacy across all East African courts."
+      "The elevation of distinguished courtroom practitioners to the highest ranks of advocacy—whether as Senior Counsel in East Africa or Senior Advocates in sister Commonwealth jurisdictions—exemplifies the enduring values of forensic mastery, ethical integrity, and intellectual leadership at the Bar.",
+      "In an era of increasingly complex sovereign, constitutional, infrastructure, and multi-party commercial disputes, appellate courts rely heavily on the research depth and candor of leading counsel to develop coherent precedent.",
+      "From landmark constitutional petitions safeguarding separation of powers and property rights to appellate clarifications on bank guarantees, sovereign immunity, and arbitral enforcement, the quality of advocacy directly shapes the investment climate of the region.",
+      "At the same time, senior practitioners bear a generational duty: transmitting the craft of written brief-writing, cross-examination discipline, and professional courtesy to rising associates and pupils within Chambers.",
+      "Kirunda & Co. Advocates remains steadfastly committed to this tradition of scholarly rigor, fearless representation, and collegial mentorship across the Supreme Court, Court of Appeal, High Court Divisions, and regional tribunals."
+    ]
+  },
+  {
+    id: 6,
+    slug: "data-protection-cloud-sovereignty-and-ai-governance-in-east-africa",
+    title: "Data Protection, Cloud Sovereignty & AI Governance: Compliance Blueprint for Regulated Enterprises",
+    date: "October 04, 2025",
+    category: "Tax Law Practice",
+    readTime: "7 min read",
+    image: "/images/chambers/chambers-minimal.jpg",
+    author: "Olga Karungi",
+    authorRole: "Partner — Tax & Technology Law",
+    authorSlug: "olga-karungi",
+    authorImage: "/images/3.png",
+    docketRef: "KCA-DIGEST-2025-06",
+    excerpt: "How financial institutions, telecom operators, and digital platforms can harmonize Uganda's Data Protection and Privacy Act with cross-border cloud architecture and AI deployment.",
+    keyTakeaways: [
+      "Cross-border transfers of personal data outside Uganda require verified adequate protection in the recipient jurisdiction or explicit, informed data-subject consent under the DPPA.",
+      "Data Protection Impact Assessments (DPIAs) are mandatory prior to deploying automated credit scoring, biometric onboarding, or large-scale AI profiling systems.",
+      "Personal Data Protection Office (PDPO) enforcement audits increasingly scrutinize third-party processor agreements and 72-hour breach notification readiness."
+    ],
+    content: [
+      "As financial institutions, telecommunications providers, healthcare networks, and public agencies accelerate their migration to hyperscale cloud infrastructure and artificial intelligence workflows, regulatory enforcement under Uganda's Data Protection and Privacy Act (DPPA) and accompanying Regulations has entered a decisive new phase.",
+      "The Personal Data Protection Office (PDPO) has made clear that registration as a data collector, data controller, or data processor is merely the threshold requirement. Regulated entities must operationalize privacy-by-design across their entire vendor ecosystem.",
+      "A primary compliance flashpoint involves cross-border data transfers. When customer KYC records, mobile-money transaction logs, or employee datasets are hosted on offshore cloud servers, controllers must document adequacy assessments and execute binding data-processing addenda that preserve statutory data-subject rights.",
+      "Furthermore, the deployment of algorithmic decision-making—such as automated digital lending scores, fraud-detection models, and AI customer-service agents—triggers mandatory Data Protection Impact Assessments (DPIAs) to mitigate algorithmic bias and unauthorized secondary processing.",
+      "In parallel, tax and technology regulators are converging on digital platform reporting, requiring chief legal and compliance officers to coordinate data localization rules with electronic tax recordkeeping mandates.",
+      "Kirunda & Co.'s Science, Technology & Tax Practice provides end-to-end DPPA audits, PDPO registration management, cross-border data transfer agreements, and incident-response retainers for domestic and multinational enterprises."
     ]
   }
 ];

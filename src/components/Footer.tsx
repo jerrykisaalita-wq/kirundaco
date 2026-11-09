@@ -1,175 +1,154 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Linkedin, Twitter, ArrowUpRight } from './ProIcons';
-import { FIRM_INFO, PRACTICE_AREAS } from '../data/firmData';
+import { FIRM_INFO } from '../data/firmData';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-[#272727] text-white pt-16 pb-12 border-t border-[#383838]">
-      {/* Top Acknowledgement Bar */}
-      <div className="max-w-7xl mx-auto px-6 pb-12 border-b border-[#383838]">
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div className="flex items-center gap-4">
-            <img 
-              src={FIRM_INFO.logo} 
-              alt={FIRM_INFO.name} 
-              className="h-12 w-auto object-contain brightness-0 invert opacity-90"
-            />
-            <div>
-              <h2 className="text-xl font-bold tracking-tight text-white">{FIRM_INFO.name}</h2>
-              <p className="text-xs uppercase tracking-widest text-[#C6B39A]">
-                Commercial Law Firm & Dispute Counsel • Kampala, Uganda
+    <footer className="bg-white px-3 sm:px-6 pb-4 sm:pb-6 pt-6">
+      <div className="max-w-[1440px] mx-auto bg-[#171717] text-white rounded-[24px] sm:rounded-[28px] px-6 sm:px-10 lg:px-14 pt-12 sm:pt-16 pb-8 sm:pb-10 border border-[#2b2b2b] shadow-[0_24px_60px_-15px_rgba(0,0,0,0.35)] relative overflow-hidden">
+        {/* Subtle Champagne Ambient Glow */}
+        <div
+          className="pointer-events-none absolute -top-32 right-12 w-96 h-96 rounded-full opacity-15 blur-3xl"
+          style={{
+            background: 'radial-gradient(circle, #C6B39A 0%, transparent 70%)',
+          }}
+        />
+
+        {/* Top Row: Large Display Typography with Inline Pill Button + Right-Aligned Contact Details */}
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start pb-12 sm:pb-16 border-b border-white/12">
+          {/* Left 8 Columns: Display Headline with Inline Pill CTA between "challenges" and "together" */}
+          <div className="lg:col-span-8">
+            <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-[#C6B39A] font-bold mb-4">
+              <span>● Kirunda & Co. Advocates • Kampala Chambers</span>
+            </div>
+
+            <h2 className="font-luxury text-3xl sm:text-5xl lg:text-[54px] xl:text-[60px] font-bold tracking-tight text-white leading-[1.12]">
+              <span>Let&apos;s resolve your legal challenges </span>
+              <Link
+                to="/contact"
+                data-sc-magnet="0.24"
+                className="lp-pill-btn inline-flex items-center gap-2.5 align-middle mx-1.5 sm:mx-2 my-1 pl-4 sm:pl-6 pr-2 sm:pr-2.5 py-1.5 sm:py-2 rounded-full bg-[#C6B39A] text-[#171717] font-sans text-xs sm:text-sm font-bold uppercase tracking-widest hover:bg-white shadow-[0_10px_28px_-6px_rgba(198,179,154,0.55)] group whitespace-nowrap"
+              >
+                <span className="lp-pill-text">LET&apos;S TALK</span>
+                <span className="lp-pill-circle w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#171717] text-[#C6B39A] group-hover:bg-[#171717] group-hover:text-white flex items-center justify-center">
+                  <ArrowUpRight size={14} className="lp-pill-arrow" />
+                </span>
+              </Link>
+              <span> together</span>
+            </h2>
+          </div>
+
+          {/* Right 4 Columns: Right-Aligned Address & Contact Details */}
+          <div className="lg:col-span-4 flex flex-col lg:items-end lg:text-right justify-between space-y-5 text-sm text-[#c8cacd]">
+            <div className="space-y-2">
+              <div className="text-[11px] uppercase tracking-[0.2em] text-[#C6B39A] font-bold">
+                Chambers Registry
+              </div>
+              <p className="text-white/90 font-medium leading-relaxed max-w-xs lg:ml-auto flex items-start lg:justify-end gap-2">
+                <MapPin size={15} className="text-[#C6B39A] shrink-0 mt-1 lg:hidden" />
+                <span>{FIRM_INFO.address}</span>
               </p>
             </div>
-          </div>
 
-          <div className="flex items-center space-x-4">
-            <a
-              href={FIRM_INFO.social.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white/80 hover:text-white hover:border-[#C6B39A] hover:bg-[#C6B39A]/10 transition-all duration-200"
-              aria-label="LinkedIn"
-            >
-              <Linkedin size={18} />
-            </a>
-            <a
-              href={FIRM_INFO.social.twitter}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white/80 hover:text-white hover:border-[#C6B39A] hover:bg-[#C6B39A]/10 transition-all duration-200"
-              aria-label="Twitter / X"
-            >
-              <Twitter size={18} />
-            </a>
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold uppercase tracking-wider bg-[#C6B39A] text-[#272727] rounded hover:bg-white transition-colors"
-            >
-              <span>Brief Chambers</span>
-              <ArrowUpRight size={14} />
+            <div className="space-y-1.5">
+              <div>
+                <a
+                  href={`tel:${FIRM_INFO.phone}`}
+                  className="text-base sm:text-lg font-semibold text-white hover:text-[#C6B39A] transition-colors sc-nums inline-flex items-center gap-2"
+                >
+                  <Phone size={15} className="text-[#C6B39A] lg:hidden" />
+                  <span>{FIRM_INFO.phone}</span>
+                </a>
+              </div>
+              <div>
+                <a
+                  href={`mailto:${FIRM_INFO.email}`}
+                  className="text-sm text-[#C6B39A] hover:text-white transition-colors underline underline-offset-4 inline-flex items-center gap-2"
+                >
+                  <Mail size={14} className="text-[#C6B39A] lg:hidden" />
+                  <span>{FIRM_INFO.email}</span>
+                </a>
+              </div>
+              <div className="text-xs text-white/50 pt-1">
+                Monday – Friday, 8:30 AM – 5:30 PM (EAT)
+              </div>
+            </div>
+
+            {/* Social Icons */}
+            <div className="flex items-center lg:justify-end gap-3 pt-1">
+              <a
+                href={FIRM_INFO.social.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-sc-magnet="0.22"
+                className="w-9 h-9 rounded-full border border-white/15 bg-white/5 flex items-center justify-center text-white/80 hover:text-[#171717] hover:bg-[#C6B39A] hover:border-[#C6B39A] transition-all duration-200"
+                aria-label="LinkedIn"
+              >
+                <Linkedin size={16} />
+              </a>
+              <a
+                href={FIRM_INFO.social.twitter}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-sc-magnet="0.22"
+                className="w-9 h-9 rounded-full border border-white/15 bg-white/5 flex items-center justify-center text-white/80 hover:text-[#171717] hover:bg-[#C6B39A] hover:border-[#C6B39A] transition-all duration-200"
+                aria-label="Twitter / X"
+              >
+                <Twitter size={16} />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom Row: Logo on Left, Horizontal Nav Links in Center, Copyright on Right */}
+        <div className="relative z-10 pt-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 text-xs text-white/65">
+          {/* Left: Brand Logo */}
+          <Link to="/" className="flex items-center gap-3 shrink-0 group">
+            <img
+              src="/images/kirunda-advocates-logo-white.png"
+              alt={FIRM_INFO.name}
+              className="h-8 sm:h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+            />
+          </Link>
+
+          {/* Center: Horizontal Nav Links */}
+          <nav
+            aria-label="Footer navigation"
+            className="flex flex-wrap items-center gap-x-6 gap-y-2.5 text-xs font-medium text-white/80"
+          >
+            <Link to="/specialties" className="hover:text-[#C6B39A] transition-colors">
+              Services
             </Link>
+            <Link to="/about-us" className="hover:text-[#C6B39A] transition-colors">
+              About Us
+            </Link>
+            <Link to="/barristers" className="hover:text-[#C6B39A] transition-colors">
+              Advocates
+            </Link>
+            <Link to="/insights" className="hover:text-[#C6B39A] transition-colors">
+              Resources
+            </Link>
+            <Link to="/international" className="hover:text-[#C6B39A] transition-colors">
+              International
+            </Link>
+            <Link to="/readership" className="hover:text-[#C6B39A] transition-colors">
+              Careers
+            </Link>
+            <Link to="/contact" className="hover:text-[#C6B39A] transition-colors">
+              Contact
+            </Link>
+            <Link to="/privacy-statement" className="hover:text-[#C6B39A] transition-colors">
+              Privacy
+            </Link>
+          </nav>
+
+          {/* Right: Copyright */}
+          <div className="text-xs text-white/55 shrink-0">
+            © {new Date().getFullYear()} {FIRM_INFO.name}. All rights reserved.
           </div>
-        </div>
-      </div>
-
-      {/* 4-Column Directory Grid */}
-      <div className="max-w-7xl mx-auto px-6 py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 border-b border-[#383838]">
-        {/* Column 1: Chambers Heritage */}
-        <div>
-          <h3 className="text-xs font-bold uppercase tracking-widest text-[#C6B39A] mb-5">
-            About Chambers
-          </h3>
-          <p className="text-sm text-[#aaadb0] leading-relaxed mb-4">
-            Kirunda & Co. Advocates delivers trusted legal counsel and exceptional advocacy across high-value disputes, tax law, emerging technology, and infrastructure development.
-          </p>
-          <div className="text-xs text-[#C6B39A] font-medium tracking-wide">
-            "What we do best — We move with you!"
-          </div>
-        </div>
-
-        {/* Column 2: Navigation Links */}
-        <div>
-          <h3 className="text-xs font-bold uppercase tracking-widest text-[#C6B39A] mb-5">
-            Directory
-          </h3>
-          <ul className="space-y-2.5 text-sm text-[#aaadb0]">
-            <li>
-              <Link to="/about-us" className="hover:text-white transition-colors">About Us</Link>
-            </li>
-            <li>
-              <Link to="/barristers" className="hover:text-white transition-colors">Advocates & Counsel</Link>
-            </li>
-            <li>
-              <Link to="/specialties" className="hover:text-white transition-colors">Practice Areas</Link>
-            </li>
-            <li>
-              <Link to="/international" className="hover:text-white transition-colors">EAC Regional Integration</Link>
-            </li>
-            <li>
-              <Link to="/clerk" className="hover:text-white transition-colors">Practice Administration</Link>
-            </li>
-            <li>
-              <Link to="/readership" className="hover:text-white transition-colors">Pupillage & Careers</Link>
-            </li>
-            <li>
-              <Link to="/insights" className="hover:text-white transition-colors">Insights & Legal Digests</Link>
-            </li>
-            <li>
-              <Link to="/contact" className="hover:text-white transition-colors">Contact Registry</Link>
-            </li>
-          </ul>
-        </div>
-
-        {/* Column 3: Core Disciplines */}
-        <div>
-          <h3 className="text-xs font-bold uppercase tracking-widest text-[#C6B39A] mb-5">
-            Practice Disciplines
-          </h3>
-          <ul className="space-y-2.5 text-sm text-[#aaadb0]">
-            {PRACTICE_AREAS.slice(0, 6).map((pa) => (
-              <li key={pa.slug}>
-                <Link to={`/specialties#${pa.slug}`} className="hover:text-white transition-colors line-clamp-1">
-                  {pa.title}
-                </Link>
-              </li>
-            ))}
-            <li>
-              <Link to="/specialties" className="text-[#C6B39A] hover:underline text-xs flex items-center gap-1 pt-1">
-                <span>View all 9 practice areas</span>
-                <span>→</span>
-              </Link>
-            </li>
-          </ul>
-        </div>
-
-        {/* Column 4: Contact & Registry */}
-        <div>
-          <h3 className="text-xs font-bold uppercase tracking-widest text-[#C6B39A] mb-5">
-            Kampala Chambers
-          </h3>
-          <div className="space-y-3.5 text-sm text-[#aaadb0]">
-            <div className="flex items-start gap-3">
-              <MapPin size={16} className="text-[#C6B39A] mt-1 shrink-0" />
-              <span>{FIRM_INFO.address}</span>
-            </div>
-            <div className="flex items-center gap-3">
-              <Phone size={16} className="text-[#C6B39A] shrink-0" />
-              <a href={`tel:${FIRM_INFO.phone}`} className="hover:text-white">
-                {FIRM_INFO.phone}
-              </a>
-            </div>
-            <div className="flex items-center gap-3">
-              <Mail size={16} className="text-[#C6B39A] shrink-0" />
-              <a href={`mailto:${FIRM_INFO.email}`} className="hover:text-white">
-                {FIRM_INFO.email}
-              </a>
-            </div>
-            <div className="pt-2 text-xs text-[#758696]">
-              Office Hours: Monday – Friday, 8:30 AM – 5:30 PM (EAT)
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Bottom Legal & Attribution Bar */}
-      <div className="max-w-7xl mx-auto px-6 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-[#758696] gap-4">
-        <div>
-          © {new Date().getFullYear()} {FIRM_INFO.name}. Regulated by the Uganda Law Society.
-        </div>
-        <div className="flex items-center space-x-6">
-          <Link to="/privacy-statement" className="hover:text-white transition-colors">
-            Privacy Statement
-          </Link>
-          <Link to="/readership" className="hover:text-white transition-colors">
-            Reader Application
-          </Link>
-          <Link to="/contact" className="hover:text-white transition-colors">
-            Chambers Map
-          </Link>
         </div>
       </div>
     </footer>
   );
 };
-

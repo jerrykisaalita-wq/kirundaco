@@ -235,3 +235,9 @@ export const Linkedin = createIcon('Linkedin', (strokeWidth) => (
     <circle cx="4" cy="4" r="2" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} />
   </>
 ));
+
+export const Plus = createIcon('Plus', (strokeWidth) => (
+  <>
+    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} d="M12 5v14M5 12h14" />
+  </>
+));

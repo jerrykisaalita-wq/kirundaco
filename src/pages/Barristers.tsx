@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Filter, Phone, Mail, ArrowRight, X } from '../components/ProIcons';
 import { ADVOCATES, PRACTICE_AREAS, FIRM_INFO } from '../data/firmData';
+import { FancyHeadline, ExpandingHeroVisual, StaggerCard } from '../components/KineticTypography';
 
 export const Barristers: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -54,42 +55,43 @@ export const Barristers: React.FC = () => {
 
   return (
     <div className="flex flex-col min-h-screen bg-white">
-      {/* 7th Floor Signature Hero 2 */}
-      <section className="relative bg-[#171717] text-white pt-36 pb-20 px-6 overflow-hidden border-b border-[#383838]">
-        <div 
-          className="absolute inset-0 opacity-25 bg-cover bg-center"
-          style={{ backgroundImage: `url('/images/chambers/chambers-exterior-court.jpg')` }}
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/65 to-black/30" />
-
-        <div className="relative z-10 max-w-7xl mx-auto" data-anime="fade-up">
+      {/* 7th Floor Signature Hero 2 with Expanding Visual & Fancy Headline */}
+      <ExpandingHeroVisual
+        imageSrc="/images/chambers/chambers-exterior-court.jpg"
+        className="bg-[#171717] text-white pt-36 pb-20 px-6 border-b border-[#383838]"
+        overlayClassName="bg-gradient-to-r from-black/92 via-black/70 to-black/35"
+      >
+        <div className="max-w-7xl mx-auto" data-sc-in>
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-3">
               ● Chambers Directory
             </div>
-            <h1 className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-3">
-              Advocates & Counsel
-            </h1>
+            <FancyHeadline
+              text="Advocates & Counsel"
+              className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-3"
+              accentWords={['Counsel']}
+              delay={0.08}
+            />
             <p className="text-base sm:text-lg text-white/80 font-light leading-relaxed max-w-2xl">
               Our floor comprises leading commercial advocates, senior litigators, intellectual property agents, and practice specialists based in Kampala, Uganda.
             </p>
           </div>
         </div>
-      </section>
+      </ExpandingHeroVisual>
 
       {/* Liquid Glass Filter Bar (Static, scrolls naturally with page content) */}
       <section className="relative z-10 py-4 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto liquid-glass-nav rounded-2xl py-2.5 px-4 sm:px-6 shadow-md flex flex-col md:flex-row items-center justify-between gap-4">
           {/* Category Tabs */}
-          <div className="flex items-center space-x-1.5 overflow-x-auto w-full md:w-auto pb-1 md:pb-0 scrollbar-none">
+          <div className="flex flex-wrap items-center gap-1.5 w-full md:w-auto">
             {filterTabs.map((tab) => (
               <button
                 key={tab.id}
                 onClick={() => setSelectedCategory(tab.id)}
-                className={`px-4 py-1.5 text-xs font-semibold uppercase tracking-wider rounded-full transition-all whitespace-nowrap ${
+                className={`px-3.5 sm:px-4 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-wider rounded-full transition-all ${
                   selectedCategory === tab.id
                     ? 'bg-[#272727] text-white shadow'
-                    : 'text-[#555] hover:text-[#272727] hover:bg-black/5'
+                    : 'bg-white/80 border border-[#e5e5e5] text-[#555] hover:text-[#272727] hover:border-[#C6B39A]'
                 }`}
               >
                 {tab.label}
@@ -98,11 +100,11 @@ export const Barristers: React.FC = () => {
           </div>
 
           {/* Right Controls: Practice Dropdown & Search Input */}
-          <div className="flex items-center space-x-3 w-full md:w-auto justify-end">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full md:w-auto justify-end pt-2 md:pt-0 border-t md:border-t-0 border-black/5">
             <select
               value={selectedPractice}
               onChange={(e) => setSelectedPractice(e.target.value)}
-              className="text-xs bg-white/80 border border-[#e2e2e2] rounded-full px-3.5 py-1.5 text-[#272727] focus:outline-none focus:border-[#C6B39A] transition-colors"
+              className="w-full sm:w-auto text-xs bg-white/90 border border-[#e2e2e2] rounded-full px-3.5 py-2 text-[#272727] focus:outline-none focus:border-[#C6B39A] transition-colors"
             >
               <option value="all">All Specialties</option>
               <option value="tax">Tax Law</option>
@@ -116,14 +118,14 @@ export const Barristers: React.FC = () => {
               <option value="mediation">Mediation</option>
             </select>
 
-            <div className="relative min-w-[200px]">
+            <div className="relative w-full sm:w-52">
               <Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-[#758696]" />
               <input
                 type="text"
                 placeholder="Search advocate..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-8 pr-7 py-1.5 text-xs bg-white/80 border border-[#e2e2e2] rounded-full focus:outline-none focus:border-[#C6B39A] text-[#272727]"
+                className="w-full pl-8 pr-7 py-2 text-xs bg-white/90 border border-[#e2e2e2] rounded-full focus:outline-none focus:border-[#C6B39A] text-[#272727]"
               />
               {searchQuery && (
                 <button
@@ -175,77 +177,89 @@ export const Barristers: React.FC = () => {
             </div>
           ) : (
             <div
-              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"
-              data-anime="stagger-cards"
+              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 sc-in"
+              data-sc-stagger="60"
             >
-              {filteredAdvocates.map((member) => (
-                <div
+              {filteredAdvocates.map((member, idx) => (
+                <StaggerCard
                   key={member.slug}
-                  className="bg-white border border-[#e2e2e2] rounded-2xl overflow-hidden card-hover-effect flex flex-col group liquid-sheen"
+                  index={idx}
+                  className="flex flex-col h-full"
                 >
-                  {/* Portrait with aspect ratio */}
-                  <Link to={`/barristers/${member.slug}`} className="block relative aspect-[3/4] bg-[#f0f0f0] overflow-hidden">
-                    <img
-                      src={member.image}
-                      alt={member.name}
-                      className="w-full h-full object-cover object-top filter grayscale contrast-[1.05] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
-                    />
-                    <div className="absolute top-3 right-3 px-2.5 py-1 bg-black/80 backdrop-blur-md text-white text-[9.5px] uppercase tracking-wider font-semibold rounded-full border border-white/20">
-                      {member.categoryLabel}
-                    </div>
-                  </Link>
+                  <div
+                    data-sc-tilt="4"
+                    data-sc-spotlight
+                    className="sc-in bg-white border border-[#e2e2e2] rounded-2xl overflow-hidden card-hover-effect flex flex-col group liquid-sheen h-full"
+                  >
+                    {/* Portrait with Curtain Wipe & Optical Lens Settle */}
+                    <Link
+                      to={`/barristers/${member.slug}`}
+                      data-sc-reveal="curtain"
+                      className="sc-revealed block relative aspect-[3/4] advocate-portrait-frame overflow-hidden"
+                    >
+                      <img
+                        src={member.image}
+                        alt={member.name}
+                        loading="eager"
+                        className="w-full h-full object-cover object-top contrast-[1.04] saturate-[0.95] group-hover:saturate-[1.05] group-hover:scale-105 transition-all duration-700 ease-out"
+                      />
+                      <div className="absolute top-3 right-3 z-10 px-2.5 py-1 bg-black/80 backdrop-blur-md text-white text-[9.5px] uppercase tracking-wider font-semibold rounded-full border border-white/20">
+                        {member.categoryLabel}
+                      </div>
+                    </Link>
 
-                  {/* Card Details */}
-                  <div className="p-6 flex-1 flex flex-col justify-between">
-                    <div>
-                      <h2 className="font-luxury text-2xl font-bold text-[#272727] group-hover:text-[#C6B39A] transition-colors leading-tight mb-1">
-                        <Link to={`/barristers/${member.slug}`}>{member.name}</Link>
-                      </h2>
-                      <div className="text-xs text-[#758696] font-medium mb-3">
-                        {member.role}
+                    {/* Card Details */}
+                    <div className="p-6 flex-1 flex flex-col justify-between">
+                      <div>
+                        <h2 className="font-luxury text-2xl font-bold text-[#272727] group-hover:text-[#C6B39A] transition-colors leading-tight mb-1">
+                          <Link to={`/barristers/${member.slug}`}>{member.name}</Link>
+                        </h2>
+                        <div className="text-xs text-[#758696] font-medium mb-3">
+                          {member.role}
+                        </div>
+
+                        {/* Practice Area Tags */}
+                        <div className="flex flex-wrap gap-1.5 mb-4">
+                          {member.practiceAreas.slice(0, 3).map((pa, pIdx) => (
+                            <span
+                              key={pIdx}
+                              className="inline-block px-2.5 py-0.5 bg-[#f5f5f5] text-[#555] text-[10.5px] rounded-full border border-[#ececec]"
+                            >
+                              {pa}
+                            </span>
+                          ))}
+                        </div>
                       </div>
 
-                      {/* Practice Area Tags */}
-                      <div className="flex flex-wrap gap-1.5 mb-4">
-                        {member.practiceAreas.slice(0, 3).map((pa, idx) => (
-                          <span
-                            key={idx}
-                            className="inline-block px-2.5 py-0.5 bg-[#f5f5f5] text-[#555] text-[10.5px] rounded-full border border-[#ececec]"
+                      <div className="pt-3 border-t border-[#f0f0f0] flex items-center justify-between">
+                        <div className="flex items-center space-x-2 text-[#758696]">
+                          <a
+                            href={`mailto:${member.email}`}
+                            className="p-1.5 hover:text-[#C6B39A] transition-colors"
+                            title={`Email ${member.name}`}
                           >
-                            {pa}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
+                            <Mail size={15} />
+                          </a>
+                          <a
+                            href={`tel:${member.phone}`}
+                            className="p-1.5 hover:text-[#C6B39A] transition-colors"
+                            title={`Call ${member.name}`}
+                          >
+                            <Phone size={15} />
+                          </a>
+                        </div>
 
-                    <div className="pt-3 border-t border-[#f0f0f0] flex items-center justify-between">
-                      <div className="flex items-center space-x-2 text-[#758696]">
-                        <a
-                          href={`mailto:${member.email}`}
-                          className="p-1.5 hover:text-[#C6B39A] transition-colors"
-                          title={`Email ${member.name}`}
+                        <Link
+                          to={`/barristers/${member.slug}`}
+                          className="text-xs font-bold text-[#272727] group-hover:text-[#C6B39A] flex items-center gap-1"
                         >
-                          <Mail size={15} />
-                        </a>
-                        <a
-                          href={`tel:${member.phone}`}
-                          className="p-1.5 hover:text-[#C6B39A] transition-colors"
-                          title={`Call ${member.name}`}
-                        >
-                          <Phone size={15} />
-                        </a>
+                          <span>Full Bio</span>
+                          <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
+                        </Link>
                       </div>
-
-                      <Link
-                        to={`/barristers/${member.slug}`}
-                        className="text-xs font-bold text-[#272727] group-hover:text-[#C6B39A] flex items-center gap-1"
-                      >
-                        <span>Full Bio</span>
-                        <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
-                      </Link>
                     </div>
                   </div>
-                </div>
+                </StaggerCard>
               ))}
             </div>
           )}
