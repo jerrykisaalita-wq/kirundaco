@@ -24,7 +24,7 @@ export const Footer: React.FC = () => {
             </div>
 
             <h2 className="font-luxury text-3xl sm:text-5xl lg:text-[54px] xl:text-[60px] font-bold tracking-tight text-white leading-[1.12]">
-              <span>Let&apos;s resolve your legal challenges </span>
+              <span>Let&apos;s resolve your legal challenges together</span>{' '}
               <Link
                 to="/contact"
                 data-sc-magnet="0.24"
@@ -35,7 +35,6 @@ export const Footer: React.FC = () => {
                   <ArrowUpRight size={14} className="lp-pill-arrow" />
                 </span>
               </Link>
-              <span> together</span>
             </h2>
           </div>
 
