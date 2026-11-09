@@ -33,11 +33,11 @@ export const LadyJustice3DHero: React.FC<LadyJustice3DHeroProps> = ({ className 
     const fov = aspect < 0.65 ? 48 : aspect < 1.0 ? 44 : 38;
     const camera = new THREE.PerspectiveCamera(fov, aspect, 0.1, 50);
 
-    // Initial camera placement framing waist-up
-    const camZ = isMobile ? 4.5 : isTablet ? 4.4 : 4.3;
+    // Initial camera placement framing waist-up with full sword arm & scale clearance
+    const camZ = isMobile ? 4.65 : isTablet ? 4.5 : 4.45;
     const camY = 0.08;
     camera.position.set(0, camY, camZ);
-    const lookAtTarget = new THREE.Vector3(isMobile ? -0.05 : 0, 0.08, 0);
+    const lookAtTarget = new THREE.Vector3(isMobile ? -0.02 : 0, 0.08, 0);
     camera.lookAt(lookAtTarget);
 
     // 3. High-Performance WebGL Renderer
@@ -170,14 +170,14 @@ export const LadyJustice3DHero: React.FC<LadyJustice3DHeroProps> = ({ className 
 
       camera.aspect = newAspect;
       camera.fov = isMobileNow ? 46 : newAspect < 1.0 ? 42 : 38;
-      camera.position.z = isMobileNow ? 4.5 : isTabletNow ? 4.4 : 4.3;
-      camera.position.y = isMobileNow ? 0.10 : 0.08;
-      lookAtTarget.set(isMobileNow ? -0.06 : 0, 0.08, 0);
+      camera.position.z = isMobileNow ? 4.65 : isTabletNow ? 4.5 : 4.45;
+      camera.position.y = isMobileNow ? 0.09 : 0.08;
+      lookAtTarget.set(isMobileNow ? -0.02 : 0, 0.08, 0);
       camera.lookAt(lookAtTarget);
 
       // Scaled out to only appear from the waist up:
-      // Her waist sits at the lower frame edge, while her torso, blindfolded head, and balance scales are fully in view
-      const targetScale = isMobileNow ? 2.95 : isTabletNow ? 3.4 : 3.65;
+      // Her waist sits at the lower frame edge, while her torso, blindfolded head, sword arm & balance scales have complete breathing room
+      const targetScale = isMobileNow ? 2.8 : isTabletNow ? 3.3 : 3.5;
       if (modelGroup.children.length > 0) {
         const root = modelGroup.children[0];
         root.scale.setScalar(targetScale);
@@ -186,7 +186,8 @@ export const LadyJustice3DHero: React.FC<LadyJustice3DHeroProps> = ({ className 
         root.position.y = targetY;
         root.position.z = -0.156 * targetScale;
       }
-      modelGroup.position.x = isMobileNow ? 0.22 : 0.04;
+      // Offset slightly to provide comfortable clearance for both the left scales and right sword arm
+      modelGroup.position.x = isMobileNow ? 0.05 : -0.06;
 
       camera.updateProjectionMatrix();
       renderer.setSize(width, height);

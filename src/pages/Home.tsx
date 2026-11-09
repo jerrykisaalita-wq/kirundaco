@@ -764,7 +764,7 @@ export const Home: React.FC = () => {
               {/* 3D LADY JUSTICE WEBGL STAGE (Static Museum Framing with Subtle Interactive Mouse Parallax Tilt) */}
               <div
                 ref={heroParallaxStageRef}
-                className="absolute inset-0 z-[5] flex items-center justify-center pointer-events-none will-change-transform"
+                className="absolute -inset-x-2 sm:-inset-x-4 inset-y-0 z-[5] flex items-center justify-center pointer-events-none will-change-transform"
               >
                 <LadyJustice3DHero />
               </div>
