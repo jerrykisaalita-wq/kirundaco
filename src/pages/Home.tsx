@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { AnimatePresence, motion } from 'framer-motion';
+import { LadyJustice3DHero } from '../components/LadyJustice3DHero';
 import {
   ArrowRight,
   ArrowLeft,
@@ -755,21 +756,17 @@ export const Home: React.FC = () => {
               </div>
             </div>
 
-            {/* RIGHT COLUMN (FRAMELESS LADY JUSTICE CONTAINER: Starts width: 100%, scale: 1.05 -> Compresses right to width: 65%, scale: 1.0) */}
+            {/* RIGHT COLUMN (3D LADY JUSTICE CONTAINER: Starts width: 100%, scale: 1.05 -> Compresses right to width: 65%, scale: 1.0) */}
             <div
               ref={heroRightCardRef}
-              className="relative w-full lg:w-[65%] ml-auto min-h-[560px] sm:min-h-[660px] lg:min-h-[calc(100vh-2.5rem)] flex flex-col justify-between p-4 sm:p-6 lg:p-8 overflow-hidden select-none z-20 will-change-transform"
+              className="relative w-full lg:w-[65%] ml-auto min-h-[560px] sm:min-h-[660px] lg:min-h-[calc(100vh-2.5rem)] flex flex-col justify-between p-4 sm:p-6 lg:p-8 select-none z-20 will-change-transform"
             >
-              {/* SCROLL-PARALLAX (yPercent: 12) FRAMELESS LADY JUSTICE STATUE — ZOOMED IN TO APPEAR UP TO THE WAIST */}
+              {/* 3D LADY JUSTICE WEBGL STAGE (Static Museum Framing with Subtle Interactive Mouse Parallax Tilt) */}
               <div
                 ref={heroParallaxStageRef}
-                className="absolute inset-0 z-[5] flex items-start justify-center overflow-hidden pointer-events-none will-change-transform"
+                className="absolute inset-0 z-[5] flex items-center justify-center pointer-events-none will-change-transform"
               >
-                <img
-                  src="/images/lady-justice-statue.png"
-                  alt="Statue of Lady Justice — Kirunda & Co. Advocates"
-                  className="mt-6 sm:mt-8 lg:mt-9 h-[172%] sm:h-[178%] lg:h-[182%] w-auto max-w-none object-contain object-top drop-shadow-[0_24px_48px_rgba(23,23,23,0.16)] select-none"
-                />
+                <LadyJustice3DHero />
               </div>
 
               {/* STEP 3A — TOP OVERLAY DOCK SLOT FOR UNIFIED LIQUID GLASS NAVBAR (Header.tsx) */}
@@ -785,12 +782,7 @@ export const Home: React.FC = () => {
                 className="relative z-20 flex items-end justify-between gap-6 pt-16 will-change-transform"
               >
                 <div className="max-w-xl">
-                    <h1
-                      className="font-luxury text-5xl sm:text-6xl lg:text-7xl xl:text-[80px] font-bold text-[#171717] tracking-tight leading-[0.96]"
-                      style={{
-                        textShadow: '0 2px 24px rgba(255,255,255,0.92), 0 0 8px rgba(255,255,255,0.85)',
-                      }}
-                    >
+                    <h1 className="font-luxury text-5xl sm:text-6xl lg:text-7xl xl:text-[80px] font-bold text-[#171717] tracking-tight leading-[0.96]">
                       Your compass in law
                     </h1>
                 </div>
