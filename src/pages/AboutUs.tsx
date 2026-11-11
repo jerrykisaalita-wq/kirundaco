@@ -19,7 +19,7 @@ export const AboutUs: React.FC = () => {
               ● About Chambers
             </div>
             <FancyHeadline
-              text="10 Specialized Advocates & Counsel"
+              text={`${ADVOCATES.length} Specialized Advocates & Counsel`}
               className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-4 leading-tight"
               accentWords={['Advocates', 'Counsel']}
               delay={0.08}

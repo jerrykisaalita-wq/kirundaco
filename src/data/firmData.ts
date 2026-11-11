@@ -102,6 +102,45 @@ export const ADVOCATES: Advocate[] = [
     isLeadership: true
   },
   {
+    slug: "victoria-kirunda-kobel",
+    name: "Victoria Kirunda-Kobel",
+    role: "Special Counsel",
+    category: "counsel",
+    categoryLabel: "Special Counsel",
+    image: "/images/victoria-kirunda-kobel.jpg",
+    phone: "+256 41 4255656",
+    email: "victoria@kirundaco.com",
+    bio: "Victoria Kirunda-Kobel serves as Special Counsel to Kirunda & Co. Advocates, bringing over 20 years of distinguished legal practice across both the public and private sectors. With extensive regional and international experience, she advises sovereign entities, statutory bodies, and corporate institutions on trade and investment frameworks, conveyancing, corporate governance, cross-border dispute resolution, criminal litigation, and environmental law compliance.",
+    practiceAreas: [
+      "Trade & Investment Advisory",
+      "Conveyancing & Real Estate",
+      "Corporate Governance",
+      "Dispute Resolution & Litigation",
+      "Environmental Law & Compliance",
+      "Criminal Law"
+    ],
+    admissions: [
+      "Advocate of the High Court of Uganda",
+      "Commissioner for Oaths",
+      "Certified Mediator",
+      "Associate, Chartered Institute of Arbitrators (ACIArb)",
+      "Member, Uganda Law Society (ULS)",
+      "Member, East Africa Law Society (EALS)",
+      "Member, Chartered Institute of Arbitrators (UK)"
+    ],
+    education: [
+      "Master of Laws (LL.M), Trade, Investment & Business Law – University of the Western Cape",
+      "Postgraduate Diploma in Legal Practice, Law Development Centre (LDC)",
+      "Bachelor of Laws (LL.B, Hons) – Makerere University"
+    ],
+    keyMatters: [
+      "Over two decades of strategic counsel advising multinational investors and sovereign entities on trade and investment policy.",
+      "Lead counsel in complex property conveyancing, real estate developments, and corporate governance compliance.",
+      "Accredited mediator and arbitrator resolving high-stakes commercial disputes and environmental law litigation."
+    ],
+    isLeadership: true
+  },
+  {
     slug: "lillian-drabo",
     name: "Lillian Drabo",
     role: "Special Counsel",
