@@ -9,7 +9,8 @@ export const AboutUs: React.FC = () => {
     <div className="flex flex-col min-h-screen bg-white">
       {/* 7th Floor Signature Hero 2 with Luxury Kinetic Typography & Expanding Visual */}
       <ExpandingHeroVisual
-        imageSrc="/images/chambers/chambers-meeting-room.jpg"
+        imageSrc="/images/firm/kirunda-masterclass-group.jpg"
+        bgPositionClass="bg-[center_20%]"
         className="bg-[#171717] text-white pt-36 pb-24 px-6 border-b border-[#383838]"
         overlayClassName="bg-gradient-to-r from-black/92 via-black/70 to-black/35"
       >
@@ -105,12 +106,12 @@ export const AboutUs: React.FC = () => {
                 data-sc-reveal="frame"
               >
                 <img
-                  src="/images/chambers/chambers-boardroom.jpg"
-                  alt="Chambers Boardroom"
-                  className="w-full h-80 object-cover object-center sc-reveal-media"
+                  src="/images/firm/kirunda-team-chambers.jpg"
+                  alt="Kirunda & Co. Advocates Practice Team"
+                  className="w-full h-80 sm:h-96 object-cover object-top sc-reveal-media"
                 />
                 <div className="p-3 bg-[#fafafa] text-[11px] text-[#758696] text-right font-medium">
-                  Kirunda & Co. Chambers • Meeting Suite & Registry
+                  Kirunda & Co. Advocates • Kampala Chambers Practice Team
                 </div>
               </div>
 

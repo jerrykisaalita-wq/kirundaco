@@ -389,7 +389,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       "Sector-specific tax advisory (energy, telecom, banking, real estate)"
     ],
     leadContacts: ["Robert Kirunda", "Olga Karungi"],
-    heroImage: "/images/chambers/chambers-boardroom.jpg"
+    heroImage: "/images/firm/kirunda-keynote-stage.jpg"
   },
   {
     slug: "science-tech-kirunda",
@@ -405,7 +405,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       "Telecommunications licensing and spectrum compliance"
     ],
     leadContacts: ["Robert Kirunda", "Olga Karungi"],
-    heroImage: "/images/chambers/chambers-library.jpg"
+    heroImage: "/images/firm/kirunda-ai-panel.jpg"
   },
   {
     slug: "disputes-kirunda",
@@ -421,7 +421,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       "Ombudsman proceedings and administrative review tribunals"
     ],
     leadContacts: ["Robert Kirunda", "Muziki Moses", "David Okello Owiny"],
-    heroImage: "/images/chambers/chambers-exterior-court.jpg"
+    heroImage: "/images/firm/kirunda-keynote-podium.jpg"
   },
   {
     slug: "ip-agents-kirunda",
@@ -437,7 +437,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       "Technology transfer agreements and trade secret protection"
     ],
     leadContacts: ["Robert Kirunda", "Olga Karungi", "Mawanda Michelle"],
-    heroImage: "/images/chambers/chambers-meeting-room.jpg"
+    heroImage: "/images/firm/kirunda-masterclass-group.jpg"
   },
   {
     slug: "advisory-kirunda",
@@ -453,7 +453,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       "Foreign direct investment (FDI) advisory"
     ],
     leadContacts: ["Robert Kirunda", "Lillian Drabo", "Ntende J Daniel"],
-    heroImage: "/images/chambers/chambers-minimal.jpg"
+    heroImage: "/images/firm/kirunda-team-chambers.jpg"
   },
   {
     slug: "construction-kirunda",
@@ -469,7 +469,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       "Public procurement advisory (PPDA regulations)"
     ],
     leadContacts: ["Robert Kirunda", "Muziki Moses", "Mwondha Dean Micheal"],
-    heroImage: "/images/chambers/chambers-streetscape.jpg"
+    heroImage: "/images/firm/kirunda-keynote-stage.jpg"
   },
   {
     slug: "projects-infrastructure",
@@ -485,7 +485,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       "Government procurement negotiations"
     ],
     leadContacts: ["Lillian Drabo", "Robert Kirunda"],
-    heroImage: "/images/chambers/chambers-boardroom.jpg"
+    heroImage: "/images/firm/kirunda-masterclass-group.jpg"
   },
   {
     slug: "regional-integration",
@@ -501,7 +501,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       "Cross-border banking and foreign exchange regulations"
     ],
     leadContacts: ["Robert Kirunda", "Lillian Drabo", "Ntende J Daniel"],
-    heroImage: "/images/chambers/chambers-exterior-court.jpg"
+    heroImage: "/images/firm/kirunda-ai-panel.jpg"
   },
   {
     slug: "mediation",
@@ -517,7 +517,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
       "Restorative dispute resolution rooted in African legal heritage"
     ],
     leadContacts: ["Robert Kirunda", "Lillian Drabo", "Mawanda Michelle"],
-    heroImage: "/images/chambers/chambers-library.jpg"
+    heroImage: "/images/firm/kirunda-team-chambers.jpg"
   }
 ];
 
@@ -529,7 +529,7 @@ export const ARTICLES: Article[] = [
     date: "October 12, 2025",
     category: "Aviation & Commercial Law",
     readTime: "6 min read",
-    image: "/images/chambers/chambers-exterior-court.jpg",
+    image: "/images/firm/kirunda-keynote-podium.jpg",
     author: "Robert Kirunda",
     authorRole: "Founding & Managing Partner",
     authorSlug: "robert-kirunda",
@@ -557,7 +557,7 @@ export const ARTICLES: Article[] = [
     date: "October 12, 2025",
     category: "Arbitration & Dispute Resolution",
     readTime: "8 min read",
-    image: "/images/chambers/chambers-library.jpg",
+    image: "/images/firm/kirunda-team-chambers.jpg",
     author: "Muziki Moses",
     authorRole: "Partner — Dispute Resolution",
     authorSlug: "muziki-moses",
@@ -585,7 +585,7 @@ export const ARTICLES: Article[] = [
     date: "October 12, 2025",
     category: "Tax Law Practice",
     readTime: "5 min read",
-    image: "/images/chambers/chambers-boardroom.jpg",
+    image: "/images/firm/kirunda-keynote-stage.jpg",
     author: "Olga Karungi",
     authorRole: "Partner — Tax & Technology Law",
     authorSlug: "olga-karungi",
@@ -613,7 +613,7 @@ export const ARTICLES: Article[] = [
     date: "October 12, 2025",
     category: "Corporate & M&A",
     readTime: "4 min read",
-    image: "/images/chambers/chambers-meeting-room.jpg",
+    image: "/images/firm/kirunda-masterclass-group.jpg",
     author: "Lillian Drabo",
     authorRole: "Partner — Corporate, Projects & ADR",
     authorSlug: "lillian-drabo",
@@ -641,7 +641,7 @@ export const ARTICLES: Article[] = [
     date: "October 12, 2025",
     category: "Firm News & Practice",
     readTime: "3 min read",
-    image: "/images/chambers/chambers-streetscape.jpg",
+    image: "/images/firm/kirunda-keynote-podium.jpg",
     author: "David Okello Owiny",
     authorRole: "Senior Associate — Commercial Litigation",
     authorSlug: "david-okello-owiny",
@@ -668,7 +668,7 @@ export const ARTICLES: Article[] = [
     date: "October 04, 2025",
     category: "Tax Law Practice",
     readTime: "7 min read",
-    image: "/images/chambers/chambers-minimal.jpg",
+    image: "/images/firm/kirunda-ai-panel.jpg",
     author: "Olga Karungi",
     authorRole: "Partner — Tax & Technology Law",
     authorSlug: "olga-karungi",

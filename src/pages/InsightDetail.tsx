@@ -31,7 +31,7 @@ export const InsightDetail: React.FC = () => {
       {/* Article Header */}
       <section className="relative bg-[#171717] text-white pt-32 sm:pt-36 pb-16 px-4 sm:px-6 border-b border-[#383838] overflow-hidden">
         <div
-          className="absolute inset-0 opacity-20 bg-cover bg-center"
+          className="absolute inset-0 opacity-20 bg-cover bg-[center_20%]"
           style={{ backgroundImage: `url('${article.image}')` }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#171717] via-[#171717]/85 to-black/70" />
@@ -110,7 +110,7 @@ export const InsightDetail: React.FC = () => {
               src={article.image}
               alt={article.title}
               loading="eager"
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-cover object-[center_20%]"
             />
           </div>
 

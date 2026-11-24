@@ -10,8 +10,8 @@ export const Readership: React.FC = () => {
       <section className="relative bg-[#171717] text-white pt-36 pb-24 px-6 overflow-hidden border-b border-[#383838]">
         <div
           data-sc-parallax="-0.38"
-          className="absolute inset-0 opacity-25 bg-cover bg-center will-change-transform"
-          style={{ backgroundImage: `url('/images/chambers/chambers-streetscape.jpg')` }}
+          className="absolute inset-0 opacity-25 bg-cover bg-[center_20%] will-change-transform"
+          style={{ backgroundImage: `url('/images/firm/kirunda-masterclass-group.jpg')` }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/65 to-black/30" />
 

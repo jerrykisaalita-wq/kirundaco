@@ -92,6 +92,7 @@ interface ExpandingHeroVisualProps {
   imageSrc?: string;
   className?: string;
   overlayClassName?: string;
+  bgPositionClass?: string;
   children?: React.ReactNode;
   parallaxRate?: number;
 }
@@ -107,6 +108,7 @@ export const ExpandingHeroVisual: React.FC<ExpandingHeroVisualProps> = ({
   imageSrc,
   className = '',
   overlayClassName = 'bg-gradient-to-r from-black/90 via-black/65 to-black/35',
+  bgPositionClass = 'bg-[center_22%]',
   children,
   parallaxRate = -0.38,
 }) => {
@@ -130,7 +132,7 @@ export const ExpandingHeroVisual: React.FC<ExpandingHeroVisualProps> = ({
             },
           }}
           data-sc-parallax={parallaxRate}
-          className="absolute inset-0 bg-cover bg-center will-change-transform"
+          className={`absolute inset-0 bg-cover ${bgPositionClass} will-change-transform`}
           style={{ backgroundImage: `url('${imageSrc}')` }}
         />
       )}

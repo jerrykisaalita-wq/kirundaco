@@ -1141,7 +1141,7 @@ export const Specialties: React.FC = () => {
                     src={area.heroImage}
                     alt={area.title}
                     draggable={false}
-                    className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105 pointer-events-none"
+                    className="absolute inset-0 w-full h-full object-cover object-[center_20%] transition-transform duration-500 group-hover:scale-105 pointer-events-none"
                   />
 
                   {/* Multi-Stop Chiaroscuro Gradient Mask */}
@@ -1250,7 +1250,7 @@ export const Specialties: React.FC = () => {
               <img
                 src={currentArea.heroImage}
                 alt={currentArea.title}
-                className="absolute inset-0 w-full h-full object-cover object-center"
+                className="absolute inset-0 w-full h-full object-cover object-[center_20%]"
               />
               <div
                 className="absolute inset-0 pointer-events-none"
@@ -1613,7 +1613,7 @@ export const Specialties: React.FC = () => {
                       src={area.heroImage}
                       alt={area.title}
                       draggable={false}
-                      className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
+                      className="absolute inset-0 w-full h-full object-cover object-[center_20%] pointer-events-none"
                     />
                     <div
                       className="absolute inset-0 pointer-events-none"

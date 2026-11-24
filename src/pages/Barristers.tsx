@@ -57,7 +57,8 @@ export const Barristers: React.FC = () => {
     <div className="flex flex-col min-h-screen bg-white">
       {/* 7th Floor Signature Hero 2 with Expanding Visual & Fancy Headline */}
       <ExpandingHeroVisual
-        imageSrc="/images/chambers/chambers-exterior-court.jpg"
+        imageSrc="/images/firm/kirunda-team-chambers.jpg"
+        bgPositionClass="bg-top"
         className="bg-[#171717] text-white pt-36 pb-20 px-6 border-b border-[#383838]"
         overlayClassName="bg-gradient-to-r from-black/92 via-black/70 to-black/35"
       >

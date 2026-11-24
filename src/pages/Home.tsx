@@ -87,7 +87,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'advisory-kirunda',
     description:
       'End-to-end transactional and corporate governance counsel—structuring cross-border mergers, acquisitions, joint ventures, foreign direct investments, and complex commercial contracts.',
-    image: '/images/chambers/chambers-boardroom.jpg',
+    image: '/images/firm/kirunda-team-chambers.jpg',
     tilt: -4,
     tags: ['Mergers & Acquisitions', 'Corporate Governance', 'FDI Structuring'],
   },
@@ -97,7 +97,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'disputes-kirunda',
     description:
       'Strategic representation before the High Court, Court of Appeal, Supreme Court, and East African Court of Justice, alongside international commercial arbitration and mediation.',
-    image: '/images/chambers/chambers-exterior-court.jpg',
+    image: '/images/firm/kirunda-keynote-podium.jpg',
     tilt: 3,
     tags: ['Commercial Litigation', 'International Arbitration', 'Appellate Advocacy'],
   },
@@ -107,7 +107,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'tax-law-practice-kirunda',
     description:
       'Comprehensive corporate tax planning, transfer pricing documentation, URA audit defense, customs & indirect tax advisory, and Tax Appeals Tribunal litigation.',
-    image: '/images/chambers/chambers-library.jpg',
+    image: '/images/firm/kirunda-keynote-stage.jpg',
     tilt: -3.5,
     tags: ['Tax Planning', 'Transfer Pricing', 'Tax Appeals Tribunal'],
   },
@@ -117,7 +117,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'construction-kirunda',
     description:
       'Advising sponsors, lenders, and contractors across the entire infrastructure lifecycle—from Public-Private Partnerships (PPPs) and energy concessions to FIDIC claims management.',
-    image: '/images/chambers/chambers-streetscape.jpg',
+    image: '/images/firm/kirunda-masterclass-group.jpg',
     tilt: 3,
     tags: ['FIDIC Contracts', 'PPP Concessions', 'Project Finance'],
   },
@@ -127,7 +127,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'science-tech-kirunda',
     description:
       'Protecting innovation and digital enterprise through Data Protection & Privacy Act compliance, fintech licensing, AI governance, and trademark/patent enforcement across ARIPO.',
-    image: '/images/chambers/chambers-meeting-room.jpg',
+    image: '/images/firm/kirunda-ai-panel.jpg',
     tilt: -4,
     tags: ['Data Privacy (DPPA)', 'Fintech & AI Law', 'ARIPO Trademarks'],
   },
@@ -191,7 +191,7 @@ const CLIENT_STORIES: ClientStoryItem[] = [
     clientName: 'EverCorp Regional Holdings',
     clientTitle: 'Cross-Border Financial Services Acquisition',
     category: 'Corporate & M&A',
-    image: '/images/chambers/chambers-boardroom.jpg',
+    image: '/images/firm/kirunda-keynote-podium.jpg',
     link: '/specialties#advisory-kirunda',
   },
   {
@@ -210,7 +210,7 @@ const CLIENT_STORIES: ClientStoryItem[] = [
     clientName: 'Nile Basin Energy Corridor',
     clientTitle: 'Sovereign PPP & FIDIC EPC Structuring',
     category: 'Projects & Energy',
-    image: '/images/chambers/chambers-exterior-court.jpg',
+    image: '/images/firm/kirunda-masterclass-group.jpg',
     link: '/specialties#construction-kirunda',
   },
   {
@@ -229,7 +229,7 @@ const CLIENT_STORIES: ClientStoryItem[] = [
     clientName: 'Kampala Meridian Developments',
     clientTitle: 'Commercial Real Estate & Joint Venture',
     category: 'Real Estate & Finance',
-    image: '/images/chambers/chambers-streetscape.jpg',
+    image: '/images/firm/kirunda-ai-panel.jpg',
     link: '/specialties#advisory-kirunda',
   },
 ];
@@ -1016,7 +1016,7 @@ export const Home: React.FC = () => {
                           <img
                             src={item.image}
                             alt={item.title}
-                            className="w-full h-full object-cover"
+                            className="w-full h-full object-cover object-[center_20%]"
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
                           <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-[10px] font-mono text-white/90">
@@ -1051,7 +1051,7 @@ export const Home: React.FC = () => {
                     animate={{ scale: 1.0, opacity: 1 }}
                     exit={{ scale: 1.04, opacity: 0 }}
                     transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                    className="absolute inset-0 w-full h-full object-cover object-center"
+                    className="absolute inset-0 w-full h-full object-cover object-[center_20%]"
                   />
                 </AnimatePresence>
 
@@ -1132,18 +1132,12 @@ export const Home: React.FC = () => {
          ===================================================================== */}
       <section id="cta-banner-section" className="px-3 sm:px-6 py-4">
         <div className="max-w-[1440px] mx-auto relative rounded-[24px] overflow-hidden bg-[#141414] text-white px-6 sm:px-12 py-20 sm:py-24 text-center border border-[#2d2d2d] shadow-[0_24px_60px_-15px_rgba(0,0,0,0.35)]">
-          {/* Background Chambers Architecture + Subtle Lady Justice Silhouette */}
+          {/* Background Chambers & Practice Photography */}
           <div
-            className="absolute inset-0 opacity-25 bg-cover bg-center pointer-events-none"
+            className="absolute inset-0 opacity-25 bg-cover bg-[center_20%] pointer-events-none"
             style={{
-              backgroundImage: `url('/images/chambers/chambers-library.jpg')`,
+              backgroundImage: `url('/images/firm/kirunda-masterclass-group.jpg')`,
             }}
-          />
-          <img
-            src="/images/lady-justice-statue.png"
-            alt=""
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-10 -bottom-16 h-[125%] w-auto object-contain opacity-20 mix-blend-luminosity"
           />
           <div
             className="absolute inset-0 pointer-events-none"
@@ -1256,7 +1250,7 @@ export const Home: React.FC = () => {
                       alt={story.clientName}
                       loading="eager"
                       draggable={false}
-                      className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                      className="w-full h-full object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700 ease-out"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/10" />
 

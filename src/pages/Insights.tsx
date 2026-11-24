@@ -37,7 +37,8 @@ export const Insights: React.FC = () => {
     <div className="flex flex-col min-h-screen bg-white">
       {/* 7th Floor Signature Hero with Expanding Visual & Fancy Headline */}
       <ExpandingHeroVisual
-        imageSrc="/images/chambers/chambers-library.jpg"
+        imageSrc="/images/firm/kirunda-keynote-stage.jpg"
+        bgPositionClass="bg-[center_25%]"
         className="bg-[#171717] text-white pt-32 sm:pt-36 pb-16 sm:pb-20 px-4 sm:px-6 border-b border-[#383838]"
         overlayClassName="bg-gradient-to-r from-black/92 via-black/70 to-black/35"
       >
@@ -160,7 +161,7 @@ export const Insights: React.FC = () => {
                   src={featuredArticle.image}
                   alt={featuredArticle.title}
                   loading="eager"
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
                 <div className="absolute top-4 left-4 flex items-center gap-2">
@@ -312,7 +313,7 @@ export const Insights: React.FC = () => {
                           src={art.image}
                           alt={art.title}
                           loading="eager"
-                          className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                          className="w-full h-full object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
                         <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
