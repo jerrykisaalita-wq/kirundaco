@@ -444,6 +444,29 @@
   opacity: 0.7;
 }
 
+/* Lawyers Page: Monochrome-to-Color Portrait Hover, Focus & Touch Effect */
+.advocate-portrait-bw,
+[data-sc-reveal].sc-revealed > img.advocate-portrait-bw {
+  filter: grayscale(100%) contrast(1.04);
+  -webkit-filter: grayscale(100%) contrast(1.04);
+  transition:
+    filter 350ms ease-in-out,
+    -webkit-filter 350ms ease-in-out,
+    transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .advocate-portrait-bw,
+.group:focus-within .advocate-portrait-bw,
+.group:active .advocate-portrait-bw,
+.group.is-portrait-active .advocate-portrait-bw,
+.group:hover [data-sc-reveal].sc-revealed > img.advocate-portrait-bw,
+.group:focus-within [data-sc-reveal].sc-revealed > img.advocate-portrait-bw,
+.group:active [data-sc-reveal].sc-revealed > img.advocate-portrait-bw,
+.group.is-portrait-active [data-sc-reveal].sc-revealed > img.advocate-portrait-bw {
+  filter: grayscale(0%) contrast(1.04) saturate(1.05);
+  -webkit-filter: grayscale(0%) contrast(1.04) saturate(1.05);
+}
+
 /* ========================================================
    AWWWARDS HERO DROP-IN OPENING CHOREOGRAPHY
    ======================================================== */
@@ -838,10 +861,14 @@ button:active:not(:disabled),
     display: none !important;
   }
 
-  [data-sc-reveal]>img,
+  [data-sc-reveal]>img:not(.advocate-portrait-bw),
   [data-sc-reveal] .sc-reveal-media {
     transform: none !important;
     filter: none !important;
+  }
+
+  .advocate-portrait-bw {
+    transition-duration: 0ms !important;
   }
 
   .sc-scrub-word {

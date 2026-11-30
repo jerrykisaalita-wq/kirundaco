@@ -16,6 +16,12 @@ import {
   Plus,
 } from '../components/ProIcons';
 import { FIRM_INFO, PRACTICE_AREAS, ADVOCATES } from '../data/firmData';
+import {
+  THOUGHT_LEADERSHIP_PUBLICATIONS,
+  Publication,
+} from '../data/thoughtLeadership';
+import { PublicationCard } from '../components/PublicationCard';
+import { PublicationModal } from '../components/PublicationModal';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -294,7 +300,8 @@ export const Home: React.FC = () => {
   const dragStartXRef = useRef(0);
   const dragScrollLeftRef = useRef(0);
 
-  // 7. FAQ Accordion State
+  // 7. Thought Leadership Modal & FAQ Accordion State
+  const [activePublication, setActivePublication] = useState<Publication | null>(null);
   const [openFaqIdx, setOpenFaqIdx] = useState<number>(0);
 
   // --------------------------------------------------------------------------
@@ -1327,6 +1334,51 @@ export const Home: React.FC = () => {
       </section>
 
       {/* =====================================================================
+          6B. THOUGHT LEADERSHIP (PUBLICATIONS & LEGAL SCHOLARSHIP PREVIEW)
+         ===================================================================== */}
+      <section
+        id="thought-leadership-section"
+        className="py-20 sm:py-28 px-4 sm:px-6 bg-white border-t border-[#eceae4]"
+      >
+        <div className="max-w-[1440px] mx-auto">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+            <div>
+              <div className="text-xs uppercase tracking-[0.22em] text-[#9A8466] font-bold mb-2">
+                ● Publications &amp; Legal Scholarship
+              </div>
+              <h2 className="font-luxury text-4xl sm:text-5xl font-bold text-[#171717] tracking-tight">
+                Thought Leadership
+              </h2>
+              <p className="text-xs sm:text-sm text-[#666] font-light mt-2 max-w-2xl">
+                Featured Chambers &amp; Partners 2026 Global Practice Guides and Uganda legal commentary authored by Kirunda &amp; Co. Advocates.
+              </p>
+            </div>
+
+            <Link
+              to="/thought-leadership"
+              className="lp-pill-btn inline-flex items-center gap-2.5 pl-5 pr-2 py-1.5 rounded-full bg-[#171717] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#C6B39A] hover:text-[#171717] w-fit shrink-0 group"
+            >
+              <span className="lp-pill-text">VIEW ALL PUBLICATIONS</span>
+              <span className="lp-pill-circle w-7 h-7 rounded-full bg-white/15 text-white group-hover:bg-[#171717] group-hover:text-[#C6B39A] flex items-center justify-center">
+                <ArrowUpRight size={14} className="lp-pill-arrow" />
+              </span>
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {THOUGHT_LEADERSHIP_PUBLICATIONS.slice(0, 3).map((pub) => (
+              <PublicationCard
+                key={pub.id}
+                publication={pub}
+                layout="grid"
+                onOpenModal={setActivePublication}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* =====================================================================
           7. FAQ ACCORDION (SPLIT LAYOUT WITH FRAMER MOTION HEIGHT + 0.35s FILL)
           - Left column (30%): Sticky heading "Frequently asked questions"
           - Right column (70%): Top-right "HELP CENTRE ↗" pill button + vertical stack of pill-shaped bars
@@ -1429,6 +1481,11 @@ export const Home: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <PublicationModal
+        publication={activePublication}
+        onClose={() => setActivePublication(null)}
+      />
     </div>
   );
 };

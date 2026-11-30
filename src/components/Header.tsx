@@ -10,8 +10,8 @@ const navLinks = [
   { name: 'Practice Areas', path: '/specialties' },
   { name: 'International', path: '/international' },
   { name: 'Administration', path: '/clerk' },
-  { name: 'Careers', path: '/readership' },
-  { name: 'Insights', path: '/insights' },
+  { name: 'Careers', path: '/apprenticeship-and-clerkship' },
+  { name: 'Thought Leadership', path: '/thought-leadership' },
 ];
 
 export const Header: React.FC = () => {
@@ -134,9 +134,22 @@ export const Header: React.FC = () => {
   }, []);
 
   // Determine active path highlighting
-  const activeRouteLink = navLinks.find((link) =>
-    link.path === '/' ? location.pathname === '/' : location.pathname.startsWith(link.path)
-  );
+  const activeRouteLink = navLinks.find((link) => {
+    if (link.path === '/') return location.pathname === '/';
+    if (link.path === '/thought-leadership') {
+      return (
+        location.pathname.startsWith('/thought-leadership') ||
+        location.pathname.startsWith('/insights')
+      );
+    }
+    if (link.path === '/apprenticeship-and-clerkship') {
+      return (
+        location.pathname.startsWith('/apprenticeship-and-clerkship') ||
+        location.pathname.startsWith('/readership')
+      );
+    }
+    return location.pathname.startsWith(link.path);
+  });
   const currentHighlightPath = hoveredPath || (activeRouteLink ? activeRouteLink.path : '/');
 
   // Ref-backed highlight & route tracking to permanently avoid RAF stale closures
@@ -879,9 +892,13 @@ export const Header: React.FC = () => {
                       syncTargetCapsuleRef.current();
                     }}
                     onMouseEnter={() => setHoveredPath(link.path)}
-                    className={`apple-nav-item nav-liquid-link ${isDockedInHero ? '!px-2 !py-1.5 !text-[11.5px]' : ''
-                      } ${isActive ? 'active' : ''} ${effectiveLightMode ? 'apple-nav-item-scrolled' : ''
-                      }`}
+                    className={`apple-nav-item nav-liquid-link ${
+                      isDockedInHero
+                        ? '!px-1.5 xl:!px-2 !py-1.5 !text-[10.5px] xl:!text-[11.5px]'
+                        : 'lg:!px-2.5 xl:!px-3.5 lg:!text-[12px] xl:!text-[13px]'
+                    } ${isActive ? 'active' : ''} ${
+                      effectiveLightMode ? 'apple-nav-item-scrolled' : ''
+                    }`}
                   >
                     <span>{link.name}</span>
                   </Link>
@@ -932,7 +949,13 @@ export const Header: React.FC = () => {
             >
               <nav className="space-y-1 pt-1">
                 {navLinks.map((link, idx) => {
-                  const isActive = location.pathname === link.path;
+                  const isActive =
+                    link.path === '/'
+                      ? location.pathname === '/'
+                      : link.path === '/thought-leadership'
+                      ? location.pathname.startsWith('/thought-leadership') ||
+                        location.pathname.startsWith('/insights')
+                      : location.pathname.startsWith(link.path);
                   return (
                     <Link
                       key={link.path}

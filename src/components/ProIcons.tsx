@@ -241,3 +241,42 @@ export const Plus = createIcon('Plus', (strokeWidth) => (
     <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} d="M12 5v14M5 12h14" />
   </>
 ));
+
+export const BookOpen = createIcon('BookOpen', (strokeWidth) => (
+  <>
+    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} d="M2.75 6.25A2.5 2.5 0 0 1 5.25 3.75h4.5A2.25 2.25 0 0 1 12 6v13.5a2 2 0 0 0-2-2H5.25a2.5 2.5 0 0 1-2.5-2.5z" />
+    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} d="M21.25 6.25a2.5 2.5 0 0 0-2.5-2.5h-4.5A2.25 2.25 0 0 0 12 6v13.5a2 2 0 0 1 2-2h4.75a2.5 2.5 0 0 0 2.5-2.5z" />
+  </>
+));
+
+export const LayoutGrid = createIcon('LayoutGrid', (strokeWidth) => (
+  <>
+    <rect width="7" height="7" x="3.5" y="3.5" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} rx="1.5" />
+    <rect width="7" height="7" x="13.5" y="3.5" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} rx="1.5" />
+    <rect width="7" height="7" x="3.5" y="13.5" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} rx="1.5" />
+    <rect width="7" height="7" x="13.5" y="13.5" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} rx="1.5" />
+  </>
+));
+
+export const List = createIcon('List', (strokeWidth) => (
+  <>
+    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} d="M8.5 6.5h11.75M8.5 12h11.75M8.5 17.5h11.75" />
+    <circle cx="4.5" cy="6.5" r="0.85" fill="currentColor" />
+    <circle cx="4.5" cy="12" r="0.85" fill="currentColor" />
+    <circle cx="4.5" cy="17.5" r="0.85" fill="currentColor" />
+  </>
+));
+
+export const ExternalLink = createIcon('ExternalLink', (strokeWidth) => (
+  <>
+    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} d="M14.5 3.75h5.75v5.75M10.25 13.75l9.75-9.75" />
+    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} d="M18.25 13.5v4a2.75 2.75 0 0 1-2.75 2.75h-9A2.75 2.75 0 0 1 3.75 17.5v-9A2.75 2.75 0 0 1 6.5 5.75h4" />
+  </>
+));
+
+export const Quote = createIcon('Quote', (strokeWidth) => (
+  <>
+    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} d="M10.25 11.25H5.75a2 2 0 0 1-2-2V6.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2v5.5c0 3.25-1.5 5.5-4.5 6.5" />
+    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth ?? "1.5"} d="M20.25 11.25h-4.5a2 2 0 0 1-2-2V6.75a2 2 0 0 1 2-2h2.5a2 2 0 0 1 2 2v5.5c0 3.25-1.5 5.5-4.5 6.5" />
+  </>
+));

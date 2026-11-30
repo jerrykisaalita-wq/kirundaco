@@ -43,6 +43,15 @@ export interface Article {
   keyTakeaways: string[];
 }
 
+export interface InternTestimonial {
+  id: string;
+  quote: string;
+  internName: string;
+  cohort: string;
+  practiceFocus?: string;
+  isPlaceholder?: boolean;
+}
+
 export const FIRM_INFO = {
   name: "Kirunda & Co. Advocates",
   shortName: "Kirunda & Co.",
@@ -651,13 +660,13 @@ export const ARTICLES: Article[] = [
     keyTakeaways: [
       "The Inner Bar and senior appellate counsel play an indispensable constitutional role in shaping commercial certainty and rule-of-law jurisprudence.",
       "Modern complex litigation demands a synthesis of rigorous statutory interpretation, forensic mastery of digital evidence, and ethical candor before the Bench.",
-      "Structured mentorship through Chambers readership and pupillage programs remains the bedrock of enduring courtroom excellence."
+      "Structured mentorship through Chambers apprenticeship and clerkship programs remains the bedrock of enduring courtroom excellence."
     ],
     content: [
       "The elevation of distinguished courtroom practitioners to the highest ranks of advocacy—whether as Senior Counsel in East Africa or Senior Advocates in sister Commonwealth jurisdictions—exemplifies the enduring values of forensic mastery, ethical integrity, and intellectual leadership at the Bar.",
       "In an era of increasingly complex sovereign, constitutional, infrastructure, and multi-party commercial disputes, appellate courts rely heavily on the research depth and candor of leading counsel to develop coherent precedent.",
       "From landmark constitutional petitions safeguarding separation of powers and property rights to appellate clarifications on bank guarantees, sovereign immunity, and arbitral enforcement, the quality of advocacy directly shapes the investment climate of the region.",
-      "At the same time, senior practitioners bear a generational duty: transmitting the craft of written brief-writing, cross-examination discipline, and professional courtesy to rising associates and pupils within Chambers.",
+      "At the same time, senior practitioners bear a generational duty: transmitting the craft of written brief-writing, cross-examination discipline, and professional courtesy to rising associates, apprentices, and clerks within Chambers.",
       "Kirunda & Co. Advocates remains steadfastly committed to this tradition of scholarly rigor, fearless representation, and collegial mentorship across the Supreme Court, Court of Appeal, High Court Divisions, and regional tribunals."
     ]
   },
@@ -688,6 +697,41 @@ export const ARTICLES: Article[] = [
       "In parallel, tax and technology regulators are converging on digital platform reporting, requiring chief legal and compliance officers to coordinate data localization rules with electronic tax recordkeeping mandates.",
       "Kirunda & Co.'s Science, Technology & Tax Practice provides end-to-end DPPA audits, PDPO registration management, cross-border data transfer agreements, and incident-response retainers for domestic and multinational enterprises."
     ]
+  }
+];
+
+// ============================================================================
+// INTERN & CLERKSHIP TESTIMONIALS
+// PLACEHOLDER ENTRIES — Replace with verified quotes from past Kirunda & Co.
+// apprentices, clerks, and interns, and set `isPlaceholder: false`.
+// ============================================================================
+export const INTERN_TESTIMONIALS: InternTestimonial[] = [
+  {
+    id: "intern-placeholder-01",
+    quote:
+      "My apprenticeship and clerkship at Kirunda & Co. transformed how I approach statutory interpretation and appellate skeleton arguments. Working alongside Senior Counsel on Commercial Division matters gave me courtroom confidence from week one.",
+    internName: "Amina Nakato",
+    cohort: "Apprenticeship & Clerkship Cohort, 2025",
+    practiceFocus: "Commercial Litigation & Tax",
+    isPlaceholder: true
+  },
+  {
+    id: "intern-placeholder-02",
+    quote:
+      "Chambers treats clerks as genuine contributors to client strategy. From drafting FIDIC contract reviews to assisting with Tax Appeals Tribunal research, the mentorship was rigorous, structured, and deeply supportive.",
+    internName: "Samuel Okot",
+    cohort: "Post-LDC Clerkship Cohort, 2024",
+    practiceFocus: "Infrastructure & Arbitration",
+    isPlaceholder: true
+  },
+  {
+    id: "intern-placeholder-03",
+    quote:
+      "Beyond technical mastery, Kirunda & Co. instils discipline in legal writing, ethical advocacy, and client service. The guidance I received directly prepared me for transition into full commercial practice.",
+    internName: "Grace Namubiru",
+    cohort: "Legal Apprenticeship Cohort, 2023",
+    practiceFocus: "Corporate Advisory & IP",
+    isPlaceholder: true
   }
 ];
 

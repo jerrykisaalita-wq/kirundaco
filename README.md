@@ -19,7 +19,7 @@
 | **Specialties** (Interactive Vertical Tabs) | 9 Core Practice Disciplines with Focus Areas & Lead Contacts | `/specialties` |
 | **International** (Cross-Border Practice) | East African Regional Integration (EAC Treaty, EACJ, AfCFTA) | `/international` |
 | **Clerk** (Simon Walker Senior Clerk) | Practice Administration (Kamanyire Muhamad & Bridget Paaya) | `/clerk` |
-| **Readership** (Pupillage & Bar Mentoring) | Post-LDC Pupillage Program, Mentorship, Accommodation & Support | `/readership` |
+| **Readership** (Apprenticeship and Clerkship & Bar Mentoring) | Post-LDC Apprenticeship and Clerkship Program, Mentorship, Accommodation & Support | `/apprenticeship-and-clerkship` |
 | **Contact** (Phillip St Sydney) | Suite 5, Plots 5, 7 Coral Cres, Kampala, Uganda / Brief Form | `/contact` |
 | **News & Announcements** | 5 Scraped Articles, Legal Digests, Aviation Rights, Arbitration | `/insights` |
 | **Article Reader** | Single Insight Reader with Full Text & Share Tools | `/insights/:slug` |
@@ -59,7 +59,7 @@ g:\law website\
 │   │   ├── Specialties.tsx        # Interactive tabbed practice area explorer with focus lists
 │   │   ├── International.tsx      # EAC Regional integration & cross-border advisory
 │   │   ├── Clerk.tsx              # Practice administration, brief intakes & fee transparency
-│   │   ├── Readership.tsx         # Pupillage application guidelines & bar training framework
+│   │   ├── Readership.tsx         # Apprenticeship and Clerkship guidelines, testimonials & bar training framework
 │   │   ├── Contact.tsx            # Interactive electronic brief form, map, registry hours
 │   │   ├── Insights.tsx           # Knowledge center listing all scraped legal digests
 │   │   ├── InsightDetail.tsx      # Full-length article reader

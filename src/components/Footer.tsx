@@ -125,14 +125,14 @@ export const Footer: React.FC = () => {
             <Link to="/barristers" className="hover:text-[#C6B39A] transition-colors">
               Advocates
             </Link>
-            <Link to="/insights" className="hover:text-[#C6B39A] transition-colors">
-              Resources
+            <Link to="/thought-leadership" className="hover:text-[#C6B39A] transition-colors">
+              Thought Leadership
             </Link>
             <Link to="/international" className="hover:text-[#C6B39A] transition-colors">
               International
             </Link>
-            <Link to="/readership" className="hover:text-[#C6B39A] transition-colors">
-              Careers
+            <Link to="/apprenticeship-and-clerkship" className="hover:text-[#C6B39A] transition-colors">
+              Apprenticeship &amp; Clerkship
             </Link>
             <Link to="/contact" className="hover:text-[#C6B39A] transition-colors">
               Contact

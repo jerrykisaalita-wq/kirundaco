@@ -21,6 +21,7 @@ import { Readership } from './pages/Readership';
 import { Contact } from './pages/Contact';
 import { Insights } from './pages/Insights';
 import { InsightDetail } from './pages/InsightDetail';
+import { ThoughtLeadership } from './pages/ThoughtLeadership';
 import { PrivacyStatement } from './pages/PrivacyStatement';
 
 if (typeof window !== 'undefined') {
@@ -70,8 +71,10 @@ const MainLayout: React.FC = () => {
       { path: '/specialties', element: <Specialties /> },
       { path: '/international', element: <International /> },
       { path: '/clerk', element: <Clerk /> },
-      { path: '/readership', element: <Readership /> },
+      { path: '/apprenticeship-and-clerkship', element: <Readership /> },
+      { path: '/readership', element: <Navigate to="/apprenticeship-and-clerkship" replace /> },
       { path: '/contact', element: <Contact /> },
+      { path: '/thought-leadership', element: <ThoughtLeadership /> },
       { path: '/insights', element: <Insights /> },
       { path: '/insights/:slug', element: <InsightDetail /> },
       { path: '/privacy-statement', element: <PrivacyStatement /> },

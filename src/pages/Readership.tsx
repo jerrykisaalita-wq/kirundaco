@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { CheckCircle2, ArrowRight, GraduationCap, Users, Shield, FileText } from '../components/ProIcons';
-import { FIRM_INFO } from '../data/firmData';
+import { CheckCircle2, FileText } from '../components/ProIcons';
+import { FIRM_INFO, INTERN_TESTIMONIALS } from '../data/firmData';
+import { InternTestimonialCard } from '../components/InternTestimonialCard';
 
 export const Readership: React.FC = () => {
   return (
@@ -18,13 +19,13 @@ export const Readership: React.FC = () => {
         <div className="relative z-10 max-w-7xl mx-auto" data-sc-in>
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-3">
-              ● Pupillage & Careers
+              ● Apprenticeship and Clerkship • Careers
             </div>
             <h1
               className="font-luxury text-4xl sm:text-6xl font-bold tracking-tight text-white mb-3"
               data-sc-kinetic="lines"
             >
-              Pupillage & Readership
+              Apprenticeship and Clerkship
             </h1>
             <p className="text-base sm:text-lg text-white/80 font-light leading-relaxed max-w-2xl">
               Fostering the next generation of exceptional advocates through rigorous bar mentoring, hands-on commercial experience, and judicial advocacy training.
@@ -32,11 +33,11 @@ export const Readership: React.FC = () => {
 
             <div className="pt-4 flex flex-wrap items-center gap-4">
               <a
-                href={`mailto:${FIRM_INFO.email}?subject=Pupillage%20Application`}
+                href={`mailto:${FIRM_INFO.email}?subject=Apprenticeship%20and%20Clerkship%20Application`}
                 data-sc-magnet="0.22"
                 className="px-7 py-3.5 bg-[#C6B39A] text-[#272727] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-white transition-all duration-300 shadow"
               >
-                Submit Reader Application
+                Submit Application
               </a>
               <Link
                 to="/barristers"
@@ -56,7 +57,7 @@ export const Readership: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-4 lg:sticky lg:top-32 space-y-6" data-sc-in>
               <div className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-1">
-                ● Annual Intake (<span className="sc-nums" data-sc-count="0 2">2</span> Pupils)
+                ● Annual Intake (<span className="sc-nums" data-sc-count="0 2">2</span> Placements)
               </div>
               <h2
                 className="font-luxury text-3xl sm:text-4xl font-bold text-[#272727] tracking-tight leading-snug"
@@ -73,7 +74,7 @@ export const Readership: React.FC = () => {
                   Enquiries & Deadlines
                 </div>
                 <p className="text-xs text-[#555] leading-relaxed font-light">
-                  Applications are accepted on a rolling basis, with readers typically commencing following the completion of the Bar Course at the Law Development Centre (LDC).
+                  Applications are accepted on a rolling basis, with apprentices and clerks typically commencing following the completion of the Bar Course at the Law Development Centre (LDC).
                 </p>
                 <div className="pt-2 text-xs text-[#C6B39A] font-semibold">
                   T: {FIRM_INFO.phone}
@@ -87,10 +88,10 @@ export const Readership: React.FC = () => {
                   className="mb-4 text-lg text-[#272727] font-normal leading-relaxed"
                   data-sc-scrub-text
                 >
-                  Kirunda & Co. Advocates accepts two pupils / readers each year. We provide our readers with the guidance, resources, and exposure essential to establishing a high-achieving, sustainable career in commercial litigation and legal advisory.
+                  Kirunda & Co. Advocates accepts two apprentices and clerks each year. We provide our apprentices and clerks with the guidance, resources, and exposure essential to establishing a high-achieving, sustainable career in commercial litigation and legal advisory.
                 </p>
                 <p>
-                  Throughout the reading year, readers work closely with our Managing Partner, Special Counsel, and senior practitioners across our full spectrum of practice areas.
+                  Throughout the program year, apprentices and clerks work closely with our Managing Partner, Special Counsel, and senior practitioners across our full spectrum of practice areas.
                 </p>
               </div>
 
@@ -100,7 +101,7 @@ export const Readership: React.FC = () => {
                   className="font-luxury text-2xl font-bold text-[#272727] mb-4 pb-2 border-b border-[#f0f0f0]"
                   data-sc-rule
                 >
-                  What Our Pupillage Program Provides
+                  What Our Apprenticeship and Clerkship Program Provides
                 </h3>
                 <div className="space-y-3" data-sc-stagger="65">
                   {[
@@ -109,7 +110,7 @@ export const Readership: React.FC = () => {
                     "Hands-on courtroom exposure, trial preparation, and appellate submissions drafting.",
                     "Active involvement in commercial drafting, FIDIC construction contracts, and tax appeal memorandums.",
                     "Comprehensive practice management support and library access.",
-                    "Opportunities to transition to tenancy / full associate status upon successful completion."
+                    "Opportunities to transition to full associate status upon successful completion."
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-start gap-3 p-4 bg-[#fafafa] border border-[#e9e9e9] rounded-xl card-hover-effect" data-sc-spotlight>
                       <CheckCircle2 size={16} className="text-[#C6B39A] shrink-0 mt-0.5" />
@@ -148,7 +149,7 @@ export const Readership: React.FC = () => {
                   Applicants should submit a curriculum vitae, academic transcripts (LL.B and LDC), and a covering letter detailing their areas of interest to our Practice Administrator:
                 </p>
                 <a
-                  href={`mailto:${FIRM_INFO.email}?subject=Pupillage%20Application`}
+                  href={`mailto:${FIRM_INFO.email}?subject=Apprenticeship%20and%20Clerkship%20Application`}
                   className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#272727] text-white text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#C6B39A] hover:text-[#272727] transition-all duration-300 shadow"
                 >
                   <FileText size={14} />
@@ -156,6 +157,65 @@ export const Readership: React.FC = () => {
                 </a>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Voices from Past Interns */}
+      <section id="intern-testimonials" className="py-24 bg-[#fafafa] border-b border-[#e2e2e2]">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12" data-sc-in>
+            <div className="max-w-2xl">
+              <div className="inline-flex items-center gap-2 text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-2">
+                ● Alumni Reflections
+              </div>
+              <h2
+                className="font-luxury text-3xl sm:text-5xl font-bold text-[#272727] tracking-tight leading-tight mb-3"
+                data-sc-kinetic="lines"
+              >
+                Voices from Past Interns
+              </h2>
+              <p className="text-sm sm:text-base text-[#555] font-light leading-relaxed">
+                Reflections from former apprentices, post-LDC clerks, and interns who trained within Kirunda & Co. Chambers across litigation, tax, infrastructure, and corporate advisory.
+              </p>
+            </div>
+
+            <div className="text-xs text-[#758696] bg-white border border-[#e2e2e2] rounded-xl px-4 py-3 max-w-sm">
+              <span className="font-bold text-[#9A8466] uppercase tracking-wider block text-[10px] mb-0.5">
+                Editorial Note
+              </span>
+              Sample testimonial cards below are marked as placeholders and ready to be updated with verified alumni quotes in <code className="text-[#272727] font-mono text-[11px]">src/data/firmData.ts</code>.
+            </div>
+          </div>
+
+          <div
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 sc-in"
+            data-sc-stagger="65"
+          >
+            {INTERN_TESTIMONIALS.map((testimonial) => (
+              <InternTestimonialCard key={testimonial.id} testimonial={testimonial} />
+            ))}
+          </div>
+
+          <div
+            className="mt-12 p-7 sm:p-8 bg-white border border-[#e2e2e2] rounded-2xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 shadow-xs"
+            data-sc-in
+          >
+            <div>
+              <div className="text-xs uppercase tracking-widest text-[#9A8466] font-bold mb-1">
+                ● Join Our Next Cohort
+              </div>
+              <p className="text-sm text-[#444] font-light">
+                Interested in an Apprenticeship and Clerkship placement at Kampala Chambers? Send your credentials to our Practice Administration team.
+              </p>
+            </div>
+            <a
+              href={`mailto:${FIRM_INFO.email}?subject=Apprenticeship%20and%20Clerkship%20Application`}
+              className="px-6 py-3 bg-[#171717] text-white text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#C6B39A] hover:text-[#171717] transition-colors shrink-0 inline-flex items-center gap-2"
+            >
+              <FileText size={14} />
+              <span>Apply for Placement</span>
+            </a>
           </div>
         </div>
       </section>

@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Filter, Phone, Mail, ArrowRight, X } from '../components/ProIcons';
 import { ADVOCATES, PRACTICE_AREAS, FIRM_INFO } from '../data/firmData';
@@ -8,6 +8,18 @@ export const Barristers: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [selectedPractice, setSelectedPractice] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
+  const [activeTouchSlug, setActiveTouchSlug] = useState<string | null>(null);
+
+  useEffect(() => {
+    const handleOutsideTouch = (e: TouchEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (!target || !target.closest('[data-advocate-card]')) {
+        setActiveTouchSlug(null);
+      }
+    };
+    document.addEventListener('touchstart', handleOutsideTouch, { passive: true });
+    return () => document.removeEventListener('touchstart', handleOutsideTouch);
+  }, []);
 
   const filterTabs = [
     { id: 'all', label: 'All Members' },
@@ -188,11 +200,15 @@ export const Barristers: React.FC = () => {
                   className="flex flex-col h-full"
                 >
                   <div
+                    data-advocate-card
                     data-sc-tilt="4"
                     data-sc-spotlight
-                    className="sc-in bg-white border border-[#e2e2e2] rounded-2xl overflow-hidden card-hover-effect flex flex-col group liquid-sheen h-full"
+                    onTouchStart={() => setActiveTouchSlug(member.slug)}
+                    className={`sc-in bg-white border border-[#e2e2e2] focus-within:border-[#C6B39A] rounded-2xl overflow-hidden card-hover-effect flex flex-col group liquid-sheen h-full ${
+                      activeTouchSlug === member.slug ? 'is-portrait-active' : ''
+                    }`}
                   >
-                    {/* Portrait with Curtain Wipe & Optical Lens Settle */}
+                    {/* Portrait with Curtain Wipe & Monochrome-to-Color Reveal */}
                     <Link
                       to={`/barristers/${member.slug}`}
                       data-sc-reveal="curtain"
@@ -202,7 +218,7 @@ export const Barristers: React.FC = () => {
                         src={member.image}
                         alt={member.name}
                         loading="eager"
-                        className="w-full h-full object-cover object-top contrast-[1.04] saturate-[0.95] group-hover:saturate-[1.05] group-hover:scale-105 transition-all duration-700 ease-out"
+                        className="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 group-focus-within:grayscale-0 group-active:grayscale-0 advocate-portrait-bw group-hover:scale-105 transition-all duration-300 ease-in-out"
                       />
                       <div className="absolute top-3 right-3 z-10 px-2.5 py-1 bg-black/80 backdrop-blur-md text-white text-[9.5px] uppercase tracking-wider font-semibold rounded-full border border-white/20">
                         {member.categoryLabel}

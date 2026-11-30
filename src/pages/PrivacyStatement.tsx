@@ -58,7 +58,7 @@ export const PrivacyStatement: React.FC = () => {
             <ul className="list-disc list-inside space-y-1.5 pl-2 text-[#555]">
               <li><strong>Contact Information:</strong> Names, professional titles, organizational affiliations, email addresses, phone numbers, and physical addresses.</li>
               <li><strong>Brief & Case Data:</strong> Documents, court pleadings, financial disclosures, and evidentiary materials provided for legal advice or litigation.</li>
-              <li><strong>Pupillage & Recruitment Data:</strong> Curriculum vitae, academic transcripts, and references submitted by readership applicants.</li>
+              <li><strong>Apprenticeship and Clerkship & Recruitment Data:</strong> Curriculum vitae, academic transcripts, and references submitted by apprenticeship, clerkship, and internship applicants.</li>
               <li><strong>Technical Data:</strong> IP addresses, browser types, and standard access logs collected automatically during site visits.</li>
             </ul>
           </div>
