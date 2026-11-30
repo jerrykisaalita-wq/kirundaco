@@ -58,12 +58,11 @@ export const PublicationModal: React.FC<PublicationModalProps> = ({
       onClick={onClose}
     >
       <div
-        data-lenis-prevent
         onClick={(e) => e.stopPropagation()}
-        className="relative w-full max-w-3xl max-h-[88vh] overflow-y-auto bg-white text-[#272727] rounded-[24px] border border-[#e2e2e2] shadow-2xl"
+        className="relative w-full max-w-3xl max-h-[88vh] flex flex-col overflow-hidden bg-white text-[#272727] rounded-[24px] shadow-2xl border-0"
       >
         {/* Dark Editorial Modal Header */}
-        <div className="sticky top-0 z-20 bg-[#171717] text-white px-6 sm:px-8 py-5 border-b border-white/10 flex items-start justify-between gap-4">
+        <div className="shrink-0 z-20 bg-[#171717] text-white px-6 sm:px-8 py-5 border-b border-white/10 flex items-start justify-between gap-4">
           <div className="space-y-1.5 min-w-0">
             <div className="flex flex-wrap items-center gap-2">
               {publication.publisherBadge && (
@@ -116,7 +115,10 @@ export const PublicationModal: React.FC<PublicationModalProps> = ({
         </div>
 
         {/* Modal Body */}
-        <div className="p-6 sm:p-8 space-y-6">
+        <div
+          data-lenis-prevent
+          className="flex-1 overflow-y-auto scrollbar-none p-6 sm:p-8 space-y-6"
+        >
           <div>
             <h2
               id="publication-modal-title"
