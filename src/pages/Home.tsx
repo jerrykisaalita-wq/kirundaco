@@ -243,7 +243,7 @@ const CLIENT_STORIES: ClientStoryItem[] = [
 const FAQ_ITEMS = [
   {
     q: 'How do I initiate a legal consultation or instruct Chambers?',
-    a: 'You can schedule a confidential consultation directly through our "BOOK A CALL" button, email our Practice Administration at info@kirundaadvocates.com, or call our Kampala Chambers. We conduct an immediate conflict check and assign the appropriate Partner and specialist team within 24 hours.',
+    a: 'You can schedule a confidential consultation directly through our "BOOK A CALL" button, email our Practice Administration at info@kirundaco.com, or call our Kampala Chambers. We conduct an immediate conflict check and assign the appropriate Partner and specialist team within 24 hours.',
   },
   {
     q: 'Do you represent international corporations and foreign investors in Uganda?',

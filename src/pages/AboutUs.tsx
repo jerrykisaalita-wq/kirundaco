@@ -533,8 +533,8 @@ export const AboutUs: React.FC = () => {
                     <MapPin size={18} className="text-[#C6B39A] shrink-0 mt-0.5" />
                     <div>
                       <div className="text-white font-medium">Head Office</div>
-                      <div>Suite 5, Plots 5–7 Coral Crescent, Kololo</div>
-                      <div className="text-white/60">P.O. Box 27108, Kampala, Uganda</div>
+                      <div>Suite 5, Plots 5-7, Coral Crescent, Kololo</div>
+                      <div className="text-white/60">Kampala, Uganda</div>
                     </div>
                   </div>
 

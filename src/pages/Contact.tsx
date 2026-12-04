@@ -43,7 +43,7 @@ export const Contact: React.FC = () => {
               delay={0.08}
             />
             <p className="text-base sm:text-lg text-white/80 font-light leading-relaxed max-w-2xl">
-              Suite 5, Plots 5, 7 Coral Cres, Kampala, Uganda. Briefs and enquiries are handled promptly with strict confidentiality.
+              Suite 5, Plots 5-7, Coral Crescent, Kololo, Kampala, Uganda. Briefs and enquiries are handled promptly with strict confidentiality.
             </p>
           </div>
         </div>
@@ -120,7 +120,6 @@ export const Contact: React.FC = () => {
                         {FIRM_INFO.email}
                       </a>
                     </div>
-                    <div className="text-xs text-[#758696] mt-0.5">Admin: {FIRM_INFO.adminEmail}</div>
                   </div>
                 </div>
 
@@ -133,7 +132,7 @@ export const Contact: React.FC = () => {
                     <strong className="text-xs uppercase tracking-wider text-[#272727] block mb-1">
                       Chambers Hours
                     </strong>
-                    <div className="text-sm text-[#555]">Monday – Friday: 8:30 AM – 5:30 PM (EAT)</div>
+                    <div className="text-sm text-[#555]">Monday – Friday: 8:00 AM – 6:00 PM (EAT)</div>
                     <div className="text-xs text-[#758696] mt-0.5">After-hours urgent matters via practice administration</div>
                   </div>
                 </div>

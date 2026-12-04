@@ -70,7 +70,7 @@ export const Footer: React.FC = () => {
                 </a>
               </div>
               <div className="text-xs text-white/50 pt-1">
-                Monday – Friday, 8:30 AM – 5:30 PM (EAT)
+                Monday – Friday, 8:00 AM – 6:00 PM (EAT)
               </div>
             </div>
 
