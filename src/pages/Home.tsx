@@ -93,7 +93,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'advisory-kirunda',
     description:
       'End-to-end transactional and corporate governance counsel—structuring cross-border mergers, acquisitions, joint ventures, foreign direct investments, and complex commercial contracts.',
-    image: '/images/firm/kirunda-team-chambers.jpg',
+    image: '/images/practice/practice-corporate-advisory.jpg',
     tilt: -4,
     tags: ['Mergers & Acquisitions', 'Corporate Governance', 'FDI Structuring'],
   },
@@ -103,7 +103,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'disputes-kirunda',
     description:
       'Strategic representation before the High Court, Court of Appeal, Supreme Court, and East African Court of Justice, alongside international commercial arbitration and mediation.',
-    image: '/images/firm/kirunda-keynote-podium.jpg',
+    image: '/images/practice/practice-dispute-resolution.jpg',
     tilt: 3,
     tags: ['Commercial Litigation', 'International Arbitration', 'Appellate Advocacy'],
   },
@@ -113,7 +113,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'tax-law-practice-kirunda',
     description:
       'Comprehensive corporate tax planning, transfer pricing documentation, URA audit defense, customs & indirect tax advisory, and Tax Appeals Tribunal litigation.',
-    image: '/images/firm/kirunda-keynote-stage.jpg',
+    image: '/images/practice/practice-tax-law.jpg',
     tilt: -3.5,
     tags: ['Tax Planning', 'Transfer Pricing', 'Tax Appeals Tribunal'],
   },
@@ -123,7 +123,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'construction-kirunda',
     description:
       'Advising sponsors, lenders, and contractors across the entire infrastructure lifecycle—from Public-Private Partnerships (PPPs) and energy concessions to FIDIC claims management.',
-    image: '/images/firm/kirunda-masterclass-group.jpg',
+    image: '/images/practice/practice-construction-law.jpg',
     tilt: 3,
     tags: ['FIDIC Contracts', 'PPP Concessions', 'Project Finance'],
   },
@@ -133,7 +133,7 @@ const INTERACTIVE_SERVICES = [
     slug: 'science-tech-kirunda',
     description:
       'Protecting innovation and digital enterprise through Data Protection & Privacy Act compliance, fintech licensing, AI governance, and trademark/patent enforcement across ARIPO.',
-    image: '/images/firm/kirunda-ai-panel.jpg',
+    image: '/images/practice/practice-science-tech.jpg',
     tilt: -4,
     tags: ['Data Privacy (DPPA)', 'Fintech & AI Law', 'ARIPO Trademarks'],
   },
@@ -185,7 +185,7 @@ type ClientStoryItem =
     type: 'quote';
     clientName: string;
     clientTitle: string;
-    avatar: string;
+    monogram: string;
     quote: string;
     link: string;
   };
@@ -197,7 +197,7 @@ const CLIENT_STORIES: ClientStoryItem[] = [
     clientName: 'EverCorp Regional Holdings',
     clientTitle: 'Cross-Border Financial Services Acquisition',
     category: 'Corporate & M&A',
-    image: '/images/firm/kirunda-keynote-podium.jpg',
+    image: '/images/practice/practice-corporate-advisory.jpg',
     link: '/specialties#advisory-kirunda',
   },
   {
@@ -205,7 +205,7 @@ const CLIENT_STORIES: ClientStoryItem[] = [
     type: 'quote',
     clientName: 'Managing Director, East African Infrastructure Consortium',
     clientTitle: 'Energy & PPP Concession Mandate',
-    avatar: ADVOCATES[0]?.image || '/images/1.png',
+    monogram: 'EA',
     quote:
       '“Kirunda & Co. navigated a complex multi-jurisdictional concession and regulatory structure with extraordinary precision, speed, and commercial foresight.”',
     link: '/specialties#projects-infrastructure',
@@ -216,7 +216,7 @@ const CLIENT_STORIES: ClientStoryItem[] = [
     clientName: 'Nile Basin Energy Corridor',
     clientTitle: 'Sovereign PPP & FIDIC EPC Structuring',
     category: 'Projects & Energy',
-    image: '/images/firm/kirunda-masterclass-group.jpg',
+    image: '/images/practice/practice-construction-law.jpg',
     link: '/specialties#construction-kirunda',
   },
   {
@@ -224,7 +224,7 @@ const CLIENT_STORIES: ClientStoryItem[] = [
     type: 'quote',
     clientName: 'General Counsel, Continental FinTech Group',
     clientTitle: 'Tax Appeals & Regulatory Compliance',
-    avatar: ADVOCATES[1]?.image || '/images/3.png',
+    monogram: 'CF',
     quote:
       '“Their tax litigation and statutory defense team turned an intricate cross-border transfer pricing dispute into a landmark appellate victory for our group.”',
     link: '/specialties#tax-law-practice-kirunda',
@@ -235,7 +235,7 @@ const CLIENT_STORIES: ClientStoryItem[] = [
     clientName: 'Kampala Meridian Developments',
     clientTitle: 'Commercial Real Estate & Joint Venture',
     category: 'Real Estate & Finance',
-    image: '/images/firm/kirunda-ai-panel.jpg',
+    image: '/images/editorial/chambers-east-africa-trade.jpg',
     link: '/specialties#advisory-kirunda',
   },
 ];
@@ -1139,11 +1139,11 @@ export const Home: React.FC = () => {
          ===================================================================== */}
       <section id="cta-banner-section" className="px-3 sm:px-6 py-4">
         <div className="max-w-[1440px] mx-auto relative rounded-[24px] overflow-hidden bg-[#141414] text-white px-6 sm:px-12 py-20 sm:py-24 text-center border border-[#2d2d2d] shadow-[0_24px_60px_-15px_rgba(0,0,0,0.35)]">
-          {/* Background Chambers & Practice Photography */}
+          {/* Background Chambers Library Architecture */}
           <div
-            className="absolute inset-0 opacity-25 bg-cover bg-[center_20%] pointer-events-none"
+            className="absolute inset-0 opacity-25 bg-cover bg-center pointer-events-none"
             style={{
-              backgroundImage: `url('/images/firm/kirunda-masterclass-group.jpg')`,
+              backgroundImage: `url('/images/editorial/chambers-law-library.jpg')`,
             }}
           />
           <div
@@ -1299,13 +1299,12 @@ export const Home: React.FC = () => {
                         {story.clientTitle}
                       </div>
                     </div>
-                    <img
-                      src={story.avatar}
-                      alt={story.clientName}
-                      loading="eager"
-                      draggable={false}
-                      className="w-11 h-11 rounded-full object-cover object-top bg-[#272727] border border-[#C6B39A]/50 shrink-0"
-                    />
+                    <div
+                      aria-hidden="true"
+                      className="w-11 h-11 rounded-full bg-[#171717] text-[#C6B39A] font-luxury font-bold text-sm flex items-center justify-center border border-[#C6B39A]/50 shrink-0"
+                    >
+                      {story.monogram}
+                    </div>
                   </div>
 
                   {/* Middle: Large Editorial Quote */}

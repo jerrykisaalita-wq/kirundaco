@@ -96,21 +96,25 @@ export const BarristerDetail: React.FC = () => {
                   <span>Contact Practice Admin</span>
                 </Link>
 
-                <a
-                  href={`mailto:${advocate.email}`}
-                  className="px-5 py-3 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold uppercase tracking-wider rounded-full border border-white/20 backdrop-blur-md transition-all duration-300 flex items-center gap-2"
-                >
-                  <Mail size={14} className="text-[#C6B39A]" />
-                  <span>{advocate.email}</span>
-                </a>
+                {advocate.email && (
+                  <a
+                    href={`mailto:${advocate.email}`}
+                    className="px-5 py-3 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold uppercase tracking-wider rounded-full border border-white/20 backdrop-blur-md transition-all duration-300 flex items-center gap-2"
+                  >
+                    <Mail size={14} className="text-[#C6B39A]" />
+                    <span>{advocate.email}</span>
+                  </a>
+                )}
 
-                <a
-                  href={`tel:${advocate.phone}`}
-                  className="px-5 py-3 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold uppercase tracking-wider rounded-full border border-white/20 backdrop-blur-md transition-all duration-300 flex items-center gap-2"
-                >
-                  <Phone size={14} className="text-[#C6B39A]" />
-                  <span>{advocate.phone}</span>
-                </a>
+                {advocate.phone && (
+                  <a
+                    href={`tel:${advocate.phone}`}
+                    className="px-5 py-3 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold uppercase tracking-wider rounded-full border border-white/20 backdrop-blur-md transition-all duration-300 flex items-center gap-2"
+                  >
+                    <Phone size={14} className="text-[#C6B39A]" />
+                    <span>{advocate.phone}</span>
+                  </a>
+                )}
 
                 <button
                   onClick={handleShare}

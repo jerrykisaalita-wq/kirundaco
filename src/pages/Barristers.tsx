@@ -69,8 +69,8 @@ export const Barristers: React.FC = () => {
     <div className="flex flex-col min-h-screen bg-white">
       {/* 7th Floor Signature Hero 2 with Expanding Visual & Fancy Headline */}
       <ExpandingHeroVisual
-        imageSrc="/images/firm/kirunda-team-chambers.jpg"
-        bgPositionClass="bg-top"
+        imageSrc="/images/editorial/chambers-courthouse-litigation.jpg"
+        bgPositionClass="bg-center"
         className="bg-[#171717] text-white pt-36 pb-20 px-6 border-b border-[#383838]"
         overlayClassName="bg-gradient-to-r from-black/92 via-black/70 to-black/35"
       >
@@ -101,11 +101,10 @@ export const Barristers: React.FC = () => {
               <button
                 key={tab.id}
                 onClick={() => setSelectedCategory(tab.id)}
-                className={`px-3.5 sm:px-4 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-wider rounded-full transition-all ${
-                  selectedCategory === tab.id
+                className={`px-3.5 sm:px-4 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-wider rounded-full transition-all ${selectedCategory === tab.id
                     ? 'bg-[#272727] text-white shadow'
                     : 'bg-white/80 border border-[#e5e5e5] text-[#555] hover:text-[#272727] hover:border-[#C6B39A]'
-                }`}
+                  }`}
               >
                 {tab.label}
               </button>
@@ -124,7 +123,9 @@ export const Barristers: React.FC = () => {
               <option value="dispute">Dispute Resolution</option>
               <option value="science">Science & Tech</option>
               <option value="intellectual">Intellectual Property</option>
-              <option value="advisory">Corporate Advisory</option>
+              <option value="corporate">Corporate &amp; Commercial</option>
+              <option value="banking">Banking &amp; Finance</option>
+              <option value="legislative">Legislative Drafting &amp; AML</option>
               <option value="construction">Construction Law</option>
               <option value="infrastructure">Infrastructure & PPPs</option>
               <option value="integration">Regional Integration</option>
@@ -204,9 +205,8 @@ export const Barristers: React.FC = () => {
                     data-sc-tilt="4"
                     data-sc-spotlight
                     onTouchStart={() => setActiveTouchSlug(member.slug)}
-                    className={`sc-in bg-white border border-[#e2e2e2] focus-within:border-[#C6B39A] rounded-2xl overflow-hidden card-hover-effect flex flex-col group liquid-sheen h-full ${
-                      activeTouchSlug === member.slug ? 'is-portrait-active' : ''
-                    }`}
+                    className={`sc-in bg-white border border-[#e2e2e2] focus-within:border-[#C6B39A] rounded-2xl overflow-hidden card-hover-effect flex flex-col group liquid-sheen h-full ${activeTouchSlug === member.slug ? 'is-portrait-active' : ''
+                      }`}
                   >
                     {/* Portrait with Curtain Wipe & Monochrome-to-Color Reveal */}
                     <Link
@@ -250,20 +250,33 @@ export const Barristers: React.FC = () => {
 
                       <div className="pt-3 border-t border-[#f0f0f0] flex items-center justify-between">
                         <div className="flex items-center space-x-2 text-[#758696]">
-                          <a
-                            href={`mailto:${member.email}`}
-                            className="p-1.5 hover:text-[#C6B39A] transition-colors"
-                            title={`Email ${member.name}`}
-                          >
-                            <Mail size={15} />
-                          </a>
-                          <a
-                            href={`tel:${member.phone}`}
-                            className="p-1.5 hover:text-[#C6B39A] transition-colors"
-                            title={`Call ${member.name}`}
-                          >
-                            <Phone size={15} />
-                          </a>
+                          {member.email && (
+                            <a
+                              href={`mailto:${member.email}`}
+                              className="p-1.5 hover:text-[#C6B39A] transition-colors"
+                              title={`Email ${member.name}`}
+                            >
+                              <Mail size={15} />
+                            </a>
+                          )}
+                          {member.phone && (
+                            <a
+                              href={`tel:${member.phone}`}
+                              className="p-1.5 hover:text-[#C6B39A] transition-colors"
+                              title={`Call ${member.name}`}
+                            >
+                              <Phone size={15} />
+                            </a>
+                          )}
+                          {!member.email && !member.phone && (
+                            <Link
+                              to="/clerk"
+                              className="text-[11px] font-medium text-[#758696] hover:text-[#C6B39A] transition-colors"
+                              title={`Contact Chambers regarding ${member.name}`}
+                            >
+                              Via Chambers Admin
+                            </Link>
+                          )}
                         </div>
 
                         <Link

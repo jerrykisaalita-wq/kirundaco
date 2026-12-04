@@ -79,8 +79,8 @@ export const ThoughtLeadership: React.FC = () => {
     <div className="flex flex-col min-h-screen bg-white">
       {/* Dark Architectural Hero */}
       <ExpandingHeroVisual
-        imageSrc="/images/firm/kirunda-keynote-stage.jpg"
-        bgPositionClass="bg-[center_25%]"
+        imageSrc="/images/editorial/chambers-law-library.jpg"
+        bgPositionClass="bg-center"
         className="bg-[#171717] text-white pt-32 sm:pt-36 pb-16 sm:pb-20 px-4 sm:px-6 border-b border-[#383838]"
         overlayClassName="bg-gradient-to-r from-black/92 via-black/70 to-black/35"
       >

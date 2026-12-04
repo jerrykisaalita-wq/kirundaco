@@ -82,7 +82,7 @@ const CHAMBERS_2026_PUBLICATIONS: Publication[] = [
     pdfUrl: '/publications/chambers-ai-2026-uganda.pdf',
     featured: true,
     isPlaceholder: false,
-    coverImage: '/images/firm/kirunda-ai-panel.jpg',
+    coverImage: '/images/editorial/chambers-tech-ai-architecture.jpg',
     excerpt:
       "A comprehensive analysis of Uganda's horizontal legal framework governing predictive, generative, and agentic AI—covering data protection under the DPPA, intellectual property, cybersecurity, AI procurement, liability allocation, and sector-specific oversight.",
   },
@@ -110,7 +110,7 @@ const CHAMBERS_2026_PUBLICATIONS: Publication[] = [
     pdfUrl: '/publications/chambers-ai-2026-uganda.pdf#page=29',
     featured: true,
     isPlaceholder: false,
-    coverImage: '/images/firm/kirunda-keynote-stage.jpg',
+    coverImage: '/images/editorial/chambers-law-library.jpg',
     excerpt:
       'Moving beyond theoretical debate and voluntary disclosure, this article proposes three operational frameworks for boards, general counsel, and regulators—Algorithmic Due Diligence, the Physical Impact Rule, and Supply Chain Safety Architecture—with particular focus on technology-importing African jurisdictions.',
   },
@@ -151,14 +151,46 @@ const CHAMBERS_2026_PUBLICATIONS: Publication[] = [
     pdfUrl: '/publications/chambers-tmt-2026-uganda.pdf',
     featured: true,
     isPlaceholder: false,
-    coverImage: '/images/firm/kirunda-masterclass-group.jpg',
+    coverImage: '/images/editorial/chambers-east-africa-trade.jpg',
     excerpt:
       "A definitive guide to Uganda's digital economy and TMT legal landscape, examining digital taxation, cloud and edge computing, AI, IoT, audiovisual media, telecommunications licensing, gaming regulation, social media, and cybersecurity.",
   },
 ];
 
 // Append additional authored articles (e.g., upcoming contributions from Bridgette) here.
-const ADDITIONAL_PUBLICATIONS: Publication[] = [];
+const ADDITIONAL_PUBLICATIONS: Publication[] = [
+  {
+    id: 'kw-insights-2022-kenya-supreme-court-dlt',
+    slug: 'will-the-supreme-court-of-kenya-acquit-itself-technology-and-election-legitimacy-dlt',
+    title: 'Will the Supreme Court of Kenya Acquit Itself?',
+    subtitle:
+      'Technology and Election Legitimacy: A Case for Deployment of Distributed Ledger Technology',
+    publisher: 'Kirunda & Wasige Advocates',
+    publisherBadge: 'KW Insights • Sept 2022',
+    year: '2022',
+    authors: [
+      {
+        name: 'Robert Kirunda',
+        role: 'Partner',
+        advocateSlug: 'robert-kirunda',
+      },
+      {
+        name: 'Nalweyiso Shadia Mutyaba',
+        role: 'Associate',
+      },
+    ],
+    publicationDate: 'September 2022',
+    category: 'Law, Tech & Constitutional Governance',
+    readTime: '8 pp.',
+    publicationVenue: 'KW Insights',
+    pdfUrl: '/publications/will-the-supreme-court-of-kenya-acquit-itself-2022.pdf',
+    featured: true,
+    isPlaceholder: false,
+    coverImage: '/images/editorial/chambers-courthouse-litigation.jpg',
+    excerpt:
+      "An examination of technology and election legitimacy in the 2022 Kenyan Presidential Election Petition—contrasting centralized KIEMS tallying vulnerabilities and East African electoral-tech precedent with Distributed Ledger Technology (blockchain) as an immutable trust architecture.",
+  },
+];
 
 const CHAMBERS_DIGEST_PUBLICATIONS: Publication[] = ARTICLES.map((art) => ({
   id: `digest-${art.id}`,
