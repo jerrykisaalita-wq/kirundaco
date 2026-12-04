@@ -425,23 +425,7 @@
 .advocate-portrait-frame {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(165deg, #23211f 0%, #141413 100%);
-}
-
-.advocate-portrait-frame::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg,
-      rgba(0, 0, 0, 0) 58%,
-      rgba(18, 17, 15, 0.42) 100%);
-  pointer-events: none;
-  z-index: 1;
-  transition: opacity 0.45s ease;
-}
-
-.group:hover .advocate-portrait-frame::after {
-  opacity: 0.7;
+  background: #ffffff;
 }
 
 /* Lawyers Page: Monochrome-to-Color Portrait Hover, Focus & Touch Effect */
