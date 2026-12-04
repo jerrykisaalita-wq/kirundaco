@@ -1250,6 +1250,8 @@ export const Specialties: React.FC = () => {
               <img
                 src={currentArea.heroImage}
                 alt={currentArea.title}
+                loading="eager"
+                decoding="async"
                 className="absolute inset-0 w-full h-full object-cover object-[center_20%]"
               />
               <div
@@ -1612,6 +1614,8 @@ export const Specialties: React.FC = () => {
                     <img
                       src={area.heroImage}
                       alt={area.title}
+                      loading="eager"
+                      decoding="async"
                       draggable={false}
                       className="absolute inset-0 w-full h-full object-cover object-[center_20%] pointer-events-none"
                     />

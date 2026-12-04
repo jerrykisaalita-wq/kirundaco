@@ -191,6 +191,7 @@ export const AboutUs: React.FC = () => {
                 src="/images/firm/kirunda-about-team-hero.jpg"
                 alt="Kirunda & Co. Advocates Leadership and Practice Team"
                 loading="eager"
+                decoding="async"
                 className="w-full h-auto object-contain block select-none"
               />
               {/* Soft edge gradients to melt the portrait collage seamlessly into #08090d */}
@@ -286,6 +287,8 @@ export const AboutUs: React.FC = () => {
                 <img
                   src="/images/editorial/chambers-kampala-reception.jpg"
                   alt="Kirunda & Co. Advocates Kampala Chambers"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-80 sm:h-96 object-cover object-center sc-reveal-media"
                 />
                 <div className="p-3 bg-[#fafafa] text-[11px] text-[#758696] text-right font-medium">

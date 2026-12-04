@@ -565,6 +565,21 @@ export const Home: React.FC = () => {
     };
   }, []);
 
+  // Warm optimized Service Preview & Client Story images in the background
+  useEffect(() => {
+    const urls = Array.from(
+      new Set([
+        ...INTERACTIVE_SERVICES.map((s) => s.image),
+        '/images/editorial/chambers-law-library.jpg',
+      ])
+    );
+    urls.forEach((src) => {
+      const img = new Image();
+      img.decoding = 'async';
+      img.src = src;
+    });
+  }, []);
+
   // --------------------------------------------------------------------------
   // SECTION 3 CHOREOGRAPHY: Interactive Services Row Expansion (height: 0 -> "auto", 0.4s power3.out)
   // + Floating Tilted Image Preview Y-Position & Rotation Alignment
@@ -1023,6 +1038,8 @@ export const Home: React.FC = () => {
                           <img
                             src={item.image}
                             alt={item.title}
+                            loading="lazy"
+                            decoding="async"
                             className="w-full h-full object-cover object-[center_20%]"
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
@@ -1054,6 +1071,7 @@ export const Home: React.FC = () => {
                     key={activeService.num}
                     src={activeService.image}
                     alt={activeService.title}
+                    decoding="async"
                     initial={{ scale: 1.08, opacity: 0 }}
                     animate={{ scale: 1.0, opacity: 1 }}
                     exit={{ scale: 1.04, opacity: 0 }}
@@ -1255,7 +1273,8 @@ export const Home: React.FC = () => {
                     <img
                       src={story.image}
                       alt={story.clientName}
-                      loading="eager"
+                      loading="lazy"
+                      decoding="async"
                       draggable={false}
                       className="w-full h-full object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700 ease-out"
                     />

@@ -217,7 +217,8 @@ export const Barristers: React.FC = () => {
                       <img
                         src={member.image}
                         alt={member.name}
-                        loading="eager"
+                        loading={idx < 4 ? 'eager' : 'lazy'}
+                        decoding="async"
                         className="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 group-focus-within:grayscale-0 group-active:grayscale-0 advocate-portrait-bw group-hover:scale-105 transition-all duration-300 ease-in-out"
                       />
                       <div className="absolute top-3 right-3 z-10 px-2.5 py-1 bg-black/80 backdrop-blur-md text-white text-[9.5px] uppercase tracking-wider font-semibold rounded-full border border-white/20">

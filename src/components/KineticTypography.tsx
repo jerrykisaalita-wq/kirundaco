@@ -118,23 +118,33 @@ export const ExpandingHeroVisual: React.FC<ExpandingHeroVisualProps> = ({
       {imageSrc && (
         <motion.div
           initial={{
-            scale: 1.1,
+            scale: 1.08,
             opacity: 0.25,
-            filter: 'blur(5px)',
+            filter: 'blur(4px)',
           }}
           animate={{
             scale: 1,
             opacity: 0.35,
             filter: 'blur(0px)',
             transition: {
-              duration: 0.85,
+              duration: 0.7,
               ease: [0.16, 1, 0.3, 1] as const,
             },
           }}
           data-sc-parallax={parallaxRate}
-          className={`absolute inset-0 bg-cover ${bgPositionClass} will-change-transform`}
-          style={{ backgroundImage: `url('${imageSrc}')` }}
-        />
+          className="absolute inset-0 will-change-transform"
+        >
+          <img
+            src={imageSrc}
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            decoding="async"
+            className={`w-full h-full object-cover ${
+              bgPositionClass === 'bg-center' ? 'object-center' : 'object-[center_22%]'
+            }`}
+          />
+        </motion.div>
       )}
 
       {/* Champagne Light Sweep Flare during expansion */}
