@@ -41,6 +41,7 @@ interface UgandaStat {
 interface TeamRosterMember {
   name: string;
   role: string;
+  slug: string;
 }
 
 const VISION_PILLARS: VisionPillar[] = [
@@ -120,17 +121,17 @@ const UGANDA_STATS: UgandaStat[] = [
 ];
 
 const TEAM_ROSTER_2026: TeamRosterMember[] = [
-  { name: 'Olga Karungi', role: 'Advocate, Senior Associate' },
-  { name: 'Moses Muziki', role: 'Advocate, Senior Associate' },
-  { name: 'Sheilagh Watuwa Nakityo Kirunda', role: 'Advocate, Special Counsel' },
-  { name: 'Lillian Drabo', role: 'Advocate, Special Counsel' },
-  { name: 'Victoria Kirunda Kobel', role: 'Advocate, Special Counsel' },
-  { name: 'Daniel Ntende', role: 'Advocate, Legal Associate' },
-  { name: 'Okello Owiny David', role: 'Advocate, Legal Associate' },
-  { name: 'Mawanda Michelle Grace', role: 'Advocate, Legal Associate' },
-  { name: 'Mwondha Dean Micheal', role: 'Advocate, Legal Associate' },
-  { name: 'Muhammed Kamanyire', role: 'Legal Clerk' },
-  { name: 'Bridget Paaya', role: 'Administrator' },
+  { name: 'Olga Karungi', role: 'Advocate, Senior Associate', slug: 'olga-karungi' },
+  { name: 'Moses Muziki', role: 'Advocate, Senior Associate', slug: 'muziki-moses' },
+  { name: 'Sheilagh Watuwa Nakityo Kirunda', role: 'Advocate, Special Counsel', slug: 'sheilagh-watuwa-nakityo-kirunda' },
+  { name: 'Lillian Drabo', role: 'Advocate, Special Counsel', slug: 'lillian-drabo' },
+  { name: 'Victoria Kirunda Kobel', role: 'Advocate, Special Counsel', slug: 'victoria-kirunda-kobel' },
+  { name: 'Daniel Ntende', role: 'Advocate, Legal Associate', slug: 'ntende-j-daniel' },
+  { name: 'Okello Owiny David', role: 'Advocate, Legal Associate', slug: 'david-okello-owiny' },
+  { name: 'Mawanda Michelle Grace', role: 'Advocate, Legal Associate', slug: 'mawanda-michelle' },
+  { name: 'Mwondha Dean Micheal', role: 'Advocate, Legal Associate', slug: 'mwondha-dean-micheal' },
+  { name: 'Muhammed Kamanyire', role: 'Legal Clerk', slug: 'kamanyire-muhamad' },
+  { name: 'Bridget Paaya', role: 'Administrator', slug: 'bridget-paaya' },
 ];
 
 const renderPillarIcon = (icon: CoreServicePillar['icon']) => {
@@ -659,23 +660,64 @@ export const AboutUs: React.FC = () => {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-5xl mx-auto mb-12" data-sc-stagger="40">
-              {TEAM_ROSTER_2026.map((member) => (
-                <div
-                  key={member.name}
-                  className="bg-white border border-[#e2e2e2] rounded-xl px-4 py-3.5 flex items-center justify-between gap-3 shadow-xs"
-                >
-                  <div>
-                    <div className="font-luxury text-sm font-bold text-[#272727]">
-                      {member.name}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-5xl mx-auto mb-12 overflow-visible">
+              {TEAM_ROSTER_2026.map((member) => {
+                const matchedAdvocate = ADVOCATES.find((a) => a.slug === member.slug);
+                const portraitSrc = matchedAdvocate?.image;
+
+                return (
+                  <Link
+                    key={member.slug}
+                    to={`/barristers/${member.slug}`}
+                    className="group relative z-10 hover:z-50 focus-visible:z-50 bg-white border border-[#e2e2e2] hover:border-[#C6B39A] hover:shadow-md rounded-xl px-4 py-3.5 flex items-center justify-between gap-3 shadow-xs transition-all duration-300"
+                  >
+                    {/* Floating Portrait Reveal Above Card on Hover / Focus */}
+                    {portraitSrc && (
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none hidden sm:block absolute bottom-full left-1/2 -translate-x-1/2 mb-3 z-50 w-36 opacity-0 scale-95 translate-y-2 group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:scale-100 group-focus-visible:translate-y-0 transition-all duration-300 ease-out"
+                      >
+                        <div className="bg-white rounded-2xl overflow-hidden border border-[#e2e2e2] shadow-[0_22px_48px_-12px_rgba(0,0,0,0.28)]">
+                          <div className="aspect-[3/4] bg-white overflow-hidden">
+                            <img
+                              src={portraitSrc}
+                              alt={member.name}
+                              loading="eager"
+                              decoding="async"
+                              className="w-full h-full object-cover object-top"
+                            />
+                          </div>
+                          <div className="px-2.5 py-2 bg-[#fafafa] border-t border-[#efefef] text-center">
+                            <div className="font-luxury text-xs font-bold text-[#272727] truncate">
+                              {member.name}
+                            </div>
+                            <div className="text-[10px] uppercase tracking-wider text-[#9A8466] font-semibold">
+                              View Profile &rarr;
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    )}
+
+                    <div className="min-w-0">
+                      <div className="font-luxury text-sm font-bold text-[#272727] group-hover:text-[#9A8466] transition-colors truncate">
+                        {member.name}
+                      </div>
+                      <div className="text-xs text-[#758696] font-light truncate">
+                        {member.role}
+                      </div>
                     </div>
-                    <div className="text-xs text-[#758696] font-light">
-                      {member.role}
+
+                    <div className="flex items-center gap-2 shrink-0">
+                      <ArrowRight
+                        size={14}
+                        className="text-[#C6B39A] opacity-70 sm:opacity-0 sm:-translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0 transition-all duration-300"
+                      />
+                      <span className="w-2 h-2 rounded-full bg-[#C6B39A] group-hover:scale-125 transition-transform" />
                     </div>
-                  </div>
-                  <span className="w-2 h-2 rounded-full bg-[#C6B39A] shrink-0" />
-                </div>
-              ))}
+                  </Link>
+                );
+              })}
             </div>
 
             <div className="flex justify-center">
