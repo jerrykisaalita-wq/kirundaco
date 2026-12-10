@@ -686,7 +686,7 @@ export const Home: React.FC = () => {
       <section
         id="legal-point-hero"
         ref={heroSectionRef}
-        className="relative w-full min-h-screen px-3 sm:px-6 pt-3 sm:pt-5 pb-6 flex items-stretch"
+        className="relative w-full min-h-screen px-3 sm:px-6 pt-20 sm:pt-24 pb-6 flex items-stretch"
       >
         <div className="max-w-[1440px] w-full mx-auto relative flex flex-col-reverse lg:flex-row items-stretch justify-end gap-6 lg:gap-0">
           {/* LEFT SIDEBAR (35% Width on Desktop, Fixed Width to Prevent Text Reflow During Reveal) */}

@@ -1,9 +1,17 @@
-import React, { useState } from 'react';
-import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, Shield, ArrowRight } from '../components/ProIcons';
+import React, { useState, useRef } from 'react';
+import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, Shield } from '../components/ProIcons';
 import { FIRM_INFO, PRACTICE_AREAS } from '../data/firmData';
 import { FancyHeadline, ExpandingHeroVisual } from '../components/KineticTypography';
+import { ClientIntakeWizard } from '../components/ClientIntakeWizard';
+import { LegalCostCalculator } from '../components/LegalCostCalculator';
+import type { StoredCostEstimate } from '../lib/sessionTracker';
 
 export const Contact: React.FC = () => {
+  const [intakeMode, setIntakeMode] = useState<'wizard' | 'quick'>('wizard');
+  const [selectedEstimate, setSelectedEstimate] = useState<StoredCostEstimate | null>(null);
+  const [selectedPracticeArea, setSelectedPracticeArea] = useState<string>('');
+  const intakeRef = useRef<HTMLDivElement>(null);
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -20,6 +28,13 @@ export const Contact: React.FC = () => {
       return;
     }
     setSubmitted(true);
+  };
+
+  const handleApplyEstimate = (estimate: StoredCostEstimate, practiceArea: string) => {
+    setSelectedEstimate(estimate);
+    setSelectedPracticeArea(practiceArea);
+    setIntakeMode('wizard');
+    intakeRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
   return (
@@ -150,21 +165,53 @@ export const Contact: React.FC = () => {
               </div>
             </div>
 
-            {/* Right Column: Interactive Electronic Brief Form */}
-            <div data-sc-in data-sc-spotlight className="lg:col-span-7 bg-[#fafafa] border border-[#e2e2e2] rounded-3xl p-8 sm:p-12 shadow-md">
-              <div className="mb-8">
-                <div data-sc-in className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-1">
-                  ● Direct Brief Submission
+            {/* Right Column: Automated Intake Questionnaire & Quick Brief Toggle */}
+            <div ref={intakeRef} data-sc-in data-sc-spotlight className="lg:col-span-7 bg-[#fafafa] border border-[#e2e2e2] rounded-3xl p-8 sm:p-12 shadow-md">
+              <div className="mb-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <div data-sc-in className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-1">
+                    ● Direct Brief Submission
+                  </div>
+                  <h3 data-sc-kinetic="lines" className="font-luxury text-3xl font-bold text-[#272727] tracking-tight">
+                    {intakeMode === 'wizard' ? 'Automated Client Intake' : 'Chambers Quick Enquiry'}
+                  </h3>
+                  <p data-sc-in className="text-xs text-[#758696] mt-1 font-light">
+                    Automated conflict screening, CRM routing, and session attribution under Uganda DPPA.
+                  </p>
                 </div>
-                <h3 data-sc-kinetic="lines" className="font-luxury text-3xl font-bold text-[#272727] tracking-tight">
-                  Chambers Enquiry & Brief Request
-                </h3>
-                <p data-sc-in className="text-xs text-[#758696] mt-1 font-light">
-                  All communications are subject to professional legal confidentiality.
-                </p>
+
+                <div className="inline-flex p-1 rounded-full bg-white border border-[#e2e2e2] self-start">
+                  <button
+                    type="button"
+                    onClick={() => setIntakeMode('wizard')}
+                    className={`px-3.5 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider transition-colors cursor-pointer ${
+                      intakeMode === 'wizard'
+                        ? 'bg-[#171717] text-[#C6B39A]'
+                        : 'text-[#555] hover:text-[#171717]'
+                    }`}
+                  >
+                    Intake Wizard
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setIntakeMode('quick')}
+                    className={`px-3.5 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider transition-colors cursor-pointer ${
+                      intakeMode === 'quick'
+                        ? 'bg-[#171717] text-[#C6B39A]'
+                        : 'text-[#555] hover:text-[#171717]'
+                    }`}
+                  >
+                    Quick Note
+                  </button>
+                </div>
               </div>
 
-              {submitted ? (
+              {intakeMode === 'wizard' ? (
+                <ClientIntakeWizard
+                  preselectedEstimate={selectedEstimate}
+                  preselectedPracticeArea={selectedPracticeArea}
+                />
+              ) : submitted ? (
                 <div className="p-10 bg-white border border-[#C6B39A] rounded-2xl text-center space-y-4 animate-fadeIn">
                   <CheckCircle2 size={48} className="text-[#C6B39A] mx-auto" />
                   <h4 className="font-luxury text-2xl font-bold text-[#272727]">Enquiry Dispatched</h4>
@@ -272,6 +319,13 @@ export const Contact: React.FC = () => {
               )}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Interactive Standard Legal Services Cost Calculator */}
+      <section className="py-16 sm:py-20 bg-[#fafafa] border-t border-[#e2e2e2]">
+        <div className="max-w-7xl mx-auto px-6">
+          <LegalCostCalculator onApplyEstimate={handleApplyEstimate} />
         </div>
       </section>
     </div>

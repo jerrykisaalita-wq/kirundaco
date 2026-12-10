@@ -1,8 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, FileText } from '../components/ProIcons';
-import { FIRM_INFO, INTERN_TESTIMONIALS } from '../data/firmData';
-import { InternTestimonialCard } from '../components/InternTestimonialCard';
+import { FIRM_INFO } from '../data/firmData';
 
 export const Readership: React.FC = () => {
   return (
@@ -161,44 +160,11 @@ export const Readership: React.FC = () => {
         </div>
       </section>
 
-      {/* Voices from Past Interns */}
-      <section id="intern-testimonials" className="py-24 bg-[#fafafa] border-b border-[#e2e2e2]">
+      {/* Application CTA */}
+      <section className="py-16 bg-[#fafafa] border-b border-[#e2e2e2]">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12" data-sc-in>
-            <div className="max-w-2xl">
-              <div className="inline-flex items-center gap-2 text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-2">
-                ● Alumni Reflections
-              </div>
-              <h2
-                className="font-luxury text-3xl sm:text-5xl font-bold text-[#272727] tracking-tight leading-tight mb-3"
-                data-sc-kinetic="lines"
-              >
-                Voices from Past Interns
-              </h2>
-              <p className="text-sm sm:text-base text-[#555] font-light leading-relaxed">
-                Reflections from former apprentices, post-LDC clerks, and interns who trained within Kirunda & Co. Chambers across litigation, tax, infrastructure, and corporate advisory.
-              </p>
-            </div>
-
-            <div className="text-xs text-[#758696] bg-white border border-[#e2e2e2] rounded-xl px-4 py-3 max-w-sm">
-              <span className="font-bold text-[#9A8466] uppercase tracking-wider block text-[10px] mb-0.5">
-                Editorial Note
-              </span>
-              Sample testimonial cards below are marked as placeholders and ready to be updated with verified alumni quotes in <code className="text-[#272727] font-mono text-[11px]">src/data/firmData.ts</code>.
-            </div>
-          </div>
-
           <div
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 sc-in"
-            data-sc-stagger="65"
-          >
-            {INTERN_TESTIMONIALS.map((testimonial) => (
-              <InternTestimonialCard key={testimonial.id} testimonial={testimonial} />
-            ))}
-          </div>
-
-          <div
-            className="mt-12 p-7 sm:p-8 bg-white border border-[#e2e2e2] rounded-2xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 shadow-xs"
+            className="p-7 sm:p-8 bg-white border border-[#e2e2e2] rounded-2xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 shadow-xs"
             data-sc-in
           >
             <div>

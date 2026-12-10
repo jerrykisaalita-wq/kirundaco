@@ -9,7 +9,6 @@ const navLinks = [
   { name: 'Advocates', path: '/barristers' },
   { name: 'Practice Areas', path: '/specialties' },
   { name: 'International', path: '/international' },
-  { name: 'Administration', path: '/clerk' },
   { name: 'Careers', path: '/apprenticeship-and-clerkship' },
   { name: 'Thought Leadership', path: '/thought-leadership' },
 ];
@@ -28,11 +27,8 @@ export const Header: React.FC = () => {
   const location = useLocation();
   const isHomePage = location.pathname === '/';
 
-  // Instant Docked vs Expanded state (switches at the exact start of scroll: scrollY <= 8px)
-  const [isDockedInHero, setIsDockedInHero] = useState<boolean>(() => {
-    if (typeof window === 'undefined') return false;
-    return window.location.pathname === '/' && window.innerWidth >= 1024 && window.scrollY <= 8;
-  });
+  // Always use expanded navbar layout (no hero-docked shrinking animation)
+  const isDockedInHero = false;
 
   // WebGL Shader Cursor & Droplet State
   const [mousePos, setMousePos] = useState({ x: -1000, y: -1000 });
@@ -298,20 +294,8 @@ export const Header: React.FC = () => {
         // - In Hero Docked state (scrollY <= 8 on '/'), navbar is in dark hero-dock mode (white text).
         // - The exact millisecond scrollY > 8 (morph start), navbar switches immediately to high-contrast light mode
         //   unless positioned directly over a dark contrast block (#services-section, #cta-banner-section, or 3D carousel).
-        const shouldDock = onDesktopHome && scrollY <= 8;
-
-        if (shouldDock !== isDockedRef.current) {
-          const wasDocked = isDockedRef.current;
-          isDockedRef.current = shouldDock;
-          setIsDockedInHero(shouldDock);
-          setMorphTrigger((c) => c + 1);
-          morphBurstEnergyRef.current = 1.65;
-
-            // Apply downward liquid gravity impulse at the exact instant of detachment
-            if (wasDocked && !shouldDock) {
-              navSpringRef.current.vTop += 260;
-            }
-          }
+        const shouldDock = false;
+        isDockedRef.current = false;
 
               if (legalPointHero) {
                 if (shouldDock) {

@@ -2,7 +2,7 @@ export interface Advocate {
   slug: string;
   name: string;
   role: string;
-  category: 'partner' | 'senior-associate' | 'associate' | 'counsel' | 'admin';
+  category: 'partner' | 'senior-associate' | 'associate' | 'counsel' | 'admin' | 'legal-clerk';
   categoryLabel: string;
   image: string;
   phone?: string;
@@ -63,7 +63,7 @@ export const FIRM_INFO = {
   phoneDisplay: "041 4255656",
   fax: "+256 41 4255657",
   email: "info@kirundaco.com",
-  clerkName: "Kamanyire Muhamad & Bridget Paaya",
+  clerkName: "Kamanyire Muhamed, Bridget Paaya & Robert Makoha Wanjere",
   logo: "/images/kirunda-advocates-logo.png",
   logoWhite: "/images/kirunda-advocates-logo-white.png",
   logoDark: "/images/kirunda-advocates-logo-dark.png",
@@ -154,7 +154,7 @@ export const ADVOCATES: Advocate[] = [
     role: "Special Counsel",
     category: "counsel",
     categoryLabel: "Special Counsel",
-    image: "/images/lillian-drabo.jpg",
+    image: "/images/lillian-drabo.png",
     phone: "+256 41 4255656",
     email: "ldrabo@kirundaco.com",
     bio: "Lillian Drabo serves as Special Counsel to the firm, bringing decades of distinguished senior advisory experience. She specializes in institutional governance, regulatory reform, public-private partnerships, and strategic negotiation for international agencies and multinational conglomerates.",
@@ -362,14 +362,14 @@ export const ADVOCATES: Advocate[] = [
   },
   {
     slug: "kamanyire-muhamad",
-    name: "Kamanyire Muhamad",
-    role: "Administrator",
-    category: "admin",
-    categoryLabel: "Practice Administrator / Senior Clerk",
+    name: "Kamanyire Muhamed",
+    role: "Legal Clerk",
+    category: "legal-clerk",
+    categoryLabel: "Legal Clerk",
     image: "/images/kamanyire-muhamad.jpg",
     phone: "+256 41 4255656",
     email: "info@kirundaco.com",
-    bio: "Kamanyire Muhamad manages chambers operations, court filing logistics, client brief coordination, and practice administration. He acts as the direct liaison between instructing solicitors, clients, and the advocate team.",
+    bio: "Kamanyire Muhamed manages court filing logistics, client brief coordination, and chambers registry support. He acts as a direct liaison between instructing solicitors, clients, and the advocate team.",
     practiceAreas: [
       "Practice Management",
       "Chambers Logistics",
@@ -394,6 +394,27 @@ export const ADVOCATES: Advocate[] = [
     phone: "+256 41 4255656",
     email: "bpaaya@kirundaco.com",
     bio: "Bridget Paaya coordinates client service operations, registry scheduling, and administrative communications for Kirunda & Co. Advocates.",
+    practiceAreas: [
+      "Chambers Administration",
+      "Client Relations",
+      "Registry & Docket Scheduling"
+    ],
+    admissions: [],
+    education: [
+      "Diploma in Legal Administration & Public Relations"
+    ],
+    isLeadership: false
+  },
+  {
+    slug: "robert-makoha-wanjere",
+    name: "Robert Makoha Wanjere",
+    role: "Accountant",
+    category: "admin",
+    categoryLabel: "Accountant",
+    image: "/images/robert-makoha-wanjere.png",
+    phone: "+256 41 4255656",
+    email: "bpaaya@kirundaco.com",
+    bio: "Robert Makoha Wanjere serves as Accountant and coordinates client service operations, registry scheduling, and administrative communications for Kirunda & Co. Advocates.",
     practiceAreas: [
       "Chambers Administration",
       "Client Relations",
@@ -651,7 +672,7 @@ export const ARTICLES: Article[] = [
     author: "Lillian Drabo",
     authorRole: "Partner — Corporate, Projects & ADR",
     authorSlug: "lillian-drabo",
-    authorImage: "/images/lillian-drabo.jpg",
+    authorImage: "/images/lillian-drabo.png",
     docketRef: "KCA-DIGEST-2025-04",
     excerpt: "Insights into regulatory approvals, COMESA/EAC antitrust clearances, and multi-jurisdictional share and asset transfers in regulated financial services acquisitions.",
     keyTakeaways: [

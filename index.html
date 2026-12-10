@@ -7,6 +7,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kirunda & Co. Advocates – Commercial Law & Dispute Resolution in Kampala, Uganda</title>
     <meta name="description" content="Kirunda & Co. Advocates is a premier Ugandan commercial law firm providing strategic legal counsel, tax law expertise, dispute resolution, science & tech advisory, construction law, and East African regional integration services." />
+    <meta name="geo.region" content="UG-C" />
+    <meta name="geo.placename" content="Kampala, Uganda" />
+    <meta property="og:site_name" content="Kirunda & Co. Advocates" />
+    <meta property="og:locale" content="en_UG" />
+    <link rel="canonical" href="https://kirundaco.com" />
+
+    <!-- Lightweight Session & Browsing Tracker Boot -->
+    <script>
+      (function () {
+        try {
+          var sidKey = 'kca_session_id';
+          var histKey = 'kca_page_history';
+          var sid = localStorage.getItem(sidKey);
+          if (!sid) {
+            sid = (typeof crypto !== 'undefined' && crypto.randomUUID)
+              ? 'kca_' + crypto.randomUUID()
+              : 'kca_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 10);
+            localStorage.setItem(sidKey, sid);
+          }
+          var raw = localStorage.getItem(histKey);
+          var list = raw ? JSON.parse(raw) : [];
+          if (!Array.isArray(list)) list = [];
+          var path = window.location.pathname + window.location.search;
+          var last = list[list.length - 1];
+          if (!last || last.path !== path) {
+            list.push({
+              path: path,
+              title: document.title || 'Kirunda & Co. Advocates',
+              category: 'Initial Page Hit',
+              viewedAt: new Date().toISOString()
+            });
+            localStorage.setItem(histKey, JSON.stringify(list.slice(-50)));
+          }
+        } catch (e) {}
+      })();
+    </script>
     
     <!-- Preload Header Brand Mark for Immediate Above-the-Fold Paint -->
     <link rel="preload" href="/images/kirunda-advocates-logo-white.png" as="image" type="image/png" />

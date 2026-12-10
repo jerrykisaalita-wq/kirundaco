@@ -48,6 +48,17 @@ export interface Publication {
   featured?: boolean;
   isPlaceholder?: boolean;
   coverImage?: string;
+  gated?: boolean;
+}
+
+export interface GatedDossier {
+  id: string;
+  title: string;
+  subtitle: string;
+  category: string;
+  resourceUrl: string;
+  excerpt: string;
+  badge: string;
 }
 
 const CHAMBERS_2026_PUBLICATIONS: Publication[] = [
@@ -218,6 +229,29 @@ const CHAMBERS_DIGEST_PUBLICATIONS: Publication[] = ARTICLES.map((art) => ({
   isPlaceholder: false,
   coverImage: art.image,
 }));
+
+export const GATED_CLIENT_DOSSIERS: GatedDossier[] = [
+  {
+    id: 'kca-ai-dppa-board-briefing-2026',
+    title: '2026 Uganda AI Governance & DPPA Executive Dossier',
+    subtitle: 'Full Statutory Reference, Board Risk Matrix & Compliance Guide',
+    category: 'Artificial Intelligence & Data Privacy',
+    resourceUrl: '/publications/chambers-ai-2026-uganda.pdf',
+    badge: 'Executive Briefing',
+    excerpt:
+      'Complete Chambers reference edition covering predictive, generative, and agentic AI regulation in Uganda, Personal Data Protection Office (PDPO) compliance, liability allocation, and board oversight architecture.',
+  },
+  {
+    id: 'kca-tmt-digital-tax-compendium-2026',
+    title: '2026 East Africa TMT, Telecoms & Digital Economy Compendium',
+    subtitle: 'Licensing, Cloud Sovereignty, Fintech & Digital Taxation Guide',
+    category: 'TMT & Digital Tax',
+    resourceUrl: '/publications/chambers-tmt-2026-uganda.pdf',
+    badge: 'Client Compendium',
+    excerpt:
+      'In-depth legal compendium detailing Uganda and EAC digital economy rules across telecommunications licensing, cloud/edge computing, audiovisual media, gaming, cybersecurity, and cross-border digital taxes.',
+  },
+];
 
 export const THOUGHT_LEADERSHIP_PUBLICATIONS: Publication[] = [
   ...CHAMBERS_2026_PUBLICATIONS,

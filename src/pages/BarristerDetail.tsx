@@ -89,11 +89,11 @@ export const BarristerDetail: React.FC = () => {
               {/* Direct Actions (7th Floor Signature Actions) */}
               <div className="pt-4 flex flex-wrap items-center gap-3">
                 <Link
-                  to="/clerk"
+                  to="/contact"
                   className="px-6 py-3 bg-[#C6B39A] text-[#272727] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-white transition-all duration-300 flex items-center gap-2 shadow"
                 >
                   <span className="text-[#272727]">●</span>
-                  <span>Contact Practice Admin</span>
+                  <span>Contact Chambers</span>
                 </Link>
 
                 {advocate.email && (
@@ -239,10 +239,10 @@ export const BarristerDetail: React.FC = () => {
                   Briefs and initial availability enquiries for {advocate.name} should be routed through our Practice Administrator.
                 </p>
                 <Link
-                  to="/clerk"
+                  to="/contact"
                   className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#C6B39A] text-[#272727] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-white transition-colors"
                 >
-                  <span>Contact Practice Management</span>
+                  <span>Contact Chambers</span>
                   <ChevronRight size={14} />
                 </Link>
               </div>

@@ -8,14 +8,20 @@ import {
   Scale,
   ArrowUpRight,
   X,
+  Lock,
+  ExternalLink,
+  CheckCircle2,
 } from '../components/ProIcons';
 import {
   THOUGHT_LEADERSHIP_PUBLICATIONS,
+  GATED_CLIENT_DOSSIERS,
   Publication,
 } from '../data/thoughtLeadership';
 import { PRACTICE_AREAS } from '../data/firmData';
 import { PublicationCard } from '../components/PublicationCard';
 import { PublicationModal } from '../components/PublicationModal';
+import { GatedResourceModal, GatedResourceItem } from '../components/GatedResourceModal';
+import { isResourceUnlocked } from '../lib/sessionTracker';
 import {
   FancyHeadline,
   ExpandingHeroVisual,
@@ -27,6 +33,9 @@ export const ThoughtLeadership: React.FC = () => {
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [activePublication, setActivePublication] =
     useState<Publication | null>(null);
+  const [gatedResource, setGatedResource] =
+    useState<GatedResourceItem | null>(null);
+  const [unlockedVersion, setUnlockedVersion] = useState(0);
 
   const categories = useMemo(() => {
     const unique = Array.from(
@@ -309,6 +318,83 @@ export const ThoughtLeadership: React.FC = () => {
         </div>
       </section>
 
+      {/* Gated Client Briefings & Resource Vault */}
+      <section className="py-14 bg-white px-4 sm:px-6 border-t border-[#e2e2e2]" data-unlocked={unlockedVersion}>
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-2xl mb-8">
+            <div className="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-[#9A8466] font-bold mb-1.5">
+              <Lock size={13} />
+              <span>Gated Resource Vault</span>
+            </div>
+            <h2 className="font-luxury text-2xl sm:text-4xl font-bold text-[#171717]">
+              Executive Legal Briefings &amp; Compendiums
+            </h2>
+            <p className="text-xs sm:text-sm text-[#555] font-light mt-2">
+              Submit your email once to unlock full access to our downloadable Chambers executive research packs across the session.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {GATED_CLIENT_DOSSIERS.map((dossier) => {
+              const unlocked = isResourceUnlocked(dossier.id);
+              return (
+                <div
+                  key={dossier.id}
+                  className="p-6 sm:p-8 rounded-2xl bg-[#fafafa] border border-[#e2e2e2] hover:border-[#C6B39A] transition-all flex flex-col justify-between gap-5"
+                >
+                  <div className="space-y-3">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="px-3 py-1 rounded-full bg-[#171717] text-[#C6B39A] text-[10px] font-bold uppercase tracking-wider inline-flex items-center gap-1.5">
+                        {unlocked ? <CheckCircle2 size={11} /> : <Lock size={11} />}
+                        <span>{unlocked ? 'Unlocked' : dossier.badge}</span>
+                      </span>
+                      <span className="px-3 py-1 rounded-full bg-white border border-[#e2e2e2] text-[10px] font-bold uppercase tracking-wider text-[#9A8466]">
+                        {dossier.category}
+                      </span>
+                    </div>
+                    <h3 className="font-luxury text-xl sm:text-2xl font-bold text-[#171717]">
+                      {dossier.title}
+                    </h3>
+                    <div className="text-xs font-medium text-[#9A8466]">
+                      {dossier.subtitle}
+                    </div>
+                    <p className="text-xs sm:text-sm text-[#555] font-light leading-relaxed">
+                      {dossier.excerpt}
+                    </p>
+                  </div>
+
+                  <div className="pt-4 border-t border-[#ececec] flex items-center justify-between gap-4">
+                    <span className="text-[11px] text-[#758696]">
+                      {unlocked ? 'Ready in your session' : 'Instant email verification'}
+                    </span>
+                    {unlocked ? (
+                      <a
+                        href={dossier.resourceUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-5 py-2.5 rounded-full bg-[#171717] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#C6B39A] hover:text-[#171717] transition-colors inline-flex items-center gap-2"
+                      >
+                        <span>Open Unlocked Guide</span>
+                        <ExternalLink size={13} />
+                      </a>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => setGatedResource(dossier)}
+                        className="px-5 py-2.5 rounded-full bg-[#C6B39A] text-[#171717] text-xs font-bold uppercase tracking-wider hover:bg-[#171717] hover:text-white transition-colors inline-flex items-center gap-2 cursor-pointer"
+                      >
+                        <Lock size={12} />
+                        <span>Unlock with Email</span>
+                      </button>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       {/* Bottom Chambers Advisory CTA Band */}
       <section className="py-16 bg-[#171717] text-white px-4 sm:px-6 border-t border-[#2d2d2d]">
         <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
@@ -345,6 +431,12 @@ export const ThoughtLeadership: React.FC = () => {
       <PublicationModal
         publication={activePublication}
         onClose={() => setActivePublication(null)}
+      />
+
+      <GatedResourceModal
+        resource={gatedResource}
+        onClose={() => setGatedResource(null)}
+        onUnlocked={() => setUnlockedVersion((v) => v + 1)}
       />
     </div>
   );

@@ -911,10 +911,10 @@ export const MuseumHeroScrollytelling: React.FC = () => {
                   <ArrowRight size={14} />
                 </Link>
                 <Link
-                  to="/clerk"
+                  to="/contact"
                   className="min-h-[44px] px-5 sm:px-6 py-3 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold uppercase tracking-wider rounded-full border border-white/20 backdrop-blur-md transition-all duration-300 flex items-center justify-center text-center"
                 >
-                  <span>Brief Practice Management</span>
+                  <span>Contact Chambers</span>
                 </Link>
               </div>
             </div>

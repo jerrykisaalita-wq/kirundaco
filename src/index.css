@@ -869,3 +869,47 @@ button:active:not(:disabled),
     display: none !important;
   }
 }
+
+/* ========================================================
+   ACCESSIBILITY WIDGET COMPLIANCE MODES (WCAG 2.1 AA)
+   ======================================================== */
+html.kca-a11y-contrast {
+  filter: contrast(1.16);
+}
+
+html.kca-a11y-readable-font,
+html.kca-a11y-readable-font body,
+html.kca-a11y-readable-font .font-luxury {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif !important;
+  letter-spacing: 0.01em !important;
+}
+
+html.kca-a11y-highlight-links a:focus-visible,
+html.kca-a11y-highlight-links button:focus-visible,
+html.kca-a11y-highlight-links input:focus-visible,
+html.kca-a11y-highlight-links select:focus-visible,
+html.kca-a11y-highlight-links textarea:focus-visible {
+  outline: 3px solid #C6B39A !important;
+  outline-offset: 2px !important;
+}
+
+html.kca-a11y-highlight-links a {
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+}
+
+html.kca-a11y-line-spacing p,
+html.kca-a11y-line-spacing li,
+html.kca-a11y-line-spacing span {
+  line-height: 1.85 !important;
+  letter-spacing: 0.025em !important;
+}
+
+html.kca-a11y-reduce-motion *,
+html.kca-a11y-reduce-motion *::before,
+html.kca-a11y-reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

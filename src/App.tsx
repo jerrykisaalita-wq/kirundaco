@@ -16,13 +16,15 @@ import { Barristers } from './pages/Barristers';
 import { BarristerDetail } from './pages/BarristerDetail';
 import { Specialties } from './pages/Specialties';
 import { International } from './pages/International';
-import { Clerk } from './pages/Clerk';
 import { Readership } from './pages/Readership';
 import { Contact } from './pages/Contact';
 import { Insights } from './pages/Insights';
 import { InsightDetail } from './pages/InsightDetail';
 import { ThoughtLeadership } from './pages/ThoughtLeadership';
 import { PrivacyStatement } from './pages/PrivacyStatement';
+import { AccessibilityWidget } from './components/AccessibilityWidget';
+import { SeoSchemaManager } from './components/SeoSchemaManager';
+import { trackPageView } from './lib/sessionTracker';
 
 if (typeof window !== 'undefined') {
   gsap.registerPlugin(ScrollTrigger);
@@ -41,7 +43,11 @@ const MainLayout: React.FC = () => {
       (window as any).__pageTransitionActive = true;
       prevPathRef.current = location.pathname;
     }
-  }, [location.pathname]);
+    const timer = window.setTimeout(() => {
+      trackPageView(location.pathname + location.search, document.title);
+    }, 60);
+    return () => window.clearTimeout(timer);
+  }, [location.pathname, location.search]);
 
   const handleExitComplete = () => {
     if (window.__lenis) {
@@ -70,7 +76,6 @@ const MainLayout: React.FC = () => {
       { path: '/barristers/:slug', element: <BarristerDetail /> },
       { path: '/specialties', element: <Specialties /> },
       { path: '/international', element: <International /> },
-      { path: '/clerk', element: <Clerk /> },
       { path: '/apprenticeship-and-clerkship', element: <Readership /> },
       { path: '/readership', element: <Navigate to="/apprenticeship-and-clerkship" replace /> },
       { path: '/contact', element: <Contact /> },
@@ -86,6 +91,7 @@ const MainLayout: React.FC = () => {
   return (
     <div className="flex flex-col min-h-screen font-aeonik text-[#272727] bg-white selection:bg-[#C6B39A]/30 selection:text-[#272727] overflow-x-hidden">
       <InitialLoader />
+      <SeoSchemaManager />
       <Header />
       <main className="flex-1 flex flex-col relative w-full">
         <AnimatePresence mode="wait" initial={false} onExitComplete={handleExitComplete}>
@@ -97,6 +103,7 @@ const MainLayout: React.FC = () => {
         </AnimatePresence>
       </main>
       {!isTimeLoopPage && <Footer />}
+      <AccessibilityWidget />
     </div>
   );
 };

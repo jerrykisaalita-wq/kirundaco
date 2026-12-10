@@ -130,8 +130,9 @@ const TEAM_ROSTER_2026: TeamRosterMember[] = [
   { name: 'Okello Owiny David', role: 'Advocate, Legal Associate', slug: 'david-okello-owiny' },
   { name: 'Mawanda Michelle Grace', role: 'Advocate, Legal Associate', slug: 'mawanda-michelle' },
   { name: 'Mwondha Dean Micheal', role: 'Advocate, Legal Associate', slug: 'mwondha-dean-micheal' },
-  { name: 'Muhammed Kamanyire', role: 'Legal Clerk', slug: 'kamanyire-muhamad' },
+  { name: 'Muhamed Kamanyire', role: 'Legal Clerk', slug: 'kamanyire-muhamad' },
   { name: 'Bridget Paaya', role: 'Administrator', slug: 'bridget-paaya' },
+  { name: 'Robert Makoha Wanjere', role: 'Accountant', slug: 'robert-makoha-wanjere' },
 ];
 
 const renderPillarIcon = (icon: CoreServicePillar['icon']) => {
@@ -176,12 +177,12 @@ export const AboutUs: React.FC = () => {
                 View Current Members
               </Link>
               <Link
-                to="/clerk"
+                to="/contact"
                 data-sc-magnet="0.18"
                 className="px-7 py-3.5 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold uppercase tracking-wider rounded-full border border-white/20 backdrop-blur-xl transition-all duration-300 flex items-center gap-2"
               >
                 <span className="text-[#C6B39A]">●</span>
-                <span>Contact Practice Admin</span>
+                <span>Contact Chambers</span>
               </Link>
             </div>
           </div>
@@ -235,10 +236,10 @@ export const AboutUs: React.FC = () => {
                   Briefs are accepted from solicitors&apos; firms, in-house counsel, and international practices. Enquiries regarding our Advocates&apos; availability and fee arrangements should be directed to our Practice Administrator.
                 </p>
                 <Link
-                  to="/clerk"
+                  to="/contact"
                   className="text-xs font-bold text-[#C6B39A] hover:underline flex items-center gap-1.5"
                 >
-                  <span>Brief Practice Management</span>
+                  <span>Contact Chambers</span>
                   <ArrowRight size={13} />
                 </Link>
               </div>

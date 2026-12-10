@@ -26,7 +26,7 @@ export const Barristers: React.FC = () => {
     { id: 'partner', label: 'Partners & Leadership' },
     { id: 'senior-associate', label: 'Senior Associates' },
     { id: 'associate', label: 'Associates' },
-    { id: 'admin', label: 'Administration / Clerks' },
+    { id: 'admin', label: 'Administration' },
   ];
 
   const filteredAdvocates = useMemo(() => {
@@ -271,7 +271,7 @@ export const Barristers: React.FC = () => {
                           )}
                           {!member.email && !member.phone && (
                             <Link
-                              to="/clerk"
+                              to="/contact"
                               className="text-[11px] font-medium text-[#758696] hover:text-[#C6B39A] transition-colors"
                               title={`Contact Chambers regarding ${member.name}`}
                             >
