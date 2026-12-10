@@ -1524,6 +1524,13 @@ export const Specialties: React.FC = () => {
 
                                                         <div className="flex flex-wrap items-center gap-4 shrink-0">
                                                           <Link
+                                                            to={`/specialties/${currentArea.slug}`}
+                                                            className="px-6 py-3 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/25 text-xs font-bold uppercase tracking-wider transition-colors inline-flex items-center gap-2"
+                                                          >
+                                                            <span>Full Practice Guide</span>
+                                                            <ArrowUpRight size={14} />
+                                                          </Link>
+                                                          <Link
                                                             to="/contact"
                                                             className="lp-pill-btn inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-full bg-[#C6B39A] text-[#171717] text-xs font-bold uppercase tracking-wider hover:bg-white shadow-lg group"
                                                           >

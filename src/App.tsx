@@ -15,6 +15,7 @@ import { AboutUs } from './pages/AboutUs';
 import { Barristers } from './pages/Barristers';
 import { BarristerDetail } from './pages/BarristerDetail';
 import { Specialties } from './pages/Specialties';
+import { PracticeAreaDetail } from './pages/PracticeAreaDetail';
 import { International } from './pages/International';
 import { Readership } from './pages/Readership';
 import { Contact } from './pages/Contact';
@@ -75,6 +76,7 @@ const MainLayout: React.FC = () => {
       { path: '/barristers', element: <Barristers /> },
       { path: '/barristers/:slug', element: <BarristerDetail /> },
       { path: '/specialties', element: <Specialties /> },
+      { path: '/specialties/:slug', element: <PracticeAreaDetail /> },
       { path: '/international', element: <International /> },
       { path: '/apprenticeship-and-clerkship', element: <Readership /> },
       { path: '/readership', element: <Navigate to="/apprenticeship-and-clerkship" replace /> },

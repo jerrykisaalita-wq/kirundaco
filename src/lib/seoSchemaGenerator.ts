@@ -145,6 +145,7 @@ export function getAllIndexableRoutes(): string[] {
     '/apprenticeship-and-clerkship',
     '/contact',
     '/privacy-statement',
+    ...PRACTICE_AREAS.map((pa) => `/specialties/${pa.slug}`),
     ...ADVOCATES.map((adv) => `/barristers/${adv.slug}`),
     ...ARTICLES.map((art) => `/insights/${art.slug}`),
   ];
@@ -181,14 +182,19 @@ export function generateLocalizedSeoMeta(pathname: string): RouteSeoMeta {
 
   if (cleanPath === '/') {
     extraNodes.push({
-      '@type': 'FAQPage',
-      '@id': `${SITE_ORIGIN}/#faq`,
-      mainEntity: HOME_FAQ_ITEMS.map((item) => ({
-        '@type': 'Question',
-        name: item.q,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: item.a,
+      '@type': 'OfferCatalog',
+      '@id': `${SITE_ORIGIN}/#practice-catalog`,
+      name: 'Kirunda & Co. Legal Practice Areas Across Africa & East Africa',
+      itemListElement: PRACTICE_AREAS.map((pa, idx) => ({
+        '@type': 'Offer',
+        position: idx + 1,
+        url: `${SITE_ORIGIN}/specialties/${pa.slug}`,
+        itemOffered: {
+          '@type': 'Service',
+          name: pa.title,
+          description: pa.description,
+          provider: { '@id': `${SITE_ORIGIN}/#organization` },
+          areaServed: 'Uganda, East African Community & Africa',
         },
       })),
     });
@@ -256,21 +262,33 @@ export function generateLocalizedSeoMeta(pathname: string): RouteSeoMeta {
         { label: 'All Advocates & Counsel', href: '/barristers' },
         { label: 'Contact Chambers', href: '/contact' },
       ];
-      extraNodes.push({
-        '@type': 'Person',
-        '@id': `${canonicalUrl}#person`,
-        name: adv.name,
-        jobTitle: adv.role,
-        description: adv.bio,
-        image: `${SITE_ORIGIN}${adv.image}`,
-        url: canonicalUrl,
-        knowsAbout: adv.practiceAreas,
-        alumniOf: adv.education.map((edu) => ({
-          '@type': 'EducationalOrganization',
-          name: edu,
-        })),
-        worksFor: { '@id': `${SITE_ORIGIN}/#organization` },
-      });
+      extraNodes.push(
+        {
+          '@type': 'ProfilePage',
+          '@id': `${canonicalUrl}#profilepage`,
+          url: canonicalUrl,
+          mainEntity: { '@id': `${canonicalUrl}#person` },
+        },
+        {
+          '@type': 'Person',
+          '@id': `${canonicalUrl}#person`,
+          name: adv.name,
+          jobTitle: adv.role,
+          description: adv.bio,
+          image: `${SITE_ORIGIN}${adv.image}`,
+          url: canonicalUrl,
+          knowsAbout: adv.practiceAreas,
+          memberOf: adv.admissions.map((adm) => ({
+            '@type': 'Organization',
+            name: adm,
+          })),
+          alumniOf: adv.education.map((edu) => ({
+            '@type': 'EducationalOrganization',
+            name: edu,
+          })),
+          worksFor: { '@id': `${SITE_ORIGIN}/#organization` },
+        }
+      );
     }
   } else if (cleanPath === '/specialties') {
     leafName = 'Practice Areas';
@@ -284,12 +302,17 @@ export function generateLocalizedSeoMeta(pathname: string): RouteSeoMeta {
       description,
       ...PRACTICE_AREAS.map((pa) => `${pa.title}: ${pa.description}`),
     ];
+    bodyLinks = PRACTICE_AREAS.map((pa) => ({
+      label: `${pa.title} — Practice Guide`,
+      href: `/specialties/${pa.slug}`,
+    }));
     extraNodes.push({
       '@type': 'OfferCatalog',
       name: 'Kirunda & Co. Legal Practice Areas',
       itemListElement: PRACTICE_AREAS.map((pa, idx) => ({
         '@type': 'Offer',
         position: idx + 1,
+        url: `${SITE_ORIGIN}/specialties/${pa.slug}`,
         itemOffered: {
           '@type': 'Service',
           name: pa.title,
@@ -299,6 +322,56 @@ export function generateLocalizedSeoMeta(pathname: string): RouteSeoMeta {
         },
       })),
     });
+  } else if (cleanPath.startsWith('/specialties/')) {
+    const slug = cleanPath.replace('/specialties/', '');
+    const pa = PRACTICE_AREAS.find((item) => item.slug === slug);
+    if (pa) {
+      leafName = pa.title;
+      ogImage = `${SITE_ORIGIN}${pa.heroImage}`;
+      ogImageAlt = `${pa.title} — ${FIRM_INFO.name}`;
+      title = `${pa.title} Lawyers in Uganda, East Africa & Africa | ${FIRM_INFO.name}`;
+      description = `${pa.description} Serving clients across Uganda, East African Community (EAC), COMESA, and Africa from Kampala Chambers.`;
+      keywords = `${pa.title}, ${pa.title} Uganda, ${pa.title} East Africa, ${pa.title} Africa, ${pa.focusAreas.slice(0, 4).join(', ')}, Kirunda & Co. Advocates`;
+      heading = `${pa.title} — Uganda, East Africa & Africa`;
+      bodyParagraphs = [
+        pa.tagline,
+        pa.description,
+        `Core Mandate Areas: ${pa.focusAreas.join('; ')}.`,
+      ];
+      bodyLinks = [
+        { label: 'All Practice Areas', href: '/specialties' },
+        { label: 'Advocates & Practice Heads', href: '/barristers' },
+        { label: `Instruct ${pa.title} Team`, href: '/contact' },
+      ];
+      extraNodes.push({
+        '@type': 'Service',
+        '@id': `${canonicalUrl}#service`,
+        name: pa.title,
+        serviceType: pa.title,
+        description: pa.description,
+        url: canonicalUrl,
+        image: `${SITE_ORIGIN}${pa.heroImage}`,
+        provider: { '@id': `${SITE_ORIGIN}/#organization` },
+        areaServed: [
+          { '@type': 'Country', name: 'Uganda' },
+          { '@type': 'Place', name: 'East African Community (EAC)' },
+          { '@type': 'Place', name: 'COMESA' },
+          { '@type': 'Continent', name: 'Africa' },
+        ],
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: `${pa.title} Focus Areas`,
+          itemListElement: pa.focusAreas.map((fa, idx) => ({
+            '@type': 'Offer',
+            position: idx + 1,
+            itemOffered: {
+              '@type': 'Service',
+              name: fa,
+            },
+          })),
+        },
+      });
+    }
   } else if (cleanPath === '/thought-leadership') {
     leafName = 'Thought Leadership';
     title = `African Legal Insights & Chambers Guides | ${FIRM_INFO.name}`;
@@ -366,7 +439,12 @@ export function generateLocalizedSeoMeta(pathname: string): RouteSeoMeta {
         image: `${SITE_ORIGIN}${art.image}`,
         articleSection: art.category,
         datePublished: art.date,
-        author: { '@type': 'Person', name: art.author },
+        author: {
+          '@type': 'Person',
+          '@id': `${SITE_ORIGIN}/barristers/${art.authorSlug}#person`,
+          name: art.author,
+          url: `${SITE_ORIGIN}/barristers/${art.authorSlug}`,
+        },
         publisher: { '@id': `${SITE_ORIGIN}/#organization` },
         inLanguage: 'en-UG',
       });
