@@ -82,7 +82,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Managing Partner & Senior Advocate",
     image: "/images/robert-kirunda.jpg",
     phone: "+256 41 4255656",
-    email: "rkirunda@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Robert Kirunda is the Founding Partner and Managing Partner of Kirunda & Co. Advocates. Recognized across East Africa for his unmatched strategic clarity, Robert commands extensive experience in high-stakes corporate disputes, international arbitration, tax litigation, and regulatory advisory. He regularly advises multinational corporations, financial institutions, and statutory bodies on complex commercial transactions and cross-border structuring.",
     practiceAreas: [
       "Tax Law Practice",
@@ -117,7 +117,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Special Counsel",
     image: "/images/victoria-kirunda-kobel.jpg",
     phone: "+256 41 4255656",
-    email: "victoria@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Victoria Kirunda-Kobel serves as Special Counsel to Kirunda & Co. Advocates, bringing over 20 years of distinguished legal practice across both the public and private sectors. With extensive regional and international experience, she advises sovereign entities, statutory bodies, and corporate institutions on trade and investment frameworks, conveyancing, corporate governance, cross-border dispute resolution, criminal litigation, and environmental law compliance.",
     practiceAreas: [
       "Trade & Investment Advisory",
@@ -156,7 +156,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Special Counsel",
     image: "/images/lillian-drabo.png",
     phone: "+256 41 4255656",
-    email: "ldrabo@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Lillian Drabo serves as Special Counsel to the firm, bringing decades of distinguished senior advisory experience. She specializes in institutional governance, regulatory reform, public-private partnerships, and strategic negotiation for international agencies and multinational conglomerates.",
     practiceAreas: [
       "Corporate Advisory",
@@ -183,6 +183,7 @@ export const ADVOCATES: Advocate[] = [
     category: "counsel",
     categoryLabel: "Special Counsel",
     image: "/images/sheilagh-watuwa-nakityo.jpg",
+    email: "info@kirundaco.com",
     bio: "Sheilagh Watuwa Nakityo Kirunda is an accomplished legal practitioner with over a decade of experience spanning legislative drafting, financial regulation, and corporate transactions across Uganda and East Africa. Her focus encompasses parliamentary advisory, capital markets compliance, anti-money laundering (AML), and high-value energy, infrastructure, and M&A advisory.",
     practiceAreas: [
       "Banking, Finance & Capital Markets Regulation",
@@ -210,7 +211,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Senior Associate",
     image: "/images/muziki-moses.jpg",
     phone: "+256 41 4255656",
-    email: "mmuziki@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Muziki Moses is a seasoned Senior Associate with a formidable reputation in courtroom advocacy, appellate litigation, and commercial dispute resolution. He represents leading commercial banks, construction firms, and corporate leaders in complex contentious proceedings.",
     practiceAreas: [
       "Dispute Resolution & Litigation",
@@ -237,7 +238,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Associate",
     image: "/images/2.png",
     phone: "+256 41 4255656",
-    email: "okarungi@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Olga Karungi is a key Associate anchoring the firm's Science & Tech, Intellectual Property, and Corporate Advisory departments. She provides cutting-edge legal counsel on data protection, emerging AI governance, fintech structuring, and trademark portfolio management.",
     practiceAreas: [
       "Science & Technology",
@@ -264,7 +265,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Associate",
     image: "/images/8.png",
     phone: "+256 41 4255656",
-    email: "dntende@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Ntende J Daniel specializes in commercial contract drafting, cross-border corporate advisory, and statutory compliance. His keen eye for detail ensures clients navigate regulatory scrutiny seamlessly.",
     practiceAreas: [
       "Corporate Advisory",
@@ -290,7 +291,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Associate",
     image: "/images/9.png",
     phone: "+256 41 4255656",
-    email: "mmawanda@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Mawanda Michelle focuses on civil litigation, alternative dispute resolution, and intellectual property enforcement. She is known for her disciplined case preparation and client-centered approach.",
     practiceAreas: [
       "Dispute Resolution",
@@ -316,7 +317,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Associate",
     image: "/images/11.png",
     phone: "+256 41 4255656",
-    email: "dmwondha@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Mwondha Dean Micheal brings sharp analytical capability to corporate transactions, real estate & construction law, and regulatory licensing.",
     practiceAreas: [
       "Construction Law",
@@ -342,7 +343,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Associate",
     image: "/images/10.png",
     phone: "+256 41 4255656",
-    email: "dowiny@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "David Okello Owiny provides comprehensive litigation support and dispute strategy in judicial review, commercial debt recovery, and employment law.",
     practiceAreas: [
       "Dispute Resolution",
@@ -392,7 +393,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Practice Administrator / Communications",
     image: "/images/7.png",
     phone: "+256 41 4255656",
-    email: "bpaaya@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Bridget Paaya coordinates client service operations, registry scheduling, and administrative communications for Kirunda & Co. Advocates.",
     practiceAreas: [
       "Chambers Administration",
@@ -413,7 +414,7 @@ export const ADVOCATES: Advocate[] = [
     categoryLabel: "Accountant",
     image: "/images/robert-makoha-wanjere.png",
     phone: "+256 41 4255656",
-    email: "bpaaya@kirundaco.com",
+    email: "info@kirundaco.com",
     bio: "Robert Makoha Wanjere serves as Accountant and coordinates client service operations, registry scheduling, and administrative communications for Kirunda & Co. Advocates.",
     practiceAreas: [
       "Chambers Administration",
