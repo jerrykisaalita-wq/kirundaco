@@ -1,13 +1,9 @@
-import React, { useState, useRef } from 'react';
+import React, { useState } from 'react';
 import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, Shield } from '../components/ProIcons';
 import { FIRM_INFO, PRACTICE_AREAS } from '../data/firmData';
 import { FancyHeadline, ExpandingHeroVisual } from '../components/KineticTypography';
-import { LegalCostCalculator } from '../components/LegalCostCalculator';
-import type { StoredCostEstimate } from '../lib/sessionTracker';
 
 export const Contact: React.FC = () => {
-  const intakeRef = useRef<HTMLDivElement>(null);
-
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -24,18 +20,6 @@ export const Contact: React.FC = () => {
       return;
     }
     setSubmitted(true);
-  };
-
-  const handleApplyEstimate = (estimate: StoredCostEstimate, practiceArea: string) => {
-    const formattedRange = `${estimate.currency} ${estimate.minFee.toLocaleString()} – ${estimate.maxFee.toLocaleString()}`;
-    const estimateNote = `[Attached Fee Estimate: ${estimate.serviceTitle} | ${formattedRange} | Complexity: ${estimate.complexity} | Turnaround: ${estimate.turnaround}]`;
-    setFormData((prev) => ({
-      ...prev,
-      practiceArea: practiceArea || prev.practiceArea,
-      message: prev.message ? `${prev.message}\n\n${estimateNote}` : estimateNote,
-    }));
-    setSubmitted(false);
-    intakeRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
   return (
@@ -167,7 +151,7 @@ export const Contact: React.FC = () => {
             </div>
 
             {/* Right Column: Chambers Quick Enquiry Form */}
-            <div ref={intakeRef} data-sc-in data-sc-spotlight className="lg:col-span-7 bg-[#fafafa] border border-[#e2e2e2] rounded-3xl p-8 sm:p-12 shadow-md">
+            <div data-sc-in data-sc-spotlight className="lg:col-span-7 bg-[#fafafa] border border-[#e2e2e2] rounded-3xl p-8 sm:p-12 shadow-md">
               <div className="mb-8">
                 <div data-sc-in className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-1">
                   ● Direct Brief Submission
@@ -288,13 +272,6 @@ export const Contact: React.FC = () => {
               )}
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Interactive Standard Legal Services Cost Calculator */}
-      <section className="py-16 sm:py-20 bg-[#fafafa] border-t border-[#e2e2e2]">
-        <div className="max-w-7xl mx-auto px-6">
-          <LegalCostCalculator onApplyEstimate={handleApplyEstimate} />
         </div>
       </section>
     </div>

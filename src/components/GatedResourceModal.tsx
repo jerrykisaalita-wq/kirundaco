@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { Lock, CheckCircle2, ArrowRight, X, Shield, ExternalLink } from './ProIcons';
 import {
   getSessionId,
@@ -49,14 +50,19 @@ export const GatedResourceModal: React.FC<GatedResourceModalProps> = ({
 
   useEffect(() => {
     if (!resource) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', handleKey);
-    return () => window.removeEventListener('keydown', handleKey);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', handleKey);
+    };
   }, [resource, onClose]);
 
-  if (!resource) return null;
+  if (!resource || typeof document === 'undefined') return null;
 
   const sessionId = getSessionId();
   const browsingHistory = getBrowsingHistory();
@@ -102,14 +108,18 @@ export const GatedResourceModal: React.FC<GatedResourceModalProps> = ({
     }
   };
 
-  return (
+  return createPortal(
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/75 backdrop-blur-sm"
+      className="fixed inset-0 z-[9999] flex items-center justify-center p-4 sm:p-6 bg-black/75 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="gated-resource-heading"
+      onClick={onClose}
     >
-      <div className="relative w-full max-w-lg bg-white rounded-3xl overflow-hidden border border-[#e2e2e2] shadow-2xl">
+      <div
+        className="relative w-full max-w-lg bg-white rounded-3xl overflow-hidden border border-[#e2e2e2] shadow-2xl"
+        onClick={(e) => e.stopPropagation()}
+      >
         {/* Top Obsidian Header */}
         <div className="bg-[#171717] text-white px-6 sm:px-8 py-6 border-b border-white/10">
           <div className="flex items-start justify-between gap-4">
@@ -252,6 +262,7 @@ export const GatedResourceModal: React.FC<GatedResourceModalProps> = ({
           )}
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 };
