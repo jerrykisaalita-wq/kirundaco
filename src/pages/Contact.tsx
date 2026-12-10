@@ -2,14 +2,10 @@ import React, { useState, useRef } from 'react';
 import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, Shield } from '../components/ProIcons';
 import { FIRM_INFO, PRACTICE_AREAS } from '../data/firmData';
 import { FancyHeadline, ExpandingHeroVisual } from '../components/KineticTypography';
-import { ClientIntakeWizard } from '../components/ClientIntakeWizard';
 import { LegalCostCalculator } from '../components/LegalCostCalculator';
 import type { StoredCostEstimate } from '../lib/sessionTracker';
 
 export const Contact: React.FC = () => {
-  const [intakeMode, setIntakeMode] = useState<'wizard' | 'quick'>('wizard');
-  const [selectedEstimate, setSelectedEstimate] = useState<StoredCostEstimate | null>(null);
-  const [selectedPracticeArea, setSelectedPracticeArea] = useState<string>('');
   const intakeRef = useRef<HTMLDivElement>(null);
 
   const [formData, setFormData] = useState({
@@ -31,9 +27,14 @@ export const Contact: React.FC = () => {
   };
 
   const handleApplyEstimate = (estimate: StoredCostEstimate, practiceArea: string) => {
-    setSelectedEstimate(estimate);
-    setSelectedPracticeArea(practiceArea);
-    setIntakeMode('wizard');
+    const formattedRange = `${estimate.currency} ${estimate.minFee.toLocaleString()} – ${estimate.maxFee.toLocaleString()}`;
+    const estimateNote = `[Attached Fee Estimate: ${estimate.serviceTitle} | ${formattedRange} | Complexity: ${estimate.complexity} | Turnaround: ${estimate.turnaround}]`;
+    setFormData((prev) => ({
+      ...prev,
+      practiceArea: practiceArea || prev.practiceArea,
+      message: prev.message ? `${prev.message}\n\n${estimateNote}` : estimateNote,
+    }));
+    setSubmitted(false);
     intakeRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
@@ -165,53 +166,21 @@ export const Contact: React.FC = () => {
               </div>
             </div>
 
-            {/* Right Column: Automated Intake Questionnaire & Quick Brief Toggle */}
+            {/* Right Column: Chambers Quick Enquiry Form */}
             <div ref={intakeRef} data-sc-in data-sc-spotlight className="lg:col-span-7 bg-[#fafafa] border border-[#e2e2e2] rounded-3xl p-8 sm:p-12 shadow-md">
-              <div className="mb-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div>
-                  <div data-sc-in className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-1">
-                    ● Direct Brief Submission
-                  </div>
-                  <h3 data-sc-kinetic="lines" className="font-luxury text-3xl font-bold text-[#272727] tracking-tight">
-                    {intakeMode === 'wizard' ? 'Automated Client Intake' : 'Chambers Quick Enquiry'}
-                  </h3>
-                  <p data-sc-in className="text-xs text-[#758696] mt-1 font-light">
-                    Automated conflict screening, CRM routing, and session attribution under Uganda DPPA.
-                  </p>
+              <div className="mb-8">
+                <div data-sc-in className="text-xs uppercase tracking-luxury text-[#C6B39A] font-bold mb-1">
+                  ● Direct Brief Submission
                 </div>
-
-                <div className="inline-flex p-1 rounded-full bg-white border border-[#e2e2e2] self-start">
-                  <button
-                    type="button"
-                    onClick={() => setIntakeMode('wizard')}
-                    className={`px-3.5 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider transition-colors cursor-pointer ${
-                      intakeMode === 'wizard'
-                        ? 'bg-[#171717] text-[#C6B39A]'
-                        : 'text-[#555] hover:text-[#171717]'
-                    }`}
-                  >
-                    Intake Wizard
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setIntakeMode('quick')}
-                    className={`px-3.5 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider transition-colors cursor-pointer ${
-                      intakeMode === 'quick'
-                        ? 'bg-[#171717] text-[#C6B39A]'
-                        : 'text-[#555] hover:text-[#171717]'
-                    }`}
-                  >
-                    Quick Note
-                  </button>
-                </div>
+                <h3 data-sc-kinetic="lines" className="font-luxury text-3xl font-bold text-[#272727] tracking-tight">
+                  Chambers Quick Enquiry
+                </h3>
+                <p data-sc-in className="text-xs text-[#758696] mt-1 font-light">
+                  Confidential submission directly routed to Practice Administration.
+                </p>
               </div>
 
-              {intakeMode === 'wizard' ? (
-                <ClientIntakeWizard
-                  preselectedEstimate={selectedEstimate}
-                  preselectedPracticeArea={selectedPracticeArea}
-                />
-              ) : submitted ? (
+              {submitted ? (
                 <div className="p-10 bg-white border border-[#C6B39A] rounded-2xl text-center space-y-4 animate-fadeIn">
                   <CheckCircle2 size={48} className="text-[#C6B39A] mx-auto" />
                   <h4 className="font-luxury text-2xl font-bold text-[#272727]">Enquiry Dispatched</h4>
