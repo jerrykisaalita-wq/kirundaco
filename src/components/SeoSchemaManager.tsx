@@ -30,6 +30,12 @@ export const SeoSchemaManager: React.FC = () => {
 
     document.title = meta.title;
     upsertMetaTag('name', 'description', meta.description);
+    upsertMetaTag('name', 'keywords', meta.keywords);
+    upsertMetaTag(
+      'name',
+      'robots',
+      'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+    );
     upsertMetaTag('name', 'geo.region', 'UG-C');
     upsertMetaTag('name', 'geo.placename', 'Kampala, Uganda');
     upsertMetaTag('property', 'og:title', meta.title);
@@ -37,6 +43,12 @@ export const SeoSchemaManager: React.FC = () => {
     upsertMetaTag('property', 'og:type', meta.ogType);
     upsertMetaTag('property', 'og:url', meta.canonicalUrl);
     upsertMetaTag('property', 'og:locale', 'en_UG');
+    upsertMetaTag('property', 'og:image', meta.ogImage);
+    upsertMetaTag('property', 'og:image:alt', meta.ogImageAlt);
+    upsertMetaTag('name', 'twitter:card', 'summary_large_image');
+    upsertMetaTag('name', 'twitter:title', meta.title);
+    upsertMetaTag('name', 'twitter:description', meta.description);
+    upsertMetaTag('name', 'twitter:image', meta.ogImage);
     upsertCanonical(meta.canonicalUrl);
 
     const scriptId = 'kca-open-seo-jsonld';
